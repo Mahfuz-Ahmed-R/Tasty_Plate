@@ -413,6 +413,13 @@
   .modal-overlay.open .palette,.modal-overlay.open .modal{animation:popIn .3s cubic-bezier(.2,.8,.25,1)}
   @keyframes fadeIn{from{opacity:0}}
   @keyframes sheetIn{from{opacity:0;transform:translateY(26px) scale(.985)}}
+
+  /* recipe detail: the boxes (facts, ingredients, steps, tip) fade in
+     one by one — the ones on screen first, the rest as you scroll */
+  .sheet .rvx{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+  .sheet .rvx.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion: reduce){ .sheet .rvx{opacity:1;transform:none} }
+  @media print{ .sheet .rvx{opacity:1;transform:none} }
   @keyframes popIn{from{opacity:0;transform:translateY(14px) scale(.97)}}
 
   /* serving stepper + filter remove buttons give tactile feedback */
@@ -1122,6 +1129,58 @@ function renderIngredients(){
   });
   document.getElementById("serve-out").textContent = state.servings;
   document.getElementById("serve-note").textContent = state.servings === current.servings ? "(original recipe)" : "(amounts updated)";
+  /* when the servings change while the sheet is open, the new
+     ingredient boxes fade in one by one as well */
+  if(overlay.classList.contains("open") && !reducedMotion()){
+    var lis = ul.querySelectorAll("li");
+    lis.forEach(function(li, i){
+      li.classList.add("rvx");
+      li.style.transitionDelay = (i * 35) + "ms";
+    });
+    requestAnimationFrame(function(){
+      requestAnimationFrame(function(){
+        lis.forEach(function(li){ li.classList.add("in"); });
+      });
+    });
+  }
+}
+
+function reducedMotion(){
+  return !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+}
+
+/* ---------- detail: boxes fade in one by one, rest follow on scroll ---------- */
+var sheetIO = null;
+function sheetBoxTargets(){
+  var list = [];
+  document.querySelectorAll("#sheet-facts .fact").forEach(function(el){ list.push(el); });
+  document.querySelectorAll("#sheet-ing li").forEach(function(el){ list.push(el); });
+  document.querySelectorAll("#sheet-steps li").forEach(function(el){ list.push(el); });
+  var tip = document.getElementById("sheet-tip"); if(tip) list.push(tip);
+  var ad = document.querySelector(".sheet .adslot"); if(ad) list.push(ad);
+  var act = document.querySelector(".sheet .actions"); if(act) list.push(act);
+  return list;
+}
+function staggerSheetBoxes(){
+  if(sheetIO){ sheetIO.disconnect(); sheetIO = null; }
+  if(reducedMotion() || !("IntersectionObserver" in window)) return;
+  var boxes = sheetBoxTargets();
+  sheetIO = new IntersectionObserver(function(entries){
+    var i = 0;
+    entries.forEach(function(en){
+      if(!en.isIntersecting) return;
+      en.target.style.transitionDelay = (i * 80) + "ms";
+      i++;
+      en.target.classList.add("in");
+      sheetIO.unobserve(en.target);
+    });
+  }, { root: overlay, threshold: 0.12, rootMargin: "0px 0px -3% 0px" });
+  boxes.forEach(function(el){
+    el.classList.remove("in");
+    el.style.transitionDelay = "0ms";
+    el.classList.add("rvx");
+    sheetIO.observe(el);
+  });
 }
 
 function openRecipe(id){
@@ -1160,6 +1219,7 @@ function openRecipe(id){
   overlay.classList.add("open");
   overlay.scrollTop = 0;
   document.body.style.overflow = "hidden";
+  staggerSheetBoxes();
   document.getElementById("closebtn").focus();
 }
 
@@ -1167,6 +1227,7 @@ function closeRecipeSilent(){
   overlay.classList.remove("open");
   document.body.style.overflow = "";
   state.openId = null;
+  if(sheetIO){ sheetIO.disconnect(); sheetIO = null; }
 }
 function closeRecipe(){
   closeRecipeSilent();
