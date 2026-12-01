@@ -387,11 +387,11 @@
   @keyframes marqueeMove{to{transform:translateX(-50%)}}
 
   /* scroll reveal (JS adds .rv, then .in when seen) */
-  .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+  .rv{opacity:0;transform:translateY(18px);transition:opacity .95s ease,transform .95s ease}
   .rv.in{opacity:1;transform:none}
 
   /* recipe cards: staggered entrance, lift + photo zoom on hover */
-  .card{animation:cardIn .45s ease backwards;transition:transform .25s ease,box-shadow .25s ease}
+  .card{animation:cardIn .75s ease backwards;transition:transform .25s ease,box-shadow .25s ease}
   .card:hover{transform:translateY(-5px)}
   @keyframes cardIn{from{opacity:0;transform:translateY(14px) scale(.98)}}
   .card .ph img{transition:transform .55s ease}
@@ -408,15 +408,15 @@
   .searchbox:focus-within{border-color:var(--accent);box-shadow:0 6px 20px rgba(90,50,20,.12)}
 
   /* dialogs arrive instead of just appearing */
-  .overlay.open{animation:fadeIn .25s ease}
-  .overlay.open .sheet{animation:sheetIn .38s cubic-bezier(.2,.8,.25,1)}
-  .modal-overlay.open .palette,.modal-overlay.open .modal{animation:popIn .3s cubic-bezier(.2,.8,.25,1)}
+  .overlay.open{animation:fadeIn .4s ease}
+  .overlay.open .sheet{animation:sheetIn .6s cubic-bezier(.2,.8,.25,1)}
+  .modal-overlay.open .palette,.modal-overlay.open .modal{animation:popIn .5s cubic-bezier(.2,.8,.25,1)}
   @keyframes fadeIn{from{opacity:0}}
   @keyframes sheetIn{from{opacity:0;transform:translateY(26px) scale(.985)}}
 
   /* recipe detail: the boxes (facts, ingredients, steps, tip) fade in
      one by one — the ones on screen first, the rest as you scroll */
-  .sheet .rvx{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+  .sheet .rvx{opacity:0;transform:translateY(14px);transition:opacity .85s ease,transform .85s ease}
   .sheet .rvx.in{opacity:1;transform:none}
   @media (prefers-reduced-motion: reduce){ .sheet .rvx{opacity:1;transform:none} }
   @media print{ .sheet .rvx{opacity:1;transform:none} }
@@ -1074,7 +1074,7 @@ function render(){
   list.forEach(function(r, idx){
     var card = document.createElement("article");
     card.className = "card";
-    card.style.animationDelay = Math.min(idx * 60, 360) + "ms";
+    card.style.animationDelay = Math.min(idx * 90, 540) + "ms";
     var dotClass = "dot-" + r.cat[0].toLowerCase();
     card.innerHTML =
       '<button type="button" class="card-open" aria-label="Open recipe: ' + r.title + '">' +
@@ -1135,7 +1135,7 @@ function renderIngredients(){
     var lis = ul.querySelectorAll("li");
     lis.forEach(function(li, i){
       li.classList.add("rvx");
-      li.style.transitionDelay = (i * 35) + "ms";
+      li.style.transitionDelay = (i * 60) + "ms";
     });
     requestAnimationFrame(function(){
       requestAnimationFrame(function(){
@@ -1169,7 +1169,7 @@ function staggerSheetBoxes(){
     var i = 0;
     entries.forEach(function(en){
       if(!en.isIntersecting) return;
-      en.target.style.transitionDelay = (i * 80) + "ms";
+      en.target.style.transitionDelay = (i * 130) + "ms";
       i++;
       en.target.classList.add("in");
       sheetIO.unobserve(en.target);
