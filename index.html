@@ -151,10 +151,10 @@
   /* ---------- top bar ---------- */
   .topbar{position:sticky;top:0;z-index:40;background:color-mix(in srgb, var(--bg) 88%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
   .topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
-  .brand{display:flex;align-items:center;gap:10px;font-family:"DM Serif Display",Georgia,serif;font-size:1.45rem;color:var(--ink);text-decoration:none;white-space:nowrap}
+  .brand{display:flex;align-items:center;gap:10px;min-height:44px;font-family:"DM Serif Display",Georgia,serif;font-size:1.45rem;color:var(--ink);text-decoration:none;white-space:nowrap}
   .brand .dot{width:38px;height:38px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-size:1.15rem}
   .topnav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
-  .topnav a{color:var(--ink-soft);text-decoration:none;font-weight:500;padding:8px 12px;border-radius:10px;min-height:40px;display:inline-flex;align-items:center;transition:background .18s ease,color .18s ease}
+  .topnav a{color:var(--ink-soft);text-decoration:none;font-weight:500;padding:10px 12px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center;transition:background .18s ease,color .18s ease}
   .topnav a:hover{background:var(--surface2);color:var(--ink)}
   @media (max-width:640px){ .topnav{display:none} }
 
@@ -179,7 +179,7 @@
   .finder{padding:26px 0 6px}
   .searchbox{display:flex;align-items:center;gap:10px;background:var(--surface);border:1.5px solid var(--line);border-radius:16px;padding:6px 8px 6px 18px;box-shadow:0 4px 14px rgba(90,50,20,.06)}
   .searchbox svg{flex:none;color:var(--ink-soft)}
-  .searchbox input{flex:1;border:0;background:transparent;color:var(--ink);font:inherit;font-size:1.02rem;outline:none;min-width:0}
+  .searchbox input{flex:1;border:0;background:transparent;color:var(--ink);font:inherit;font-size:1.02rem;outline:none;min-width:0;min-height:44px}
   .searchbox input::placeholder{color:var(--ink-soft)}
   .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
   .chip{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:8px 14px;font-weight:600;min-height:44px;transition:transform .16s ease,background .16s ease,color .16s ease,border-color .16s ease}
@@ -253,7 +253,7 @@
   .sheet h3.sec{font-size:1.35rem;margin:24px 0 12px}
   .serve-row{display:flex;align-items:center;gap:12px;margin-bottom:12px;color:var(--ink-soft);font-weight:600}
   .serve-row .adj{display:inline-flex;align-items:center;gap:2px;background:var(--surface);border:1.5px solid var(--line);border-radius:12px;padding:3px}
-  .serve-row .adj button{width:38px;height:38px;border-radius:50%;border:0;background:transparent;color:var(--ink);font-size:1.2rem;font-weight:700}
+  .serve-row .adj button{width:44px;height:44px;border-radius:50%;border:0;background:transparent;color:var(--ink);font-size:1.2rem;font-weight:700}
   .serve-row .adj output{min-width:2ch;text-align:center;color:var(--ink);font-size:1.05rem}
   ul.ing{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 22px}
   @media (max-width:560px){ ul.ing{grid-template-columns:1fr} }
@@ -272,7 +272,7 @@
   /* ---------- info pages (about / privacy / contact) ---------- */
   .pageview{display:none;padding:34px 0 10px}
   .pageview.open{display:block}
-  .pageview .backlink{display:inline-flex;align-items:center;gap:6px;font-weight:600;text-decoration:none;margin-bottom:18px;min-height:40px}
+  .pageview .backlink{display:inline-flex;align-items:center;gap:6px;font-weight:600;text-decoration:none;margin-bottom:18px;min-height:44px}
   .pageview h1{font-size:clamp(1.9rem,4.5vw,2.6rem);margin-bottom:10px}
   .pageview .updated{color:var(--ink-soft);font-size:.92rem;margin:0 0 22px}
   .legal{max-width:46rem}
@@ -301,7 +301,7 @@
   kbd{font-family:inherit;font-size:.78rem;font-weight:700;background:var(--surface2);border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:2px 7px;color:var(--ink-soft);white-space:nowrap}
 
   /* ---------- quick find button ---------- */
-  .palette-btn{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1.5px solid var(--line);color:var(--ink-soft);border-radius:10px;padding:8px 12px;font-weight:600;min-height:40px;flex:none}
+  .palette-btn{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1.5px solid var(--line);color:var(--ink-soft);border-radius:10px;padding:8px 12px;font-weight:600;min-height:44px;flex:none}
   .palette-btn:hover{color:var(--ink)}
   @media (max-width:640px){ .palette-btn{margin-left:auto} .palette-btn .pb-label{display:none} .palette-btn kbd{display:none} }
 
@@ -322,12 +322,12 @@
   /* ---------- extra filters + active filter chips ---------- */
   .filters-row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end;margin-top:14px}
   .f-field{display:flex;flex-direction:column;gap:5px;font-size:.85rem;font-weight:600;color:var(--ink-soft)}
-  .f-field select{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:8px 10px;font:inherit;font-size:.95rem;font-weight:500;min-height:40px}
+  .f-field select{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:8px 10px;font:inherit;font-size:.95rem;font-weight:500;min-height:44px}
   .active-filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
   .afchip{display:inline-flex;align-items:center;gap:6px;background:var(--surface2);color:var(--ink);border-radius:10px;padding:5px 6px 5px 12px;font-size:.88rem;font-weight:600}
   .af-x{width:26px;height:26px;min-height:26px;border:0;border-radius:8px;background:transparent;color:var(--ink-soft);display:grid;place-items:center;font-size:.78rem;padding:0}
   .af-x:hover{background:var(--surface);color:var(--ink)}
-  .af-clear{border:0;background:none;color:var(--accent);font-weight:700;padding:6px 8px;min-height:32px}
+  .af-clear{border:0;background:none;color:var(--accent);font-weight:700;padding:6px 8px;min-height:44px}
 
   /* ---------- empty state ---------- */
   .empty-icon{width:46px;height:46px;color:var(--ink-soft);margin:0 auto 12px}
@@ -339,7 +339,7 @@
   .palette{background:var(--bg);border-radius:16px;max-width:560px;width:100%;box-shadow:var(--shadow);overflow:hidden;margin-top:6vh;height:fit-content}
   .palette-search{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line)}
   .palette-search svg{flex:none;color:var(--ink-soft)}
-  .palette-search input{flex:1;border:0;background:transparent;color:var(--ink);font:inherit;font-size:1.05rem;outline:none;min-width:0}
+  .palette-search input{flex:1;border:0;background:transparent;color:var(--ink);font:inherit;font-size:1.05rem;outline:none;min-width:0;min-height:44px}
   .palette-search input::placeholder{color:var(--ink-soft)}
   .palette-list{list-style:none;margin:0;padding:8px;max-height:46vh;overflow-y:auto}
   .palette-list button{display:flex;width:100%;align-items:center;gap:10px;text-align:left;background:none;border:0;color:var(--ink);padding:11px 12px;border-radius:10px;min-height:44px;font-weight:500}
@@ -358,7 +358,7 @@
   /* ---------- toast with action ---------- */
   .toast{display:flex;align-items:center;gap:10px;max-width:calc(100% - 24px);text-align:left}
   .toast.show{pointer-events:auto}
-  .toast button{border:0;background:none;color:var(--gold);font-weight:700;padding:4px 8px;min-height:32px;flex:none}
+  .toast button{border:0;background:none;color:var(--gold);font-weight:700;padding:4px 8px;min-height:44px;flex:none}
 
   /* ---------- contact form validation ---------- */
   .field-error{display:block;color:#B3261E;font-size:.88rem;font-weight:500;margin-top:6px}
@@ -462,6 +462,7 @@
     .contact-form{padding:18px}
     footer .cols{flex-direction:column;gap:22px}
     .af-x{width:44px;height:44px;min-height:44px}
+    footer a,footer .footlink{min-height:44px}
     .palette-foot{display:none}
     #toTop{right:12px;bottom:12px}
   }
@@ -494,7 +495,7 @@
   @media (prefers-reduced-motion: reduce){ *{transition:none!important;animation:none!important;scroll-behavior:auto!important} }
 
   /* ---------- admin panel ---------- */
-  .btn.small{padding:8px 14px;min-height:40px}
+  .btn.small{padding:8px 14px;min-height:44px}
   .btn.danger{background:#B3261E;color:#fff}
   .btn.danger:hover{filter:brightness(1.08)}
   .admin-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
