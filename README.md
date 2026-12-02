@@ -8,7 +8,7 @@ Easy western recipes with step-by-step guides, photos and cooking times.
 
 ## What's inside
 
-- 22 recipes — special, trending, Gen Z-favourite and super-fast dishes, mostly western
+- 24 recipes — special, trending, Gen Z-favourite and super-fast dishes, mostly western (22 live on the site; 2 new ones — Hot Honey Cottage Cheese Sweet Potato Bowl and Marry Me Chicken Pasta — appear once seeded in Supabase, see `tasty-plate-new-recipes.sql`)
 - Search and filters, servings adjuster, deep links to every recipe
 - Fully responsive — made for phones first
 - Google AdSense ready

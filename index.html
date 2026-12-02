@@ -93,6 +93,1223 @@
   ]
 }
 </script>
+<!-- Structured data: full Recipe schema for all 22 recipes, in the served HTML
+     so search crawlers see it without running JavaScript. The per-recipe block
+     injected by recipeLd() when a recipe opens stays as-is for deep links. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-dumpling-lasagna",
+      "name": "Dumpling Lasagna",
+      "description": "The viral TikTok dumpling lasagna — juicy soup-dumpling flavour, layered like lasagna. No folding, no fuss.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/dumpling-lasagna.jpeg"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-dumpling-lasagna",
+      "recipeCategory": "Mains",
+      "recipeCuisine": "Western",
+      "totalTime": "PT30M",
+      "recipeYield": "4 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "480 calories"
+      },
+      "recipeIngredient": [
+        "500 g ground pork (or ground chicken)",
+        "24 wonton wrappers (dumpling wrappers)",
+        "3 tbsp soy sauce, plus more to serve",
+        "1 tbsp sesame oil",
+        "1 tsp fresh ginger, grated",
+        "2 cloves garlic, finely chopped",
+        "3 spring onions, finely chopped",
+        "100 g napa cabbage or normal cabbage, very finely chopped",
+        "0.5 tsp black pepper",
+        "120 ml water or chicken stock, for steaming",
+        "2 tbsp chilli oil, to serve",
+        "1 tsp sesame seeds, to serve"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Put the pork, soy sauce, sesame oil, ginger, garlic, spring onions, cabbage and black pepper in a big bowl. Mix well with your hands or a spoon until it is sticky and mixed all over."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Take 4 small heat-proof bowls or 1 medium oven dish. Put a spoon of water in the bottom of each bowl so the first wrapper does not stick."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Start the layers: lay 1 wonton wrapper in the bowl, spread a thin layer of pork mix on top (about 1 tbsp), then add another wrapper. Keep going — wrapper, pork, wrapper, pork — until the bowl is almost full. Finish with a wrapper on top."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour about 2 tbsp water or stock over the top of each bowl. This makes the juicy soup inside."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Put the bowls in a steamer over boiling water. Cover and steam 15–18 minutes, until the pork is cooked through and the wrappers are soft and see-through. No steamer? Put the bowls in a deep pan with 2 cm of boiling water and a lid on top."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Rest 2 minutes. Spoon chilli oil on top, add sesame seeds and extra spring onions, and eat hot with a spoon — the juicy layers are the best part."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-sushi-tacos",
+      "name": "Sushi Tacos",
+      "description": "Crispy nori taco shells with sushi rice, fresh salmon, avocado and cream cheese. A fun sushi night twist.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/sushi-tacos.jpeg"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-sushi-tacos",
+      "recipeCategory": "Mains",
+      "recipeCuisine": "Western",
+      "totalTime": "PT25M",
+      "recipeYield": "4 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "340 calories"
+      },
+      "recipeIngredient": [
+        "8 sheets nori (seaweed sheets)",
+        "300 g cooked sushi rice (short-grain rice), warm",
+        "300 g fresh salmon, skin off, cut in small cubes — use sushi-grade fish, or cooked salmon if you prefer",
+        "1 ripe avocado, sliced",
+        "100 g cream cheese, cut in small cubes",
+        "3 tbsp mayonnaise",
+        "1 tsp sriracha or hot sauce (optional)",
+        "1 tbsp soy sauce",
+        "1 tsp sesame oil",
+        "1 tsp sesame seeds",
+        "2 spring onions, finely sliced",
+        "2 tbsp oil, for frying the shells"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Cut each nori sheet in half, so you have 16 small pieces. Spread a thin layer of warm rice on one side of each piece — the rice is the glue that helps it crisp."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Heat the oil in a pan on medium heat. Lay a rice-nori piece in the pan, rice-side down. Cook 1–2 minutes until crisp. Fold it gently in half like a taco shell while it is still warm, then let it cool and stay crispy. Do the same with the rest."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mix the salmon cubes with the soy sauce and sesame oil in a small bowl."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mix the mayonnaise with the sriracha to make a quick spicy mayo."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Fill each crispy shell: a little extra rice if you like, then salmon, avocado slices and cream cheese cubes."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Put spicy mayo on top. Finish with sesame seeds and spring onions. Eat at once, while the shell is still crispy."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-garlic-pasta",
+      "name": "Creamy Garlic Pasta",
+      "description": "Soft pasta in a rich garlic cream sauce. Ready fast, tastes like a restaurant dish.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/garlic-pasta.png"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-garlic-pasta",
+      "recipeCategory": "Mains",
+      "recipeCuisine": "Western",
+      "totalTime": "PT25M",
+      "recipeYield": "4 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "620 calories"
+      },
+      "recipeIngredient": [
+        "400 g pasta (penne or spaghetti)",
+        "4 tbsp butter",
+        "6 cloves garlic, finely chopped",
+        "300 ml cooking cream",
+        "60 g Parmesan cheese, grated",
+        "1 tsp salt",
+        "0.5 tsp black pepper",
+        "2 tbsp fresh parsley, chopped"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Boil the pasta in salty water until soft but still a little firm. Save 1 cup of the pasta water, then drain the pasta."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Melt the butter in a big pan on medium heat. Add the garlic and cook 1 minute until it smells good. Do not let it turn brown."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour in the cream. Cook 3–4 minutes, stirring, until the sauce gets a little thick."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the Parmesan, salt and pepper. Stir until the cheese melts."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the pasta to the pan. Mix well. If the sauce is too thick, add a little saved pasta water."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Put parsley on top and serve hot."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-beef-burger",
+      "name": "Classic Beef Burger",
+      "description": "Juicy beef patty, melted cheese and fresh salad in a soft bun. Better than takeaway.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/beef-burger.jpeg"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-beef-burger",
+      "recipeCategory": "Mains",
+      "recipeCuisine": "Western",
+      "totalTime": "PT30M",
+      "recipeYield": "4 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "720 calories"
+      },
+      "recipeIngredient": [
+        "500 g ground beef (minced beef)",
+        "1 tsp salt",
+        "1 tsp black pepper",
+        "1 tsp garlic powder",
+        "4 slices cheddar cheese",
+        "4 burger buns",
+        "4 leaves lettuce",
+        "1 tomato, sliced",
+        "0.5 red onion, sliced",
+        "4 tbsp mayonnaise or burger sauce"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Mix the beef with salt, pepper and garlic powder. Make 4 round patties, a little wider than the buns."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Heat a pan or grill on high heat. Cook the patties 3–4 minutes on each side."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Put a cheese slice on each patty for the last minute, so it melts."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Toast the buns in the same pan for 1 minute until golden."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Spread sauce on the buns. Add lettuce, the patty, tomato and onion."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Close the burger and serve at once, with fries if you like."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-pancakes",
+      "name": "Fluffy Pancakes with Honey",
+      "description": "Tall, soft pancakes with honey and berries. The perfect slow morning breakfast.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/pancakes.jpeg"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-pancakes",
+      "recipeCategory": "Breakfast",
+      "recipeCuisine": "Western",
+      "totalTime": "PT20M",
+      "recipeYield": "4 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "480 calories"
+      },
+      "recipeIngredient": [
+        "250 g plain flour",
+        "2 tbsp sugar",
+        "2 tsp baking powder",
+        "0.5 tsp salt",
+        "300 ml milk",
+        "2 eggs",
+        "3 tbsp melted butter, plus more for the pan",
+        "4 tbsp honey, to serve",
+        "100 g fresh berries, to serve"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Mix the flour, sugar, baking powder and salt in a big bowl."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In another bowl, mix the milk, eggs and melted butter."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour the wet mix into the flour mix. Stir only until it comes together — small lumps are fine."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Heat a pan on medium heat with a little butter. Pour in a small ladle of batter for each pancake."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cook until you see bubbles on top, about 2 minutes. Turn and cook 1 more minute."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stack the pancakes, pour honey over them and add berries."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-chicken-alfredo",
+      "name": "Chicken Alfredo Pasta",
+      "description": "Golden chicken on creamy Parmesan pasta. A family favourite that never fails.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/chicken-alfredo.jpeg"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-chicken-alfredo",
+      "recipeCategory": "Mains",
+      "recipeCuisine": "Western",
+      "totalTime": "PT35M",
+      "recipeYield": "4 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "780 calories"
+      },
+      "recipeIngredient": [
+        "400 g fettuccine or penne pasta",
+        "2 chicken breasts (about 500 g)",
+        "1 tsp salt",
+        "1 tsp black pepper",
+        "1 tsp paprika",
+        "2 tbsp olive oil",
+        "3 tbsp butter",
+        "3 cloves garlic, chopped",
+        "300 ml cooking cream",
+        "80 g Parmesan cheese, grated",
+        "2 tbsp parsley, chopped"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Boil the pasta in salty water. Save 1 cup of pasta water, then drain."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Rub the chicken with salt, pepper and paprika. Cook in olive oil 6–7 minutes each side until golden and cooked through. Rest 5 minutes, then slice."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In the same pan, melt the butter and cook the garlic for 1 minute."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the cream and cook 3 minutes. Stir in the Parmesan until it melts into a smooth sauce."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mix the pasta into the sauce. Add a little pasta water if it is too thick."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve the pasta with chicken slices and parsley on top."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-lava-cake",
+      "name": "Chocolate Lava Cake",
+      "description": "Warm chocolate cake with a soft, flowing centre. Serve with ice cream.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/lava-cake.webp"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-lava-cake",
+      "recipeCategory": "Desserts",
+      "recipeCuisine": "Western",
+      "totalTime": "PT25M",
+      "recipeYield": "4 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "450 calories"
+      },
+      "recipeIngredient": [
+        "170 g dark chocolate",
+        "115 g butter, plus more for the cups",
+        "2 eggs",
+        "2 egg yolks",
+        "60 g sugar",
+        "1 pinch salt",
+        "40 g plain flour",
+        "1 tsp cocoa powder, for the cups",
+        "4 scoops vanilla ice cream, to serve"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Heat the oven to 220°C. Rub butter inside 4 small oven cups and dust with cocoa powder."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Melt the chocolate and butter together until smooth. Let it cool a little."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Beat the eggs, yolks, sugar and salt until pale and thick."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mix the chocolate into the eggs, then fold in the flour gently."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Fill the cups. Bake 11–12 minutes — the edges must be firm but the centre still soft and wobbly."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Rest 1 minute, turn each cake out onto a plate, and serve at once with ice cream."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-caesar-salad",
+      "name": "Chicken Caesar Salad",
+      "description": "Crisp lettuce, grilled chicken, crunchy croutons and creamy Caesar dressing.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/caesar-salad.png"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-caesar-salad",
+      "recipeCategory": "Healthy",
+      "recipeCuisine": "Western",
+      "totalTime": "PT20M",
+      "recipeYield": "2 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "420 calories"
+      },
+      "recipeIngredient": [
+        "2 chicken breasts",
+        "1 tbsp olive oil",
+        "1 large romaine lettuce",
+        "50 g Parmesan cheese, shaved",
+        "80 g croutons (small crispy bread cubes)",
+        "120 g mayonnaise",
+        "1 tbsp lemon juice",
+        "1 tsp Dijon mustard",
+        "1 clove garlic, very finely chopped",
+        "0.5 tsp black pepper"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Rub the chicken with oil, salt and pepper. Grill or pan-fry 6 minutes each side until cooked. Rest, then slice."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mix the mayonnaise, lemon juice, mustard, garlic and pepper to make the dressing. Add 1–2 tbsp water to make it pourable."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Wash and dry the lettuce well. Tear it into big pieces in a large bowl."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour most of the dressing over the lettuce and mix with your hands or tongs."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the chicken, croutons and Parmesan on top. Serve with the rest of the dressing."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-pizza",
+      "name": "Margherita Pizza",
+      "description": "Thin crispy base, sweet tomato sauce, melted mozzarella and fresh basil.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/pizza.jpeg"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-pizza",
+      "recipeCategory": "Mains",
+      "recipeCuisine": "Western",
+      "totalTime": "PT45M",
+      "recipeYield": "2 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "640 calories"
+      },
+      "recipeIngredient": [
+        "300 g plain flour",
+        "1 tsp instant yeast",
+        "1 tsp salt",
+        "200 ml warm water",
+        "1 tbsp olive oil, plus more for the tray",
+        "200 g tomato passata or crushed tomatoes",
+        "1 clove garlic, finely chopped",
+        "200 g mozzarella cheese, torn into pieces",
+        "8 leaves fresh basil",
+        "0.5 tsp dried oregano"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Mix flour, yeast and salt. Add warm water and oil, and knead 8 minutes until smooth. Cover and rest 30 minutes."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Heat the oven as hot as it goes (250°C or more) with a tray inside."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mix the tomatoes with garlic, oregano and a pinch of salt for the sauce."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Roll the dough thin on a floured surface. Put it on the hot tray."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Spread the sauce, add mozzarella, and bake 10–12 minutes until the base is crisp and the cheese bubbles."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add fresh basil leaves and a little olive oil. Slice and serve."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-salmon",
+      "name": "Grilled Salmon with Lemon",
+      "description": "Crispy skin, soft pink middle, fresh lemon. Healthy food that tastes great.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/salmon.jpeg"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-salmon",
+      "recipeCategory": "Healthy",
+      "recipeCuisine": "Western",
+      "totalTime": "PT25M",
+      "recipeYield": "4 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "380 calories"
+      },
+      "recipeIngredient": [
+        "4 fillets salmon (about 150 g each)",
+        "1 tbsp olive oil",
+        "1 tsp salt",
+        "0.5 tsp black pepper",
+        "1 tsp garlic powder",
+        "1 lemon, half juiced, half in wedges",
+        "2 tbsp fresh parsley or dill, chopped",
+        "300 g green salad or vegetables, to serve"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Dry the salmon well with kitchen paper. Rub with oil, salt, pepper and garlic powder."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Heat a pan on medium-high heat until hot."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Put the salmon in skin-side down. Press gently for 10 seconds. Cook 5–6 minutes without moving it."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Turn once and cook 1–2 minutes more. The middle should still look soft and pink."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Squeeze lemon juice over the fish, add the herbs, and rest 2 minutes."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve with salad or vegetables and lemon wedges."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-muffins",
+      "name": "Blueberry Muffins",
+      "description": "Soft, golden muffins full of juicy blueberries. Great for breakfast or a snack.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/muffins.png"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-muffins",
+      "recipeCategory": "Desserts",
+      "recipeCuisine": "Western",
+      "totalTime": "PT35M",
+      "recipeYield": "12 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "240 calories"
+      },
+      "recipeIngredient": [
+        "280 g plain flour",
+        "150 g sugar",
+        "2 tsp baking powder",
+        "0.5 tsp salt",
+        "120 ml milk",
+        "2 eggs",
+        "115 g melted butter",
+        "1 tsp vanilla essence",
+        "200 g fresh or frozen blueberries",
+        "1 tbsp flour, to coat the berries"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Heat the oven to 190°C. Put paper cases in a 12-cup muffin tray."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mix the flour, sugar, baking powder and salt in a big bowl."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In another bowl mix the milk, eggs, melted butter and vanilla. Pour into the flour bowl and stir just until mixed."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Toss the blueberries in 1 tbsp flour, then fold them gently into the batter."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Fill each case almost to the top. Bake 20–22 minutes until golden and a toothpick comes out clean."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cool 10 minutes before eating — the berries inside are very hot."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-tacos",
+      "name": "Beef Tacos",
+      "description": "Spiced beef, crunchy shells, fresh toppings. A fun dinner everyone builds themselves.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/tacos.jpeg"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-tacos",
+      "recipeCategory": "Mains",
+      "recipeCuisine": "Western",
+      "totalTime": "PT25M",
+      "recipeYield": "4 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "540 calories"
+      },
+      "recipeIngredient": [
+        "500 g ground beef",
+        "1 onion, finely chopped",
+        "2 tsp paprika",
+        "1 tsp cumin",
+        "1 tsp garlic powder",
+        "0.5 tsp chilli powder (more if you like it hot)",
+        "8 taco shells or small tortillas",
+        "100 g cheddar cheese, grated",
+        "100 g lettuce, shredded",
+        "2 tomatoes, chopped",
+        "100 ml sour cream or yogurt"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Cook the onion in a little oil for 3 minutes. Add the beef and cook until brown, breaking it into small pieces."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add paprika, cumin, garlic powder, chilli and salt. Add 3 tbsp water and cook 3 more minutes."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Warm the taco shells in the oven for 3–4 minutes so they are crisp."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Put the beef, cheese, lettuce, tomato and sour cream in separate bowls."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Fill each shell with beef first, then the toppings you like. Eat at once."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-tomato-soup",
+      "name": "Creamy Tomato Soup",
+      "description": "Smooth, warm tomato soup with basil and a little cream. Perfect with grilled cheese.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/tomato-soup.jpeg"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-tomato-soup",
+      "recipeCategory": "Healthy",
+      "recipeCuisine": "Western",
+      "totalTime": "PT40M",
+      "recipeYield": "4 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "290 calories"
+      },
+      "recipeIngredient": [
+        "1 tbsp olive oil",
+        "1 onion, chopped",
+        "3 cloves garlic, chopped",
+        "800 g tinned chopped tomatoes (2 tins)",
+        "250 ml vegetable or chicken stock",
+        "1 tsp sugar",
+        "1 tsp salt",
+        "100 ml cooking cream",
+        "10 leaves fresh basil, plus more to serve",
+        "4 slices bread, for grilled cheese to serve"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Cook the onion in olive oil on medium heat for 6–7 minutes until soft."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the garlic and cook 1 minute. Add the tomatoes, stock, sugar and salt."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cook gently for 20 minutes, stirring sometimes."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the basil and blend until completely smooth."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir in the cream. Taste and add more salt if needed. Heat 2 more minutes — do not boil hard."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve with a swirl of cream, basil leaves and grilled cheese on the side."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-banana-bread",
+      "name": "Banana Bread",
+      "description": "Moist, sweet banana bread. The best way to use bananas that are too ripe to eat.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/banana-bread.png"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-banana-bread",
+      "recipeCategory": "Desserts",
+      "recipeCuisine": "Western",
+      "totalTime": "PT60M",
+      "recipeYield": "8 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "310 calories"
+      },
+      "recipeIngredient": [
+        "3 very ripe bananas",
+        "115 g melted butter",
+        "150 g sugar",
+        "1 egg",
+        "1 tsp vanilla essence",
+        "1 tsp baking soda",
+        "0.5 tsp cinnamon",
+        "1 pinch salt",
+        "190 g plain flour"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Heat the oven to 175°C. Line a loaf tin with baking paper."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mash the bananas with a fork in a big bowl until smooth."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mix in the melted butter, sugar, egg and vanilla."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the baking soda, cinnamon, salt and flour. Stir just until mixed — do not overmix."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour into the tin. Bake 50–55 minutes, until a toothpick in the middle comes out clean."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cool in the tin for 15 minutes, then slice. Warm slices are best."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-avocado-toast",
+      "name": "Avocado Toast with Egg",
+      "description": "Creamy avocado and a golden egg on crunchy toast. Fresh, fast and filling.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/avocado-toast.jpeg"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-avocado-toast",
+      "recipeCategory": "Breakfast",
+      "recipeCuisine": "Western",
+      "totalTime": "PT10M",
+      "recipeYield": "2 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "320 calories"
+      },
+      "recipeIngredient": [
+        "2 slices thick bread, sourdough if you can",
+        "1 ripe avocado",
+        "2 eggs",
+        "0.5 lemon, juiced",
+        "1 pinch salt and black pepper",
+        "0.5 tsp chilli flakes (optional)",
+        "1 tsp olive oil or butter, for the eggs"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Toast the bread until golden and crisp."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mash the avocado with lemon juice, salt and pepper. Keep it a little chunky."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Fry the eggs in oil or butter until the white is set but the yolk is still soft, about 3 minutes."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Spread the avocado thick on the toast. Put an egg on each slice."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Finish with chilli flakes and a little more pepper. Eat at once."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-bolognese",
+      "name": "Spaghetti Bolognese",
+      "description": "Rich, slow meat sauce on spaghetti with Parmesan. A true family classic.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/bolognese.jpeg"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-bolognese",
+      "recipeCategory": "Mains",
+      "recipeCuisine": "Western",
+      "totalTime": "PT50M",
+      "recipeYield": "4 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "690 calories"
+      },
+      "recipeIngredient": [
+        "400 g spaghetti",
+        "500 g ground beef",
+        "1 tbsp olive oil",
+        "1 onion, finely chopped",
+        "2 carrots, finely chopped",
+        "3 cloves garlic, chopped",
+        "400 g tinned chopped tomatoes",
+        "2 tbsp tomato paste",
+        "200 ml beef stock",
+        "1 tsp dried oregano",
+        "40 g Parmesan, grated, to serve"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Cook the onion and carrots in olive oil for 7 minutes until soft."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the garlic, then the beef. Cook until the beef is brown all over."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the tomato paste and cook 1 minute. Add the tomatoes, stock and oregano."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cook on low heat for 30 minutes, stirring sometimes, until the sauce is thick and rich. Add salt and pepper."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Boil the spaghetti in salty water. Save a cup of the water."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mix the spaghetti with the sauce and a splash of pasta water. Serve with Parmesan."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-french-toast",
+      "name": "French Toast with Berries",
+      "description": "Golden, soft-centred French toast with maple syrup and fresh berries. A weekend favourite.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/french-toast.jpeg"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-french-toast",
+      "recipeCategory": "Breakfast",
+      "recipeCuisine": "Western",
+      "totalTime": "PT20M",
+      "recipeYield": "4 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "410 calories"
+      },
+      "recipeIngredient": [
+        "8 slices thick white bread or brioche",
+        "3 eggs",
+        "150 ml milk",
+        "2 tbsp sugar",
+        "1 tsp vanilla essence",
+        "1 tsp cinnamon",
+        "1 pinch salt",
+        "2 tbsp butter, for frying",
+        "4 tbsp maple syrup, to serve",
+        "150 g mixed fresh berries, to serve"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Whisk the eggs, milk, sugar, vanilla, cinnamon and salt in a wide, shallow dish."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Heat a big pan on medium heat and melt a little butter."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Dip one slice of bread in the egg mix for about 10 seconds on each side. It should be wet all over but not falling apart."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Fry the slice 2–3 minutes on each side until deep golden. Repeat with the rest, adding more butter as needed."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve warm in stacks, with maple syrup poured over and berries on top."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-bbq-wings",
+      "name": "BBQ Chicken Wings",
+      "description": "Sticky, shiny barbecue wings from the oven. Perfect for sharing, games night or dinner.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/bbq-wings.jpeg"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-bbq-wings",
+      "recipeCategory": "Mains",
+      "recipeCuisine": "Western",
+      "totalTime": "PT50M",
+      "recipeYield": "4 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "560 calories"
+      },
+      "recipeIngredient": [
+        "1000 g chicken wings",
+        "1 tbsp baking powder",
+        "1 tsp salt",
+        "1 tsp black pepper",
+        "1 tsp paprika",
+        "1 tsp garlic powder",
+        "200 ml barbecue sauce",
+        "1 tbsp honey",
+        "1 tbsp butter, melted"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Heat the oven to 200°C. Line a big tray with foil and put a rack on top if you have one."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Dry the wings very well with kitchen paper. Mix them with the baking powder, salt, pepper, paprika and garlic powder."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Spread the wings on the tray with space between them. Bake 40 minutes, turning once halfway, until crisp and golden."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mix the barbecue sauce, honey and melted butter. Brush it all over the wings."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake 5 more minutes, brush with sauce again, and bake a final 5 minutes until sticky and shiny."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Rest 5 minutes and serve hot, with extra sauce for dipping."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-tiramisu",
+      "name": "Classic Tiramisu",
+      "description": "Coffee-soaked sponge, soft mascarpone cream and cocoa on top. No baking needed.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/tiramisu.webp"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-tiramisu",
+      "recipeCategory": "Desserts",
+      "recipeCuisine": "Western",
+      "totalTime": "PT30M",
+      "recipeYield": "8 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "430 calories"
+      },
+      "recipeIngredient": [
+        "500 g mascarpone cheese",
+        "300 ml double cream (heavy cream)",
+        "80 g sugar",
+        "1 tsp vanilla essence",
+        "300 ml strong coffee, cooled",
+        "200 g ladyfinger biscuits (savoiardi)",
+        "2 tbsp cocoa powder, for dusting"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Beat the cream with the sugar and vanilla until it makes soft peaks."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the mascarpone and fold it in gently until smooth. Do not beat hard or it can split."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour the cold coffee into a shallow dish. Dip each ladyfinger in for just 1–2 seconds — no longer."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cover the bottom of a dish (about 20 × 20 cm) with a layer of dipped biscuits."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Spread half the cream over the biscuits. Add a second layer of dipped biscuits, then the rest of the cream."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Smooth the top, cover, and chill in the fridge at least 4 hours — overnight is best."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Dust a thick layer of cocoa powder over the top just before serving."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-greek-salad",
+      "name": "Greek Salad",
+      "description": "Tomatoes, cucumber, olives and feta with lemon and oregano. Fresh in 15 minutes.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/greek-salad.webp"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-greek-salad",
+      "recipeCategory": "Healthy",
+      "recipeCuisine": "Western",
+      "totalTime": "PT15M",
+      "recipeYield": "4 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "260 calories"
+      },
+      "recipeIngredient": [
+        "4 ripe tomatoes, cut in wedges",
+        "1 cucumber, cut in thick half-slices",
+        "1 green pepper, sliced",
+        "0.5 red onion, thinly sliced",
+        "150 g feta cheese, in one block or big chunks",
+        "100 g Kalamata or black olives",
+        "4 tbsp extra virgin olive oil",
+        "1 tbsp lemon juice or red wine vinegar",
+        "1 tsp dried oregano",
+        "0.5 tsp salt"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Put the tomatoes, cucumber, pepper and onion in a big bowl."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the olives and mix gently with your hands."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Lay the feta on top in big chunks — do not crumble it small."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour over the olive oil and lemon juice. Sprinkle with oregano and salt."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Rest 10 minutes so the juices mix, then serve with bread to mop them up."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-grilled-cheese",
+      "name": "Grilled Cheese Sandwich",
+      "description": "Crispy golden bread and cheese that stretches. Best dipped in tomato soup.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/grilled-cheese.jpeg"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-grilled-cheese",
+      "recipeCategory": "Quick",
+      "recipeCuisine": "Western",
+      "totalTime": "PT15M",
+      "recipeYield": "2 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "520 calories"
+      },
+      "recipeIngredient": [
+        "4 slices thick white bread or sourdough",
+        "150 g cheddar cheese, grated or sliced",
+        "50 g mozzarella cheese, grated (for the stretch)",
+        "2 tbsp soft butter",
+        "1 tsp mayonnaise (optional, for extra crisp bread)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Butter one side of every slice of bread, right to the edges. If using mayonnaise, spread a thin layer on the same side."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Put two slices in a cold pan, butter-side down. Cover them thickly with both cheeses."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Put the other slices on top, butter-side up."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Turn the heat to low-medium. Cook 3–4 minutes until the bottom is deep golden."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Turn carefully and cook 3 more minutes, pressing gently, until the cheese is fully melted and stretchy."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cut in half diagonally and serve at once — tomato soup on the side is the classic partner."
+        }
+      ]
+    },
+    {
+      "@type": "Recipe",
+      "@id": "https://tasty-plate-bice.vercel.app/#recipe-choc-chip-cookies",
+      "name": "Chocolate Chip Cookies",
+      "description": "Crisp edges, soft chewy middle, pools of melted chocolate. Warm from the oven is best.",
+      "image": [
+        "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/choc-chip-cookies.webp"
+      ],
+      "url": "https://tasty-plate-bice.vercel.app/#recipe-choc-chip-cookies",
+      "recipeCategory": "Desserts",
+      "recipeCuisine": "Western",
+      "totalTime": "PT30M",
+      "recipeYield": "12 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "280 calories"
+      },
+      "recipeIngredient": [
+        "115 g butter, melted",
+        "100 g brown sugar",
+        "50 g white sugar",
+        "1 egg, plus 1 egg yolk",
+        "1 tsp vanilla essence",
+        "190 g plain flour",
+        "0.5 tsp baking soda",
+        "0.5 tsp salt",
+        "150 g dark chocolate chips or chunks"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Mix the melted butter with both sugars until smooth. Mix in the egg, the yolk and the vanilla."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the flour, baking soda and salt. Stir just until no dry flour is left."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Fold in the chocolate chips. Rest the dough in the fridge for 30 minutes if you have time."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Heat the oven to 180°C. Line a tray with baking paper."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Roll the dough into 12 balls and place them on the tray with space between them."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake 10–12 minutes until the edges are golden but the middles still look a little soft."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cool on the tray 10 minutes — they finish setting as they cool. Serve warm with milk."
+        }
+      ]
+    }
+  ]
+}
+</script>
 <!-- Google AdSense — publisher ca-pub-3076310103347341 (ads.txt carries the matching line) -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3076310103347341" crossorigin="anonymous"></script>
 <!-- Supabase JS client (classic UMD build) — recipes load from the database, photos from storage -->
