@@ -1532,7 +1532,7 @@
   .btn.ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
 
   /* ---------- search + filters ---------- */
-  .finder{padding:26px 0 6px}
+  .finder{padding:26px 0 6px;scroll-margin-top:120px}
   .searchbox{display:flex;align-items:center;gap:10px;background:var(--surface);border:1.5px solid var(--line);border-radius:16px;padding:6px 8px 6px 18px;box-shadow:0 4px 14px rgba(90,50,20,.06)}
   .searchbox svg{flex:none;color:var(--ink-soft)}
   .searchbox input{flex:1;border:0;background:transparent;color:var(--ink);font:inherit;font-size:1.02rem;outline:none;min-width:0;min-height:44px}
@@ -1784,7 +1784,7 @@
 
   /* recipe detail: the boxes (facts, ingredients, steps, tip) fade in
      one by one — the ones on screen first, the rest as you scroll */
-  .sheet .rvx{opacity:0;transform:translateY(14px);transition:opacity .85s ease,transform .85s ease}
+  .sheet .rvx{opacity:0;transform:translateY(8px);transition:opacity .2s ease,transform .2s ease}
   .sheet .rvx.in{opacity:1;transform:none}
   @media (prefers-reduced-motion: reduce){ .sheet .rvx{opacity:1;transform:none} }
   @media print{ .sheet .rvx{opacity:1;transform:none} }
@@ -2897,7 +2897,7 @@ function showPage(name){
   Object.keys(pageViews).forEach(function(k){ pageViews[k].classList.toggle("open", k === name); });
   document.title = PAGE_TITLES[name];
   setCurrentNav(name);
-  window.scrollTo(0, 0);
+  window.scrollTo({ top: 0, behavior: "instant" });
 }
 function showHome(){
   mainEl.style.display = "";
