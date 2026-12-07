@@ -1,0 +1,34 @@
+# Tasty Plate
+
+> Easy, delicious recipes for every day. Mostly Western favourites — pasta, burgers, pizza, cakes and more — with simple step-by-step photos.
+
+## Recipes
+
+- [Banana Bread](https://tasty-plate-bice.vercel.app/recipe/banana-bread/)
+- [Creamy Tomato Soup](https://tasty-plate-bice.vercel.app/recipe/tomato-soup/)
+- [Chicken Alfredo Pasta](https://tasty-plate-bice.vercel.app/recipe/chicken-alfredo/)
+- [Dumpling Lasagna](https://tasty-plate-bice.vercel.app/recipe/dumpling-lasagna/)
+- [Grilled Salmon with Lemon](https://tasty-plate-bice.vercel.app/recipe/salmon/)
+- [Beef Tacos](https://tasty-plate-bice.vercel.app/recipe/tacos/)
+- [BBQ Chicken Wings](https://tasty-plate-bice.vercel.app/recipe/bbq-wings/)
+- [Blueberry Muffins](https://tasty-plate-bice.vercel.app/recipe/muffins/)
+- [Spaghetti Bolognese](https://tasty-plate-bice.vercel.app/recipe/bolognese/)
+- [Margherita Pizza](https://tasty-plate-bice.vercel.app/recipe/pizza/)
+- [Greek Salad](https://tasty-plate-bice.vercel.app/recipe/greek-salad/)
+- [Fluffy Pancakes with Honey](https://tasty-plate-bice.vercel.app/recipe/pancakes/)
+- [Chocolate Chip Cookies](https://tasty-plate-bice.vercel.app/recipe/choc-chip-cookies/)
+- [French Toast with Berries](https://tasty-plate-bice.vercel.app/recipe/french-toast/)
+- [Marry Me Chicken Pasta](https://tasty-plate-bice.vercel.app/recipe/marry-me-chicken-pasta/)
+- [Chicken Caesar Salad](https://tasty-plate-bice.vercel.app/recipe/caesar-salad/)
+- [Classic Tiramisu](https://tasty-plate-bice.vercel.app/recipe/tiramisu/)
+- [Classic Beef Burger](https://tasty-plate-bice.vercel.app/recipe/beef-burger/)
+- [Sushi Tacos](https://tasty-plate-bice.vercel.app/recipe/sushi-tacos/)
+- [Avocado Toast with Egg](https://tasty-plate-bice.vercel.app/recipe/avocado-toast/)
+- [Grilled Cheese Sandwich](https://tasty-plate-bice.vercel.app/recipe/grilled-cheese/)
+- [Creamy Garlic Pasta](https://tasty-plate-bice.vercel.app/recipe/garlic-pasta/)
+- [Chocolate Lava Cake](https://tasty-plate-bice.vercel.app/recipe/lava-cake/)
+- [Hot Honey Cottage Cheese Sweet Potato Bowl](https://tasty-plate-bice.vercel.app/recipe/hot-honey-cottage-cheese-sweet-potato-bowl/)
+
+## More
+
+- [Sitemap](https://tasty-plate-bice.vercel.app/sitemap.xml)
