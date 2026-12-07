@@ -69,6 +69,7 @@ def recipe_page(recipe: dict, slug: str) -> str:
     ld["@context"] = "https://schema.org"
     ld["@id"] = page_url
     ld["url"] = page_url
+    ld["author"] = {"@type": "Person", "name": "Mahfuz Ahmed"}
     ld_json = json.dumps(ld, indent=2, ensure_ascii=False)
 
     image = (recipe.get("image") or [""])[0]
@@ -136,7 +137,7 @@ def recipe_page(recipe: dict, slug: str) -> str:
   <p><a class="back" href="/">&larr; Back to all recipes</a></p>
   <h1>{esc(name)}</h1>
   <p>{esc(recipe.get('description', ''))}</p>
-  <p class="meta">{meta_html}</p>
+  <p class="meta">By Mahfuz Ahmed &middot; {meta_html}</p>
   <img class="hero" src="{esc(image)}" alt="{esc(name)}">
   <h2>Ingredients</h2>
   <ul>
@@ -168,6 +169,20 @@ def main() -> None:
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(recipe_page(recipe, slug), encoding="utf-8")
         print(f"  wrote recipe/{slug}/")
+    sitemap_urls = [
+        f'  <url><loc>{BASE_URL}/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>'
+    ] + [
+        f'  <url><loc>{BASE_URL}/recipe/{s}/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>'
+        for s in seen
+    ]
+    sitemap_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "\n".join(sitemap_urls)
+        + '\n</urlset>\n'
+    )
+    (ROOT / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
+    print(f"Wrote sitemap.xml with {len(sitemap_urls)} URLs.")
     print("Done.")
 
 
