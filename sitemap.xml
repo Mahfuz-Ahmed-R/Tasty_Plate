@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://tasty-plate-bice.vercel.app/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://tasty-plate-bice.vercel.app/recipe/tiramisu/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tasty-plate-bice.vercel.app/recipe/banana-bread/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tasty-plate-bice.vercel.app/recipe/pancakes/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tasty-plate-bice.vercel.app/recipe/lava-cake/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tasty-plate-bice.vercel.app/recipe/avocado-toast/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tasty-plate-bice.vercel.app/recipe/grilled-cheese/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tasty-plate-bice.vercel.app/recipe/tomato-soup/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tasty-plate-bice.vercel.app/recipe/french-toast/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tasty-plate-bice.vercel.app/recipe/bbq-wings/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tasty-plate-bice.vercel.app/recipe/salmon/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tasty-plate-bice.vercel.app/recipe/chicken-alfredo/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tasty-plate-bice.vercel.app/recipe/marry-me-chicken-pasta/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tasty-plate-bice.vercel.app/recipe/tacos/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tasty-plate-bice.vercel.app/recipe/pizza/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tasty-plate-bice.vercel.app/recipe/muffins/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tasty-plate-bice.vercel.app/recipe/caesar-salad/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tasty-plate-bice.vercel.app/recipe/hot-honey-cottage-cheese-sweet-potato-bowl/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tasty-plate-bice.vercel.app/recipe/garlic-pasta/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tasty-plate-bice.vercel.app/recipe/greek-salad/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tasty-plate-bice.vercel.app/recipe/bolognese/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tasty-plate-bice.vercel.app/recipe/dumpling-lasagna/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tasty-plate-bice.vercel.app/recipe/salmon/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tasty-plate-bice.vercel.app/recipe/tacos/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tasty-plate-bice.vercel.app/recipe/bbq-wings/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tasty-plate-bice.vercel.app/recipe/muffins/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tasty-plate-bice.vercel.app/recipe/bolognese/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tasty-plate-bice.vercel.app/recipe/pizza/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tasty-plate-bice.vercel.app/recipe/greek-salad/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tasty-plate-bice.vercel.app/recipe/pancakes/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tasty-plate-bice.vercel.app/recipe/choc-chip-cookies/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tasty-plate-bice.vercel.app/recipe/french-toast/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tasty-plate-bice.vercel.app/recipe/marry-me-chicken-pasta/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tasty-plate-bice.vercel.app/recipe/caesar-salad/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tasty-plate-bice.vercel.app/recipe/tiramisu/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tasty-plate-bice.vercel.app/recipe/beef-burger/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tasty-plate-bice.vercel.app/recipe/sushi-tacos/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tasty-plate-bice.vercel.app/recipe/choc-chip-cookies/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tasty-plate-bice.vercel.app/recipe/avocado-toast/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tasty-plate-bice.vercel.app/recipe/grilled-cheese/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tasty-plate-bice.vercel.app/recipe/garlic-pasta/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tasty-plate-bice.vercel.app/recipe/lava-cake/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tasty-plate-bice.vercel.app/recipe/hot-honey-cottage-cheese-sweet-potato-bowl/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

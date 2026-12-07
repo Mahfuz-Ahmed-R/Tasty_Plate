@@ -11,6 +11,10 @@
 <meta property="og:description" content="The viral high-protein bowl of 2026 — roasted sweet potato, smooth whipped cottage cheese and a hot honey drizzle. About 40 g protein per bowl.">
 <meta property="og:url" content="https://tasty-plate-bice.vercel.app/recipe/hot-honey-cottage-cheese-sweet-potato-bowl/">
 <meta property="og:image" content="https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/hot-honey-cottage-cheese-sweet-potato-bowl.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet" />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3076310103347341" crossorigin="anonymous"></script>
 <script type="application/ld+json">
 {
   "@type": "Recipe",
@@ -77,33 +81,70 @@
 }
 </script>
 <style>
-  body { margin: 0; background: #FFF8F0; color: #2C2018;
-         font-family: Georgia, 'Times New Roman', serif; line-height: 1.6; }
-  header { background: #C05020; color: #FFF8F0; padding: 14px 20px; }
-  header a { color: #FFF8F0; text-decoration: none; font-weight: bold;
-             font-size: 1.25rem; }
-  main { max-width: 720px; margin: 0 auto; padding: 24px 20px 48px; }
-  h1 { font-size: 2rem; margin: 0.4em 0 0.2em; }
-  h2 { color: #C05020; margin-top: 1.6em; }
-  .meta { color: #6b5a4a; margin-bottom: 1em; }
-  img.hero { width: 100%; border-radius: 12px; display: block; }
-  ul, ol { padding-left: 1.4em; }
-  li { margin-bottom: 0.4em; }
-  a.back { color: #C05020; }
-  footer { text-align: center; color: #6b5a4a; padding: 24px;
-           border-top: 1px solid #ead9c8; }
+  :root{
+    --bg:#FFF8F0; --surface:#FFFFFF; --surface2:#FDF1E3;
+    --ink:#2C2018; --ink-soft:#6B5B4D; --line:#EBDCC9;
+    --accent:#BC4A24; --accent-ink:#FFFFFF; --accent-soft:#FBE3D3;
+    --shadow:0 8px 24px rgba(90,50,20,.10); --radius:12px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#1C150F; --surface:#2A2019; --surface2:#33271D;
+      --ink:#F3E9DC; --ink-soft:#C4B09A; --line:#4A3828;
+      --accent:#E07A52; --accent-ink:#241207; --accent-soft:#4A2C1D;
+      --shadow:0 8px 24px rgba(0,0,0,.45);
+    }
+  }
+  *{ box-sizing:border-box }
+  body{ margin:0; background:var(--bg); color:var(--ink);
+        font-family:"DM Sans",system-ui,-apple-system,sans-serif; font-size:16px; line-height:1.65; }
+  header.site{ position:sticky; top:0; z-index:40; background:color-mix(in srgb, var(--bg) 90%, transparent);
+               backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  .head-in{ max-width:1100px; margin:0 auto; padding:12px 20px; display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
+  .brand{ display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink);
+           font-family:"DM Serif Display",Georgia,serif; font-size:1.45rem; }
+  .brand-dot{ width:34px; height:34px; border-radius:50%; background:var(--accent); color:var(--accent-ink);
+               display:grid; place-items:center; font-size:1.1rem; }
+  nav.top{ margin-left:auto; display:flex; gap:6px; flex-wrap:wrap; }
+  nav.top a{ color:var(--ink); text-decoration:none; font-weight:600; font-size:.92rem; padding:8px 12px; border-radius:9px; }
+  nav.top a:hover{ background:var(--surface2); }
+  main{ max-width:780px; margin:0 auto; padding:28px 20px 56px; }
+  .back{ display:inline-block; color:var(--accent); text-decoration:none; font-weight:700; margin-bottom:14px; }
+  h1{ font-family:"DM Serif Display",Georgia,serif; font-size:clamp(1.9rem,4vw,2.6rem); line-height:1.15; margin:0 0 10px; }
+  .byline{ color:var(--ink-soft); font-size:.94rem; margin:0 0 14px; }
+  .pills{ display:flex; flex-wrap:wrap; gap:8px; margin-bottom:18px; }
+  .pill{ background:var(--surface2); border:1px solid var(--line); color:var(--ink); padding:4px 11px; border-radius:999px; font-size:.86rem; font-weight:600; }
+  img.hero{ width:100%; max-height:460px; object-fit:cover; border-radius:var(--radius); box-shadow:var(--shadow); display:block; margin:0 0 22px; }
+  .card{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:22px 24px; box-shadow:var(--shadow); margin-bottom:20px; }
+  h2{ font-family:"DM Serif Display",Georgia,serif; color:var(--accent); font-size:1.5rem; margin:0 0 12px; }
+  ul, ol{ padding-left:1.35em; margin:0; }
+  li{ margin-bottom:0.55em; }
+  footer{ text-align:center; color:var(--ink-soft); padding:26px 20px; border-top:1px solid var(--line); font-size:.9rem; }
+  footer a{ color:var(--accent); text-decoration:none; font-weight:600; }
 </style>
 </head>
 <body>
-<header><a href="/">&#9670; Tasty Plate</a></header>
+<header class="site">
+  <div class="head-in">
+    <a class="brand" href="/"><span class="brand-dot">&#9670;</span>Tasty Plate</a>
+    <nav class="top" aria-label="Main">
+      <a href="/">All Recipes</a>
+      <a href="/#about">About</a>
+      <a href="/#privacy">Privacy</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+  </div>
+</header>
 <main>
-  <p><a class="back" href="/">&larr; Back to all recipes</a></p>
+  <a class="back" href="/">&larr; Back to all recipes</a>
   <h1>Hot Honey Cottage Cheese Sweet Potato Bowl</h1>
-  <p>The viral high-protein bowl of 2026 — roasted sweet potato, smooth whipped cottage cheese and a hot honey drizzle. About 40 g protein per bowl.</p>
-  <p class="meta">By Mahfuz Ahmed &middot; Time: 35 min &middot; Serves: 2 servings &middot; Category: Mains &middot; Cuisine: Western &middot; Calories: 520 calories</p>
+  <p class="byline">By Mahfuz Ahmed &middot; Kitchen-tested recipe</p>
+  <p style="font-size:1.08rem;color:var(--ink-soft);margin:0 0 16px">The viral high-protein bowl of 2026 — roasted sweet potato, smooth whipped cottage cheese and a hot honey drizzle. About 40 g protein per bowl.</p>
+  <div class="pills"><span class="pill">Time: 35 min</span><span class="pill">Serves: 2 servings</span><span class="pill">Category: Mains</span><span class="pill">Cuisine: Western</span><span class="pill">Calories: 520 calories</span></div>
   <img class="hero" src="https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/recipe-images/hot-honey-cottage-cheese-sweet-potato-bowl.jpeg" alt="Hot Honey Cottage Cheese Sweet Potato Bowl">
-  <h2>Ingredients</h2>
-  <ul>
+  <section class="card">
+    <h2>Ingredients</h2>
+    <ul>
         <li>2 large sweet potatoes, peeled and cut in cubes</li>
         <li>2 tbsp olive oil</li>
         <li>1 tsp smoked paprika</li>
@@ -116,18 +157,24 @@
         <li>2 spring onions, finely sliced</li>
         <li>1 tbsp lemon juice</li>
         <li>2 tbsp roasted pumpkin seeds or chopped walnuts (optional)</li>
-  </ul>
-  <h2>Steps</h2>
-  <ol>
+    </ul>
+  </section>
+  <section class="card">
+    <h2>Steps</h2>
+    <ol>
         <li>Heat the oven to 200°C. Line a big tray with baking paper.</li>
         <li>Mix the sweet potato cubes with the olive oil, smoked paprika, garlic powder, salt and pepper. Spread them on the tray in one layer.</li>
         <li>Roast 25–30 minutes, turning once halfway, until the edges are crisp and the middle is soft.</li>
         <li>While they roast, whip the cottage cheese: blitz it in a blender or with a stick blender for 1–2 minutes until completely smooth and creamy, like thick yoghurt. Mix in the lemon juice and a pinch of salt.</li>
         <li>Divide the hot sweet potatoes between 2 bowls. Spoon the whipped cottage cheese on top.</li>
         <li>Drizzle the hot honey over everything. Finish with chilli flakes, spring onions and seeds or walnuts if you like. Eat warm.</li>
-  </ol>
+    </ol>
+  </section>
   <p><a class="back" href="/">&larr; Back to all recipes on Tasty Plate</a></p>
 </main>
-<footer>Tasty Plate &middot; Easy, delicious recipes for every day</footer>
+<footer>
+  Tasty Plate &middot; Easy, delicious recipes for every day<br>
+  <a href="/#about">About</a> &middot; <a href="/#privacy">Privacy Policy</a> &middot; <a href="/#contact">Contact (jhonskaul527@gmail.com)</a>
+</footer>
 </body>
 </html>
