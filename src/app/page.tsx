@@ -1,4 +1,6 @@
+import Link from "next/link";
 import { Suspense } from "react";
+import { CountUp, HeroSlideshow, type SlideItem } from "@/components/MotionPrimitives";
 import { fetchAllRecipes, photoUrl } from "@/lib/supabase";
 import RecipeExplorer from "@/components/RecipeExplorer";
 
@@ -7,46 +9,58 @@ export const revalidate = 60;
 export default async function HomePage() {
   const recipes = await fetchAllRecipes();
   const heroRecipe = recipes[0];
-  const heroPhoto = photoUrl(heroRecipe?.image_path || "chicken-alfredo.jpeg");
-  const marqueeText = recipes.map((r) => r.name).join("  ·  ") + "  ·  ";
+  const marqueeText = recipes.map((r) => r.name.toUpperCase()).join("  ·  ") + "  ·  ";
+
+  const slides: SlideItem[] = recipes.slice(0, 4).map((r) => ({
+    src: photoUrl(r.image_path || "chicken-alfredo.jpeg"),
+    alt: r.alt_text || r.name,
+    caption: `${r.name} — ${r.time_minutes} min`,
+    href: `/recipe/${r.slug}`,
+  }));
 
   return (
     <main id="top">
       <section className="hero">
         <div className="wrap hero-grid">
-          <div>
-            <h1>
+          <div className="hero-copy">
+            <p className="hero-kicker fade-up" style={{ animationDelay: "0.05s" }}>
+              THE DAILY KITCHEN · <CountUp target={recipes.length} /> TESTED RECIPES
+            </p>
+            <h1 className="fade-up" style={{ animationDelay: "0.12s" }}>
               Easy recipes, <em>big flavour.</em>
             </h1>
-            <p className="lead">
-              Simple, tasty food you can cook at home — mostly Western
-              favourites like creamy pasta, juicy burgers, pizza and soft cakes.
-              Clear steps, normal ingredients, no stress.
+            <p className="lead fade-up" style={{ animationDelay: "0.2s" }}>
+              Simple, honest food you can cook on a weeknight — creamy pasta,
+              juicy burgers, crisp pizza and soft cakes. Clear steps, normal
+              supermarket ingredients, zero fuss.
             </p>
-            <a className="btn" href="#recipes">
-              See the recipes ↓
-            </a>
-            <p style={{ margin: "18px 0 0", color: "var(--ink-soft)" }}>
-              {recipes.length} tested recipes ready to cook, from 10-minute
-              avocado toast to slow Sunday bolognese — plus viral favourites
-              like dumpling lasagna and marry me chicken pasta.
-            </p>
+            <div className="hero-actions fade-up" style={{ animationDelay: "0.28s" }}>
+              <a className="btn" href="#recipes">
+                Browse the index ↓
+              </a>
+              {heroRecipe && (
+                <Link className="btn ghost" href={`/recipe/${heroRecipe.slug}`}>
+                  Featured: {heroRecipe.name}
+                </Link>
+              )}
+            </div>
+            <dl className="hero-ledger fade-up" style={{ animationDelay: "0.36s" }}>
+              <div>
+                <dt>COLLECTION</dt>
+                <dd><CountUp target={recipes.length} suffix=" dishes" /></dd>
+              </div>
+              <div>
+                <dt>FORMAT</dt>
+                <dd>Step-by-step</dd>
+              </div>
+              <div>
+                <dt>SCALING</dt>
+                <dd><CountUp target={1} suffix="-tap servings" /></dd>
+              </div>
+            </dl>
           </div>
 
-          <div className="hero-photo">
-            <img
-              src={heroPhoto}
-              alt={
-                heroRecipe?.alt_text ||
-                "Creamy pasta topped with sliced seasoned chicken and parsley"
-              }
-            />
-            <span className="hero-badge hb1">
-              <span className="pulse-dot" aria-hidden="true" />
-              {recipes.length} Recipes Live
-            </span>
-            <span className="hero-badge hb2">Step-by-step guides</span>
-          </div>
+          <HeroSlideshow slides={slides} />
         </div>
       </section>
 
@@ -69,34 +83,34 @@ export default async function HomePage() {
 
       <section className="wrap">
         <div className="band">
-          <h2>Cooking made simple</h2>
-          <p>
-            Every recipe on Tasty Plate is written in plain English with
-            everyday supermarket ingredients and exact cooking times.
-          </p>
+          <div className="band-head">
+            <p className="hero-kicker">KITCHEN METHOD</p>
+            <h2>Cooking made simple</h2>
+            <p>
+              Every recipe on Tasty Plate is written in plain English with
+              everyday supermarket ingredients and exact cooking times.
+            </p>
+          </div>
           <div className="steps3">
             <div className="step3">
-              <b>
-                <span className="n">1</span> Pick a dish
-              </b>
+              <span className="n">01</span>
+              <b>Pick a dish</b>
               <p>
                 Filter by time, category or ingredients you already have in your
                 fridge.
               </p>
             </div>
             <div className="step3">
-              <b>
-                <span className="n">2</span> Adjust servings
-              </b>
+              <span className="n">02</span>
+              <b>Adjust servings</b>
               <p>
                 Cooking for two or a family of six? Scale every ingredient with
                 one tap.
               </p>
             </div>
             <div className="step3">
-              <b>
-                <span className="n">3</span> Cook &amp; enjoy
-              </b>
+              <span className="n">03</span>
+              <b>Cook &amp; enjoy</b>
               <p>
                 Follow the numbered steps, print a clean recipe sheet, or save it
                 to Pinterest.

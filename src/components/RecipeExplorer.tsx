@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { CATEGORIES, Recipe, photoUrl } from "@/lib/supabase";
@@ -306,10 +307,11 @@ export default function RecipeExplorer({ recipes }: RecipeExplorerProps) {
             {pageItems.map((r) => (
               <Link key={r.slug} href={`/recipe/${r.slug}`} className="card">
                 <div className="ph">
-                  <img
+                  <Image
                     src={photoUrl(r.image_path)}
                     alt={r.alt_text || r.name}
-                    loading="lazy"
+                    fill
+                    sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 380px"
                   />
                 </div>
                 <div className="body">

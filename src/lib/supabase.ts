@@ -1,3 +1,4 @@
+import { cache } from "react";
 import { createClient } from "@supabase/supabase-js";
 import fallbackRecipes from "@/data/fallback-recipes.json";
 
@@ -74,7 +75,7 @@ export function getFallbackRecipes(): Recipe[] {
   return fallbackRecipes as Recipe[];
 }
 
-export async function fetchAllRecipes(): Promise<Recipe[]> {
+export const fetchAllRecipes = cache(async (): Promise<Recipe[]> => {
   try {
     const sb = getSupabaseClient();
     const { data, error } = await sb
@@ -90,9 +91,9 @@ export async function fetchAllRecipes(): Promise<Recipe[]> {
   } catch {
     return getFallbackRecipes();
   }
-}
+});
 
-export async function fetchRecipeBySlug(slug: string): Promise<Recipe | null> {
+export const fetchRecipeBySlug = cache(async (slug: string): Promise<Recipe | null> => {
   try {
     const sb = getSupabaseClient();
     const { data, error } = await sb
@@ -110,7 +111,7 @@ export async function fetchRecipeBySlug(slug: string): Promise<Recipe | null> {
 
   const fallback = getFallbackRecipes().find((r) => r.slug === slug);
   return fallback || null;
-}
+});
 
 export async function fetchRecipeSlugs(): Promise<string[]> {
   const recipes = await fetchAllRecipes();
