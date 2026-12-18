@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { DM_Serif_Display, DM_Sans } from "next/font/google";
 import Script from "next/script";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -23,6 +24,7 @@ const dmSans = DM_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  alternates: { canonical: "/" },
   title: {
     default: "Tasty Plate — Easy Recipes You'll Love",
     template: "%s | Tasty Plate",
@@ -123,6 +125,7 @@ export default async function RootLayout({
         <Header recipes={quickFindRecipes} />
         {children}
         <Footer />
+        <Analytics />
       </body>
     </html>
   );
