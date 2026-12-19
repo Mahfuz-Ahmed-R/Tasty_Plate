@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Recipe, SITE_URL, photoUrl } from "@/lib/supabase";
 import { formatIngredientAmount, formatMinutes } from "@/lib/recipe-ld";
+import SocialShare from "@/components/SocialShare";
 
 interface RecipeDetailClientProps {
   recipe: Recipe;
@@ -223,6 +224,12 @@ export default function RecipeDetailClient({ recipe }: RecipeDetailClientProps) 
             <button type="button" className="btn ghost" onClick={copyLink}>
               Copy link
             </button>
+            <SocialShare
+              title={recipe.name}
+              url={pageUrl}
+              description={recipe.description}
+              onToast={showToast}
+            />
           </div>
         </div>
       </article>

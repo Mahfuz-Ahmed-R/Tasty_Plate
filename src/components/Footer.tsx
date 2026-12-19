@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import SocialShare from "@/components/SocialShare";
 
 export default function Footer() {
   const [shortcutsOpen, setShortcutsOpen] = useState(false);
@@ -31,6 +32,7 @@ export default function Footer() {
               Easy home recipes — mostly Western food, plus favourites from
               around the world.
             </p>
+            <SocialShare compact label="Share with friends" />
           </div>
           <div>
             <b
