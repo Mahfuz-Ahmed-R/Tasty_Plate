@@ -13,7 +13,7 @@
     "kcal": 480,
     "alt_text": "Dumpling lasagna in a bowl, steamed wonton layers topped with chilli oil, sesame seeds and spring onions",
     "description": "The viral TikTok dumpling lasagna — juicy soup-dumpling flavour, layered like lasagna. No folding, no fuss.",
-    "intro": "All the taste of soup dumplings, but you do not fold even one dumpling. You layer soft wonton wrappers and juicy pork filling in a bowl, steam it, and spoon it out like lasagna. It went viral for a good reason — it is fast, fun and so juicy.",
+    "intro": "All the taste of soup dumplings, but you do not fold even one dumpling. You layer soft wonton wrappers and juicy pork filling in a bowl, steam it, and spoon it out like lasagna. It went viral for a good reason — it is fast, fun and so juicy. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
     "tip": "Keep the pork layer thin — thin layers cook fast and give you more soft, juicy layers in every spoon.",
     "ingredients": [
       {
@@ -82,8 +82,9 @@
       "Take 4 small heat-proof bowls or 1 medium oven dish. Put a spoon of water in the bottom of each bowl so the first wrapper does not stick.",
       "Start the layers: lay 1 wonton wrapper in the bowl, spread a thin layer of pork mix on top (about 1 tbsp), then add another wrapper. Keep going — wrapper, pork, wrapper, pork — until the bowl is almost full. Finish with a wrapper on top.",
       "Pour about 2 tbsp water or stock over the top of each bowl. This makes the juicy soup inside.",
-      "Put the bowls in a steamer over boiling water. Cover and steam 15–18 minutes, until the pork is cooked through and the wrappers are soft and see-through. No steamer? Put the bowls in a deep pan with 2 cm of boiling water and a lid on top.",
-      "Rest 2 minutes. Spoon chilli oil on top, add sesame seeds and extra spring onions, and eat hot with a spoon — the juicy layers are the best part."
+      "Put the bowls in a steamer over boiling water. Cover and steam 15–18 minutes, until the wrappers are soft and see-through and the centre of the thickest bowl reaches 71°C/160°F for pork, or 74°C/165°F if using ground chicken (US USDA guidance). Bowl depth changes the timing — deeper bowls need longer. No steamer? Put the bowls in a deep pan with 2 cm of boiling water and a lid on top.",
+      "Rest 2 minutes. Spoon chilli oil on top, add sesame seeds and extra spring onions, and eat hot with a spoon — the juicy layers are the best part.",
+      "Food-safety note (US USDA guidance): refrigerate leftovers within 2 hours (1 hour if above 32°C/90°F), eat within 3–4 days, and reheat to 74°C/165°F."
     ],
     "image_path": "dumpling-lasagna.jpeg",
     "featured_order": 1,
@@ -104,8 +105,8 @@
     "kcal": 340,
     "alt_text": "Crispy nori sushi tacos filled with rice, salmon, avocado and spicy mayo, with sesame seeds on top",
     "description": "Crispy nori taco shells with sushi rice, fresh salmon, avocado and cream cheese. A fun sushi night twist.",
-    "intro": "A taco you eat with sushi inside it: a crispy seaweed shell, warm sushi rice, soft salmon, creamy avocado and cream cheese. It looks special, but it is ready in 25 minutes and there is no rolling at all.",
-    "tip": "Fill the tacos at the last minute — the nori stays crispy for eating, but goes soft if it sits filled for a long time.",
+    "intro": "A taco you eat with sushi inside it: a crispy seaweed shell, warm sushi rice, soft salmon, creamy avocado and cream cheese. It looks special, but it is ready in 25 minutes and there is no rolling at all. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+    "tip": "Fill the tacos at the last minute — the nori stays crispy for eating, but goes soft if it sits filled for a long time. Raw-fish safety (US FDA guidance): keep raw salmon at or below 4°C/40°F until serving, eat at once, and do not save raw-fish leftovers. Freezing controls parasites, not all bacteria. Pregnant people, young children, older adults and immunocompromised readers should choose cooked salmon cooked to 63°C/145°F.",
     "ingredients": [
       {
         "name": "nori (seaweed sheets)",
@@ -118,7 +119,7 @@
         "amount": 300
       },
       {
-        "name": "fresh salmon, skin off, cut in small cubes — use sushi-grade fish, or cooked salmon if you prefer",
+        "name": "salmon, skin off, cut in small cubes — use cooked salmon, or fish sold for raw consumption by a supplier that confirms parasite-destruction freezing; 'sushi-grade' alone is not a safety guarantee",
         "unit": "g",
         "amount": 300
       },
@@ -195,7 +196,7 @@
     "kcal": 620,
     "alt_text": "A plate of creamy pasta with herbs and grated cheese",
     "description": "Soft pasta in a rich garlic cream sauce. Ready fast, tastes like a restaurant dish.",
-    "intro": "This is the pasta to make when you want something warm, creamy and full of garlic flavour — with only a few simple ingredients.",
+    "intro": "This is the pasta to make when you want something warm, creamy and full of garlic flavour — with only a few simple ingredients. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
     "tip": "Add cooked chicken or mushrooms on top to make it a full meal.",
     "ingredients": [
       {
@@ -265,7 +266,7 @@
     "kcal": 720,
     "alt_text": "A cheeseburger with lettuce, tomato, onion and pickles",
     "description": "Juicy beef patty, melted cheese and fresh salad in a soft bun. Better than takeaway.",
-    "intro": "A real homemade burger: juicy in the middle, crispy at the edges, with cheese that melts over the hot patty.",
+    "intro": "A real homemade burger: juicy in the middle, crispy at the edges, with cheese that melts over the hot patty. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
     "tip": "Press the middle of each patty down a little with your thumb — the burger stays flat when it cooks.",
     "ingredients": [
       {
@@ -321,11 +322,12 @@
     ],
     "steps": [
       "Mix the beef with salt, pepper and garlic powder. Make 4 round patties, a little wider than the buns.",
-      "Heat a pan or grill on high heat. Cook the patties 3–4 minutes on each side.",
+      "Heat a pan or grill on high heat. Cook the patties 3–4 minutes on each side, until the centre reaches 71°C/160°F (US USDA guidance for ground beef — burgers are not steak, so the lower steak temperature does not apply). Patty thickness changes the timing, so the temperature check decides. Burgers below this temperature are undercooked ground beef; pregnant people, young children, older adults and immunocompromised readers should avoid them.",
       "Put a cheese slice on each patty for the last minute, so it melts.",
       "Toast the buns in the same pan for 1 minute until golden.",
       "Spread sauce on the buns. Add lettuce, the patty, tomato and onion.",
-      "Close the burger and serve at once, with fries if you like."
+      "Close the burger and serve at once, with fries if you like.",
+      "Food-safety note (US USDA guidance): refrigerate leftovers within 2 hours (1 hour if above 32°C/90°F), eat within 3–4 days, and reheat to 74°C/165°F."
     ],
     "image_path": "beef-burger.jpeg",
     "featured_order": 4,
@@ -345,7 +347,7 @@
     "kcal": 480,
     "alt_text": "A stack of golden pancakes with honey being poured on top",
     "description": "Tall, soft pancakes with honey and berries. The perfect slow morning breakfast.",
-    "intro": "These pancakes rise tall and stay soft inside. The secret is simple: do not mix the batter too much.",
+    "intro": "These pancakes rise tall and stay soft inside. The secret is simple: do not mix the batter too much. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
     "tip": "Keep cooked pancakes warm in a low oven (100°C) while you cook the rest.",
     "ingredients": [
       {
@@ -420,8 +422,8 @@
     "kcal": 780,
     "alt_text": "Creamy pasta topped with sliced seasoned chicken and parsley",
     "description": "Golden chicken on creamy Parmesan pasta. A family favourite that never fails.",
-    "intro": "Alfredo sauce is just cream, butter and Parmesan — simple, rich and perfect with golden chicken slices on top.",
-    "tip": "Cut the chicken and check the middle — it must be white all the way through, with no pink.",
+    "intro": "Alfredo sauce is just cream, butter and Parmesan — simple, rich and perfect with golden chicken slices on top. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+    "tip": "Use a thermometer: the thickest part of the chicken must reach 74°C/165°F. Colour alone is not a reliable safety test.",
     "ingredients": [
       {
         "name": "fettuccine or penne pasta",
@@ -481,11 +483,12 @@
     ],
     "steps": [
       "Boil the pasta in salty water. Save 1 cup of pasta water, then drain.",
-      "Rub the chicken with salt, pepper and paprika. Cook in olive oil 6–7 minutes each side until golden and cooked through. Rest 5 minutes, then slice.",
+      "Rub the chicken with salt, pepper and paprika. Cook in olive oil 6–7 minutes each side until golden and the thickest part reaches 74°C/165°F (US USDA guidance for poultry). Thick breasts take longer — butterfly or pound them even, and let the temperature check decide. Rest 5 minutes, then slice.",
       "In the same pan, melt the butter and cook the garlic for 1 minute.",
       "Add the cream and cook 3 minutes. Stir in the Parmesan until it melts into a smooth sauce.",
       "Mix the pasta into the sauce. Add a little pasta water if it is too thick.",
-      "Serve the pasta with chicken slices and parsley on top."
+      "Serve the pasta with chicken slices and parsley on top.",
+      "Food-safety note (US USDA guidance): refrigerate leftovers within 2 hours (1 hour if above 32°C/90°F) and eat within 3–4 days. Reheat leftovers to 74°C/165°F throughout, and bring the sauce to a boil, stirring as it heats. The sauce may split on reheating — that is a texture issue, not a safety sign."
     ],
     "image_path": "chicken-alfredo.jpeg",
     "featured_order": 6,
@@ -505,7 +508,7 @@
     "kcal": 450,
     "alt_text": "A chocolate lava cake with melted chocolate and vanilla ice cream",
     "description": "Warm chocolate cake with a soft, flowing centre. Serve with ice cream.",
-    "intro": "Crispy outside, liquid chocolate inside. The only hard part is the timing — a minute too long and the lava is gone.",
+    "intro": "Crispy outside, liquid chocolate inside. The only hard part is the timing — a minute too long and the lava is gone. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
     "tip": "You can make the mix early and keep the filled cups in the fridge. Bake straight from the fridge, adding 1 extra minute.",
     "ingredients": [
       {
@@ -581,7 +584,7 @@
     "kcal": 420,
     "alt_text": "Caesar salad with grilled chicken, croutons and Parmesan",
     "description": "Crisp lettuce, grilled chicken, crunchy croutons and creamy Caesar dressing.",
-    "intro": "Fresh, crunchy and full of flavour. Making the dressing yourself takes 2 minutes and tastes much better.",
+    "intro": "Fresh, crunchy and full of flavour. Making the dressing yourself takes 2 minutes and tastes much better. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
     "tip": "Dry lettuce is the secret — wet leaves make the dressing watery and it slides off.",
     "ingredients": [
       {
@@ -660,7 +663,7 @@
     "kcal": 640,
     "alt_text": "A Margherita pizza with tomato sauce, mozzarella and basil",
     "description": "Thin crispy base, sweet tomato sauce, melted mozzarella and fresh basil.",
-    "intro": "Pizza at home is easier than you think. A very hot oven is the real secret to a crispy base.",
+    "intro": "Pizza at home is easier than you think. A very hot oven is the real secret to a crispy base. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
     "tip": "Put the mozzarella on kitchen paper for 10 minutes first — dry cheese means no soggy pizza.",
     "ingredients": [
       {
@@ -740,8 +743,8 @@
     "level": "Easy",
     "kcal": 380,
     "alt_text": "A grilled salmon fillet with salad and a lemon wedge",
-    "description": "Crispy skin, soft pink middle, fresh lemon. Healthy food that tastes great.",
-    "intro": "Salmon cooks fast and needs very little — salt, pepper, lemon and a hot pan do all the work.",
+    "description": "Crispy skin, flaky salmon, fresh lemon. Healthy food that tastes great.",
+    "intro": "Salmon cooks fast and needs very little — salt, pepper, lemon and a hot pan do all the work. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
     "tip": "Do not move the fish while the skin cooks — that is how the skin becomes crispy.",
     "ingredients": [
       {
@@ -789,9 +792,10 @@
       "Dry the salmon well with kitchen paper. Rub with oil, salt, pepper and garlic powder.",
       "Heat a pan on medium-high heat until hot.",
       "Put the salmon in skin-side down. Press gently for 10 seconds. Cook 5–6 minutes without moving it.",
-      "Turn once and cook 1–2 minutes more. The middle should still look soft and pink.",
+      "Turn once and cook 1–2 minutes more, until the thickest part reaches 63°C/145°F (US USDA guidance), or the flesh is opaque and flakes easily. Fillet thickness changes the timing, so the temperature check decides. Salmon below this temperature is undercooked fish; pregnant people, young children, older adults and immunocompromised readers should avoid it.",
       "Squeeze lemon juice over the fish, add the herbs, and rest 2 minutes.",
-      "Serve with salad or vegetables and lemon wedges."
+      "Serve with salad or vegetables and lemon wedges.",
+      "Food-safety note (US USDA guidance): refrigerate leftovers within 2 hours (1 hour if above 32°C/90°F), eat within 3–4 days, and reheat to 74°C/165°F."
     ],
     "image_path": "salmon.jpeg",
     "featured_order": 10,
@@ -812,7 +816,7 @@
     "kcal": 240,
     "alt_text": "Blueberry muffins in paper cases next to fresh blueberries",
     "description": "Soft, golden muffins full of juicy blueberries. Great for breakfast or a snack.",
-    "intro": "Big soft muffins like the ones in a coffee shop — and your kitchen will smell amazing.",
+    "intro": "Big soft muffins like the ones in a coffee shop — and your kitchen will smell amazing. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
     "tip": "Coating the berries in flour stops them sinking to the bottom of the muffins.",
     "ingredients": [
       {
@@ -893,7 +897,7 @@
     "kcal": 540,
     "alt_text": "Beef tacos with cheese, lettuce and tomato in hard shells",
     "description": "Spiced beef, crunchy shells, fresh toppings. A fun dinner everyone builds themselves.",
-    "intro": "Put everything in bowls in the middle of the table and let everyone make their own taco.",
+    "intro": "Put everything in bowls in the middle of the table and let everyone make their own taco. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
     "tip": "Warm shells do not crack as easily — never skip the 3 minutes in the oven.",
     "ingredients": [
       {
@@ -953,11 +957,12 @@
       }
     ],
     "steps": [
-      "Cook the onion in a little oil for 3 minutes. Add the beef and cook until brown, breaking it into small pieces.",
-      "Add paprika, cumin, garlic powder, chilli and salt. Add 3 tbsp water and cook 3 more minutes.",
+      "Cook the onion in a little oil for 3 minutes. Add the beef and cook until brown and steaming throughout, breaking it into small pieces.",
+      "Add paprika, cumin, garlic powder, chilli and salt. Add 3 tbsp water and cook 3 more minutes, until the beef reaches 71°C/160°F (US USDA guidance for ground beef). Keep raw toppings away from raw meat while you prep.",
       "Warm the taco shells in the oven for 3–4 minutes so they are crisp.",
       "Put the beef, cheese, lettuce, tomato and sour cream in separate bowls.",
-      "Fill each shell with beef first, then the toppings you like. Eat at once."
+      "Fill each shell with beef first, then the toppings you like. Eat at once.",
+      "Food-safety note (US USDA guidance): refrigerate leftover beef within 2 hours (1 hour if above 32°C/90°F), eat within 3–4 days, and reheat to 74°C/165°F. Assemble tacos fresh; do not store filled shells."
     ],
     "image_path": "tacos.jpeg",
     "featured_order": 12,
@@ -977,7 +982,7 @@
     "kcal": 290,
     "alt_text": "A bowl of tomato soup with basil and a swirl of cream",
     "description": "Smooth, warm tomato soup with basil and a little cream. Perfect with grilled cheese.",
-    "intro": "Sweet tomatoes, soft onion and basil, blended smooth. Simple food that feels like a hug.",
+    "intro": "Sweet tomatoes, soft onion and basil, blended smooth. Simple food that feels like a hug. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
     "tip": "The small spoon of sugar is important — it balances the sharp taste of the tomatoes.",
     "ingredients": [
       {
@@ -1057,7 +1062,7 @@
     "kcal": 310,
     "alt_text": "Slices of banana bread on a board with bananas behind",
     "description": "Moist, sweet banana bread. The best way to use bananas that are too ripe to eat.",
-    "intro": "Dark, spotty bananas make the sweetest bread. One bowl, no mixer, and it keeps well for days.",
+    "intro": "Dark, spotty bananas make the sweetest bread. One bowl, no mixer, and it keeps well for days. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
     "tip": "Freeze single slices and toast them later — breakfast in 3 minutes.",
     "ingredients": [
       {
@@ -1134,7 +1139,7 @@
     "kcal": 320,
     "alt_text": "Avocado toast topped with a fried egg, with salad leaves",
     "description": "Creamy avocado and a golden egg on crunchy toast. Fresh, fast and filling.",
-    "intro": "Five ingredients, ten minutes. Add chilli flakes if you like a little heat.",
+    "intro": "Five ingredients, ten minutes. Add chilli flakes if you like a little heat. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
     "tip": "The avocado is ready when it feels soft like butter when you press it gently.",
     "ingredients": [
       {
@@ -1198,8 +1203,8 @@
     "kcal": 690,
     "alt_text": "A plate of spaghetti with rich meat sauce, cheese and basil",
     "description": "Rich, slow meat sauce on spaghetti with Parmesan. A true family classic.",
-    "intro": "The sauce needs a little time, but the work is easy — and the taste is worth every minute.",
-    "tip": "Make double sauce and freeze half — next time dinner takes only 12 minutes.",
+    "intro": "The sauce needs a little time, but the work is easy — and the taste is worth every minute. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+    "tip": "Make double sauce and freeze half — next time dinner takes only 12 minutes. Cool sauce quickly in shallow containers, refrigerate within 2 hours, eat within 3–4 days or freeze; reheat until boiling (US USDA guidance).",
     "ingredients": [
       {
         "name": "spaghetti",
@@ -1261,7 +1266,7 @@
       "Cook the onion and carrots in olive oil for 7 minutes until soft.",
       "Add the garlic, then the beef. Cook until the beef is brown all over.",
       "Add the tomato paste and cook 1 minute. Add the tomatoes, stock and oregano.",
-      "Cook on low heat for 30 minutes, stirring sometimes, until the sauce is thick and rich. Add salt and pepper.",
+      "Cook on low heat for 30 minutes, stirring sometimes, until the sauce is thick, rich and steaming throughout — at least 71°C/160°F for the ground beef (US USDA guidance). Add salt and pepper.",
       "Boil the spaghetti in salty water. Save a cup of the water.",
       "Mix the spaghetti with the sauce and a splash of pasta water. Serve with Parmesan."
     ],
@@ -1283,7 +1288,7 @@
     "kcal": 410,
     "alt_text": "Golden French toast slices with maple syrup and fresh berries",
     "description": "Golden, soft-centred French toast with maple syrup and fresh berries. A weekend favourite.",
-    "intro": "Thick bread soaked in a sweet egg and cinnamon mix, fried until golden. Crispy edges, soft middle — and the berries make it look like a café breakfast.",
+    "intro": "Thick bread soaked in a sweet egg and cinnamon mix, fried until golden. Crispy edges, soft middle — and the berries make it look like a café breakfast. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
     "tip": "Day-old bread works best — it soaks up the egg mix without breaking.",
     "ingredients": [
       {
@@ -1362,7 +1367,7 @@
     "kcal": 560,
     "alt_text": "A plate of chicken wings glazed with shiny barbecue sauce",
     "description": "Sticky, shiny barbecue wings from the oven. Perfect for sharing, games night or dinner.",
-    "intro": "The oven does the hard work: the wings cook until the skin is crisp, then get brushed with sauce twice so it turns sticky and shiny.",
+    "intro": "The oven does the hard work: the wings cook until the skin is crisp, then get brushed with sauce twice so it turns sticky and shiny. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
     "tip": "Drying the wings and the baking powder are the secret to crispy skin without frying.",
     "ingredients": [
       {
@@ -1415,9 +1420,10 @@
       "Heat the oven to 200°C. Line a big tray with foil and put a rack on top if you have one.",
       "Dry the wings very well with kitchen paper. Mix them with the baking powder, salt, pepper, paprika and garlic powder.",
       "Spread the wings on the tray with space between them. Bake 40 minutes, turning once halfway, until crisp and golden.",
-      "Mix the barbecue sauce, honey and melted butter. Brush it all over the wings.",
-      "Bake 5 more minutes, brush with sauce again, and bake a final 5 minutes until sticky and shiny.",
-      "Rest 5 minutes and serve hot, with extra sauce for dipping."
+      "Mix the barbecue sauce, honey and melted butter. Set aside a clean portion for dipping before brushing, then brush the rest all over the wings.",
+      "Bake 5 more minutes, brush with sauce again, and bake a final 5 minutes until sticky and shiny. Check the thickest wing reaches 74°C/165°F (US USDA guidance for poultry), with the thermometer not touching bone.",
+      "Rest 5 minutes and serve hot, with the reserved clean sauce for dipping. Do not serve sauce the brush returned to after touching the wings unless it has been boiled.",
+      "Food-safety note (US USDA guidance): refrigerate leftovers within 2 hours (1 hour if above 32°C/90°F), eat within 3–4 days, and reheat to 74°C/165°F."
     ],
     "image_path": "bbq-wings.jpeg",
     "featured_order": 18,
@@ -1436,8 +1442,8 @@
     "level": "Medium",
     "kcal": 430,
     "alt_text": "A slice of tiramisu with cocoa powder on top, showing the cream layers",
-    "description": "Coffee-soaked sponge, soft mascarpone cream and cocoa on top. No baking needed.",
-    "intro": "Italy's most loved dessert. It needs a few hours in the fridge, but the work itself is simple — and there is no oven at all.",
+    "description": "Coffee-soaked sponge, soft mascarpone cream and cocoa on top. Egg-free, no alcohol, no baking needed.",
+    "intro": "Italy's most loved dessert. It needs a few hours in the fridge, but the work itself is simple — and there is no oven at all. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
     "tip": "A fast dip is the whole secret — soaked biscuits turn to mush, but a quick dip keeps the layers clean.",
     "ingredients": [
       {
@@ -1483,7 +1489,8 @@
       "Cover the bottom of a dish (about 20 × 20 cm) with a layer of dipped biscuits.",
       "Spread half the cream over the biscuits. Add a second layer of dipped biscuits, then the rest of the cream.",
       "Smooth the top, cover, and chill in the fridge at least 4 hours — overnight is best.",
-      "Dust a thick layer of cocoa powder over the top just before serving."
+      "Dust a thick layer of cocoa powder over the top just before serving.",
+      "Keep refrigerated at or below 4°C/40°F, return it to the fridge within 2 hours of serving, and eat within 3–4 days (US food-storage guidance). It contains coffee/caffeine, so it may not suit children or anyone avoiding caffeine."
     ],
     "image_path": "tiramisu.webp",
     "featured_order": 19,
@@ -1504,7 +1511,7 @@
     "kcal": 260,
     "alt_text": "A bowl of Greek salad with tomatoes, cucumber, olives and feta cheese",
     "description": "Tomatoes, cucumber, olives and feta with lemon and oregano. Fresh in 15 minutes.",
-    "intro": "Big chunks, good olive oil and salty feta — a real Greek salad has no lettuce and needs no cooking at all.",
+    "intro": "Big chunks, good olive oil and salty feta — a real Greek salad has no lettuce and needs no cooking at all. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
     "tip": "Salt the tomatoes 10 minutes early — it pulls out their juice and makes a natural dressing in the bowl.",
     "ingredients": [
       {
@@ -1583,7 +1590,7 @@
     "kcal": 520,
     "alt_text": "A grilled cheese sandwich with melted cheese, next to a bowl of tomato soup",
     "description": "Crispy golden bread and cheese that stretches. Best dipped in tomato soup.",
-    "intro": "Three ingredients and a pan — but the details matter: low heat, plenty of cheese, and butter right to the edges.",
+    "intro": "Three ingredients and a pan — but the details matter: low heat, plenty of cheese, and butter right to the edges. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
     "tip": "Start with a cold pan and low heat: the bread turns golden slowly while the cheese melts all the way through.",
     "ingredients": [
       {
@@ -1638,7 +1645,7 @@
     "kcal": 280,
     "alt_text": "A stack of chocolate chip cookies with a glass of milk behind",
     "description": "Crisp edges, soft chewy middle, pools of melted chocolate. Warm from the oven is best.",
-    "intro": "The classic American cookie. Brown sugar makes them chewy, and a short rest in the fridge keeps them thick.",
+    "intro": "The classic American cookie. Brown sugar makes them chewy, and a short rest in the fridge keeps them thick. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
     "tip": "Take them out when the middle still looks slightly underdone — that is how the centre stays chewy.",
     "ingredients": [
       {
@@ -1715,7 +1722,7 @@
     "kcal": 520,
     "alt_text": "Roasted sweet potato bowl topped with smooth whipped cottage cheese, hot honey drizzle, chilli flakes and spring onions",
     "description": "The viral high-protein bowl of 2026 — roasted sweet potato, smooth whipped cottage cheese and a hot honey drizzle. About 40 g protein per bowl.",
-    "intro": "Roasted sweet potato cubes, a big spoon of whipped cottage cheese and a drizzle of hot honey — sweet, spicy, creamy and full of protein. It went viral for a good reason: it takes 35 minutes, needs one tray and one bowl, and keeps you full for hours.",
+    "intro": "Roasted sweet potato cubes, a big spoon of whipped cottage cheese and a drizzle of hot honey — sweet, spicy, creamy and full of protein. It went viral for a good reason: it takes 35 minutes, needs one tray and one bowl, and keeps you full for hours. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
     "tip": "Whip the cottage cheese really smooth — blitz it in a blender or with a stick blender until it looks like thick yoghurt. Chunky cottage cheese does not work here.",
     "ingredients": [
       {
@@ -1804,8 +1811,8 @@
     "level": "Medium",
     "kcal": 720,
     "alt_text": "Creamy sun-dried tomato chicken pasta in a pan, topped with sliced golden chicken, basil and Parmesan",
-    "description": "The number 1 viral pasta of 2026 — golden chicken in a creamy sun-dried tomato sauce with basil and Parmesan. Ready in 30 minutes.",
-    "intro": "Creamy, rich and full of sun-dried tomato flavour — this is the pasta everyone is making in 2026. Golden chicken slices sit on top of penne in a silky sauce with garlic, cream and Parmesan. It tastes like a restaurant dish, but it is one pan and 30 minutes.",
+    "description": "A viral-style creamy pasta — golden chicken in a creamy sun-dried tomato sauce with basil and Parmesan. Ready in 30 minutes.",
+    "intro": "Creamy, rich and full of sun-dried tomato flavour — this is the pasta everyone is making in 2026. Golden chicken slices sit on top of penne in a silky sauce with garlic, cream and Parmesan. It tastes like a restaurant dish, but it is one pan and 30 minutes. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
     "tip": "Do not skip the pasta water — a splash at the end makes the sauce silky and helps it stick to every piece of pasta.",
     "ingredients": [
       {
@@ -1881,11 +1888,12 @@
     ],
     "steps": [
       "Boil the penne in salty water until soft but still a little firm. Save 1 cup of the pasta water, then drain.",
-      "Rub the chicken with salt, pepper and paprika. Cook in olive oil 6–7 minutes each side until golden and cooked through. Rest 5 minutes, then slice.",
+      "Rub the chicken with salt, pepper and paprika. Cook in olive oil 6–7 minutes each side until golden and the thickest part reaches 74°C/165°F (US USDA guidance for poultry). Thick breasts take longer — butterfly or pound them even, and let the temperature check decide. Rest 5 minutes, then slice.",
       "In the same pan, cook the garlic for 1 minute. Add the sun-dried tomatoes, Italian herbs and chilli flakes and cook 1 more minute.",
       "Pour in the cream and chicken stock. Cook 3–4 minutes, stirring, until the sauce gets a little thick.",
       "Stir in the Parmesan until it melts. Add the pasta and mix well. Add a splash of saved pasta water if the sauce is too thick.",
-      "Serve the pasta with the sliced chicken on top, torn basil and extra Parmesan."
+      "Serve the pasta with the sliced chicken on top, torn basil and extra Parmesan.",
+      "Food-safety note (US USDA guidance): refrigerate leftovers within 2 hours (1 hour if above 32°C/90°F) and eat within 3–4 days. Reheat leftovers to 74°C/165°F throughout, and bring the sauce to a boil, stirring as it heats. The sauce may split on reheating — that is a texture issue, not a safety sign."
     ],
     "image_path": "marry-me-chicken-pasta.jpeg",
     "featured_order": 24,
