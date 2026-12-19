@@ -5,7 +5,7 @@ import { photoUrl } from "@/lib/supabase";
 export const metadata: Metadata = {
   title: "About Tasty Plate",
   description:
-    "Learn about Tasty Plate — simple, tested Western recipes with everyday ingredients and clear step-by-step instructions.",
+    "Learn about Tasty Plate — simple, research-based Western recipes with everyday ingredients and clear step-by-step instructions.",
 };
 
 export default function AboutPage() {
@@ -16,7 +16,7 @@ export default function AboutPage() {
           ← Back to recipes
         </Link>
         <h1>About Tasty Plate</h1>
-        <p className="updated">Simple food, clear steps, real kitchens.</p>
+        <p className="updated">Simple food, clear steps, home kitchens.</p>
         <div className="about-photo">
           <img
             src={photoUrl("chicken-alfredo.jpeg")}
@@ -34,7 +34,7 @@ export default function AboutPage() {
           <h2>What you will find here</h2>
           <ul>
             <li>Mostly Western favourites — pasta, burgers, pizza, pancakes, and cakes</li>
-            <li>Viral recipes tested for everyday home kitchens</li>
+            <li>Viral-style recipes researched for everyday home kitchens</li>
             <li>One-tap serving adjustments so you can cook for 1 or 10</li>
             <li>Clean printable recipe sheets with zero clutter</li>
           </ul>

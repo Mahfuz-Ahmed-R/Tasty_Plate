@@ -175,7 +175,7 @@ def recipe_page(recipe: dict, slug: str) -> str:
 <main>
   <a class="back" href="/">&larr; Back to all recipes</a>
   <h1>{esc(name)}</h1>
-  <p class="byline">By Mahfuz Ahmed &middot; Kitchen-tested recipe</p>
+  <p class="byline">By Mahfuz Ahmed &middot; Research-based recipe</p>
   <p style="font-size:1.08rem;color:var(--ink-soft);margin:0 0 16px">{esc(recipe.get('description', ''))}</p>
   <div class="pills">{meta_html}</div>
   <img class="hero" src="{esc(image)}" alt="{esc(name)}">
