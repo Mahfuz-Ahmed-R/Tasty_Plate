@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Recipe } from "@/lib/supabase";
+import { resolveLegacyHash } from "@/lib/legacy-hash";
 
 interface HeaderProps {
   recipes?: { slug: string; name: string; time_minutes: number; categories: string[] }[];
@@ -17,19 +18,17 @@ export default function Header({ recipes = [] }: HeaderProps) {
   const [activeIndex, setActiveIndex] = useState(0);
 
   useEffect(() => {
-    const hash = window.location.hash;
-    if (hash.startsWith("#recipe-")) {
-      const slug = hash.slice("#recipe-".length);
-      if (slug) router.replace(`/recipe/${slug}`);
-    } else if (hash === "#about") {
-      router.replace("/about");
-    } else if (hash === "#privacy") {
-      router.replace("/privacy");
-    } else if (hash === "#contact") {
-      router.replace("/contact");
-    } else if (hash === "#admin") {
-      router.replace("/admin");
+    function handleHash() {
+      const target = resolveLegacyHash(
+        window.location.hash,
+        window.location.search,
+        window.location.pathname
+      );
+      if (target) router.replace(target);
     }
+    handleHash();
+    window.addEventListener("hashchange", handleHash);
+    return () => window.removeEventListener("hashchange", handleHash);
   }, [router]);
 
   useEffect(() => {

@@ -1,4 +1,4 @@
-import { Recipe, SITE_URL, photoUrl } from "./supabase";
+import { Recipe, RatingSummary, SITE_URL, photoUrl } from "./supabase";
 
 export function formatMinutes(mins: number): string {
   if (!mins || mins <= 0) return "";
@@ -23,7 +23,7 @@ export function formatIngredientAmount(
   return String(rounded);
 }
 
-export function buildRecipeJsonLd(recipe: Recipe) {
+export function buildRecipeJsonLd(recipe: Recipe, ratingSummary?: RatingSummary | null) {
   const pageUrl = `${SITE_URL}/recipe/${recipe.slug}`;
   const img = photoUrl(recipe.image_path);
   const prepTime = `PT${Math.max(5, Math.round(recipe.time_minutes * 0.3))}M`;
@@ -49,6 +49,17 @@ export function buildRecipeJsonLd(recipe: Recipe) {
     recipeCategory: recipe.categories?.[0] || "Mains",
     recipeCuisine: "Western",
     keywords: (recipe.categories || []).join(", "),
+    ...(ratingSummary && ratingSummary.count > 0
+      ? {
+          aggregateRating: {
+            "@type": "AggregateRating",
+            ratingValue: ratingSummary.average,
+            ratingCount: ratingSummary.count,
+            bestRating: 5,
+            worstRating: 1,
+          },
+        }
+      : {}),
     ...(recipe.kcal
       ? {
           nutrition: {

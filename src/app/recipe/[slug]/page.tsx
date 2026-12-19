@@ -4,12 +4,18 @@ import { notFound } from "next/navigation";
 import {
   SITE_URL,
   fetchAllRecipes,
+  fetchRatingSummary,
   fetchRecipeBySlug,
   fetchRecipeSlugs,
   photoUrl,
 } from "@/lib/supabase";
 import { buildRecipeJsonLd, formatMinutes } from "@/lib/recipe-ld";
 import RecipeDetailClient from "@/components/RecipeDetailClient";
+import CommentsAndRatings from "@/components/CommentsAndRatings";
+import ReadingTools from "@/components/ReadingTools";
+import AuthorBox from "@/components/AuthorBox";
+import Breadcrumbs from "@/components/Breadcrumbs";
+import AdSlot from "@/components/AdSlot";
 
 export const revalidate = 60;
 
@@ -68,7 +74,10 @@ export default async function RecipePage({ params }: PageProps) {
     notFound();
   }
 
-  const allRecipes = await fetchAllRecipes();
+  const [allRecipes, ratingSummary] = await Promise.all([
+    fetchAllRecipes(),
+    fetchRatingSummary("tasty-plate", recipe.slug),
+  ]);
   const related = allRecipes
     .filter(
       (r) =>
@@ -77,7 +86,7 @@ export default async function RecipePage({ params }: PageProps) {
     )
     .slice(0, 4);
 
-  const jsonLd = buildRecipeJsonLd(recipe);
+  const jsonLd = buildRecipeJsonLd(recipe, ratingSummary);
 
   return (
     <main className="recipe-page">
@@ -86,11 +95,30 @@ export default async function RecipePage({ params }: PageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <div className="wrap">
-        <Link className="backlink" href="/#recipes">
-          ← Back to all recipes
-        </Link>
+        <Breadcrumbs
+          siteUrl={SITE_URL}
+          homeLabel="Recipes"
+          category={recipe.categories?.[0] || "Recipes"}
+          title={recipe.name}
+          currentUrl={`${SITE_URL}/recipe/${recipe.slug}`}
+        />
+        <ReadingTools
+          site="tasty-plate"
+          slug={recipe.slug}
+          title={recipe.name}
+          containerSelector="article.sheet"
+        />
 
         <RecipeDetailClient recipe={recipe} />
+
+        <AuthorBox
+          siteName="Tasty Plate"
+          nicheLine="Sharing tested, everyday recipes with clear step-by-step instructions and supermarket ingredients."
+        />
+
+        <AdSlot />
+
+        <CommentsAndRatings site="tasty-plate" slug={recipe.slug} itemLabel="recipe" />
 
         {related.length > 0 && (
           <section style={{ marginTop: 40 }} aria-label="More recipes like this">

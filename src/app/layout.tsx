@@ -7,6 +7,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollHelpers from "@/components/ScrollHelpers";
 import { SITE_URL, fetchAllRecipes, photoUrl } from "@/lib/supabase";
+import { LEGACY_HASH_BOOTSTRAP_SCRIPT } from "@/lib/legacy-hash";
 
 const fraunces = Fraunces({
   style: ["normal", "italic"],
@@ -107,6 +108,10 @@ export default async function RootLayout({
   return (
     <html lang="en" className={`${fraunces.variable} ${manrope.variable} ${ibmPlexMono.variable}`}>
       <head>
+        <script
+          id="legacy-hash-bootstrap"
+          dangerouslySetInnerHTML={{ __html: LEGACY_HASH_BOOTSTRAP_SCRIPT }}
+        />
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-744XEVGEZL"
           strategy="afterInteractive"

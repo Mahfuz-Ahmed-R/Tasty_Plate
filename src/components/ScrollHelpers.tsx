@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import ThemeToggle from "@/components/ThemeToggle";
 
 export default function ScrollHelpers() {
   const barRef = useRef<HTMLDivElement>(null);
@@ -35,6 +36,7 @@ export default function ScrollHelpers() {
         aria-hidden="true"
         style={{ width: "0%" }}
       />
+      <ThemeToggle />
       <button
         id="toTop"
         type="button"

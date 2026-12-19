@@ -2,23 +2,49 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { getSupabaseClient } from "@/lib/supabase";
 
 export default function ContactPage() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
+  const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
 
-  function handleSubmit(e: React.FormEvent) {
+  async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
-    if (!name.trim()) return setError("Please enter your name.");
-    if (!email.trim() || !email.includes("@"))
+    const cleanName = name.trim();
+    const cleanEmail = email.trim();
+    const cleanMsg = message.trim();
+
+    if (!cleanName) return setError("Please enter your name.");
+    if (!/.+@.+\..+/.test(cleanEmail))
       return setError("Please enter a valid email address.");
-    if (message.trim().length < 5)
-      return setError("Please write a short message.");
+    if (cleanMsg.length < 10)
+      return setError("Please write a message (at least 10 characters).");
+
     setError("");
-    setSent(true);
+    setSending(true);
+    try {
+      const sb = getSupabaseClient();
+      const { error: dbErr } = await sb.from("contact_messages").insert({
+        site: "tasty-plate",
+        name: cleanName.slice(0, 100),
+        email: cleanEmail.slice(0, 200),
+        message: cleanMsg.slice(0, 4000),
+        status: "new",
+      });
+      if (dbErr) {
+        setError("Could not send your message right now. Please try again.");
+        return;
+      }
+      setSent(true);
+    } catch {
+      setError("Network error while sending message. Please try again.");
+    } finally {
+      setSending(false);
+    }
   }
 
   return (
@@ -76,8 +102,8 @@ export default function ContactPage() {
               />
             </label>
             {error && <p className="field-error">{error}</p>}
-            <button className="btn" type="submit">
-              Send message
+            <button className="btn" type="submit" disabled={sending}>
+              {sending ? "Sending…" : "Send message"}
             </button>
           </form>
         )}

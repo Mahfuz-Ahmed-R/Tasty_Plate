@@ -117,3 +117,30 @@ export async function fetchRecipeSlugs(): Promise<string[]> {
   const recipes = await fetchAllRecipes();
   return recipes.map((r) => r.slug);
 }
+
+export interface RatingSummary {
+  average: number;
+  count: number;
+}
+
+export const fetchRatingSummary = cache(
+  async (site: string, slug: string): Promise<RatingSummary | null> => {
+    try {
+      const sb = getSupabaseClient();
+      const { data, error } = await sb
+        .from("post_ratings")
+        .select("rating")
+        .eq("site", site)
+        .eq("slug", slug);
+
+      if (error || !data || data.length === 0) return null;
+      const sum = data.reduce((acc: number, row: { rating: number }) => acc + row.rating, 0);
+      return {
+        average: Math.round((sum / data.length) * 10) / 10,
+        count: data.length,
+      };
+    } catch {
+      return null;
+    }
+  }
+);

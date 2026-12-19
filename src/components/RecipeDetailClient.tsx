@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Recipe, SITE_URL, photoUrl } from "@/lib/supabase";
 import { formatIngredientAmount, formatMinutes } from "@/lib/recipe-ld";
 
@@ -11,6 +11,55 @@ interface RecipeDetailClientProps {
 export default function RecipeDetailClient({ recipe }: RecipeDetailClientProps) {
   const [servings, setServings] = useState(recipe.servings || 4);
   const [toast, setToast] = useState("");
+  const [checkedIngs, setCheckedIngs] = useState<Record<number, boolean>>({});
+  const [checkedSteps, setCheckedSteps] = useState<Record<number, boolean>>({});
+  const [cookMode, setCookMode] = useState(false);
+  const wakeLockRef = useRef<{ release: () => Promise<void> } | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (wakeLockRef.current) {
+        wakeLockRef.current.release().catch(() => {});
+      }
+    };
+  }, []);
+
+  async function toggleCookMode() {
+    if (cookMode) {
+      if (wakeLockRef.current) {
+        await wakeLockRef.current.release().catch(() => {});
+        wakeLockRef.current = null;
+      }
+      setCookMode(false);
+      showToast("Cook Mode off");
+      return;
+    }
+
+    try {
+      const nav = navigator as Navigator & {
+        wakeLock?: { request: (type: "screen") => Promise<{ release: () => Promise<void> }> };
+      };
+      if (nav.wakeLock) {
+        wakeLockRef.current = await nav.wakeLock.request("screen");
+        setCookMode(true);
+        showToast("Cook Mode on — screen will stay awake");
+      } else {
+        setCookMode(true);
+        showToast("Cook Mode on");
+      }
+    } catch {
+      setCookMode(false);
+      showToast("Could not enable screen lock on this browser");
+    }
+  }
+
+  function toggleIng(idx: number) {
+    setCheckedIngs((prev) => ({ ...prev, [idx]: !prev[idx] }));
+  }
+
+  function toggleStep(idx: number) {
+    setCheckedSteps((prev) => ({ ...prev, [idx]: !prev[idx] }));
+  }
 
   const imgUrl = photoUrl(recipe.image_path);
   const pageUrl = `${SITE_URL}/recipe/${recipe.slug}`;
@@ -47,6 +96,20 @@ export default function RecipeDetailClient({ recipe }: RecipeDetailClientProps) 
           <h1>{recipe.name}</h1>
           <p className="intro">{recipe.intro || recipe.description}</p>
 
+          <div className="cook-bar">
+            <a className="btn ghost" href="#recipe-ingredients">
+              Jump to Recipe ↓
+            </a>
+            <button
+              type="button"
+              className={`btn ghost${cookMode ? " cook-active" : ""}`}
+              onClick={toggleCookMode}
+              aria-pressed={cookMode}
+            >
+              {cookMode ? "☀ Cook Mode: ON" : "☀ Cook Mode"}
+            </button>
+          </div>
+
           <div className="facts">
             <div className="fact">
               <span>Time</span>
@@ -68,7 +131,9 @@ export default function RecipeDetailClient({ recipe }: RecipeDetailClientProps) 
             ) : null}
           </div>
 
-          <h2 className="sec">Ingredients</h2>
+          <h2 className="sec" id="recipe-ingredients">
+            Ingredients
+          </h2>
           <div className="serve-row">
             <span>Servings:</span>
             <div className="adj">
@@ -98,12 +163,20 @@ export default function RecipeDetailClient({ recipe }: RecipeDetailClientProps) 
                 servings
               );
               const qty = [scaledAmt, ing.unit].filter(Boolean).join(" ");
+              const done = !!checkedIngs[idx];
               return (
-                <li key={idx}>
-                  <span>
-                    {qty ? <b>{qty} </b> : null}
-                    {ing.name}
-                  </span>
+                <li key={idx} className={done ? "check-done" : undefined}>
+                  <label className="check-label">
+                    <input
+                      type="checkbox"
+                      checked={done}
+                      onChange={() => toggleIng(idx)}
+                    />
+                    <span>
+                      {qty ? <b>{qty} </b> : null}
+                      {ing.name}
+                    </span>
+                  </label>
                 </li>
               );
             })}
@@ -111,9 +184,18 @@ export default function RecipeDetailClient({ recipe }: RecipeDetailClientProps) 
 
           <h2 className="sec">Instructions</h2>
           <ol className="steps">
-            {(recipe.steps || []).map((step, idx) => (
-              <li key={idx}>{step}</li>
-            ))}
+            {(recipe.steps || []).map((step, idx) => {
+              const done = !!checkedSteps[idx];
+              return (
+                <li
+                  key={idx}
+                  className={done ? "check-done step-clickable" : "step-clickable"}
+                  onClick={() => toggleStep(idx)}
+                >
+                  {step}
+                </li>
+              );
+            })}
           </ol>
 
           {recipe.tip ? (

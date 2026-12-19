@@ -1,5 +1,7 @@
 "use client";
 
+import ModerationPanel from "@/components/ModerationPanel";
+
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import type { Session } from "@supabase/supabase-js";
@@ -685,6 +687,7 @@ export default function AdminPage() {
                 </div>
               </form>
             )}
+            <ModerationPanel site="tasty-plate" />
           </div>
         )}
       </div>
