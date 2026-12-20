@@ -1,1903 +1,1894 @@
 [
-  {
-    "id": "f53384b2-c506-41b1-aef1-163c354d62e7",
-    "slug": "dumpling-lasagna",
-    "name": "Dumpling Lasagna",
-    "categories": [
-      "Mains",
-      "Quick"
-    ],
-    "time_minutes": 30,
-    "servings": 4,
-    "level": "Easy",
-    "kcal": 480,
-    "alt_text": "Dumpling lasagna in a bowl, steamed wonton layers topped with chilli oil, sesame seeds and spring onions",
-    "description": "The viral TikTok dumpling lasagna — juicy soup-dumpling flavour, layered like lasagna. No folding, no fuss.",
-    "intro": "All the taste of soup dumplings, but you do not fold even one dumpling. You layer soft wonton wrappers and juicy pork filling in a bowl, steam it, and spoon it out like lasagna. It went viral for a good reason — it is fast, fun and so juicy. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "Keep the pork layer thin — thin layers cook fast and give you more soft, juicy layers in every spoon.",
-    "ingredients": [
-      {
-        "name": "ground pork (or ground chicken)",
-        "unit": "g",
-        "amount": 500
-      },
-      {
-        "name": "wonton wrappers (dumpling wrappers)",
-        "unit": "",
-        "amount": 24
-      },
-      {
-        "name": "soy sauce, plus more to serve",
-        "unit": "tbsp",
-        "amount": 3
-      },
-      {
-        "name": "sesame oil",
-        "unit": "tbsp",
-        "amount": 1
-      },
-      {
-        "name": "fresh ginger, grated",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "garlic, finely chopped",
-        "unit": "cloves",
-        "amount": 2
-      },
-      {
-        "name": "spring onions, finely chopped",
-        "unit": "",
-        "amount": 3
-      },
-      {
-        "name": "napa cabbage or normal cabbage, very finely chopped",
-        "unit": "g",
-        "amount": 100
-      },
-      {
-        "name": "black pepper",
-        "unit": "tsp",
-        "amount": 0.5
-      },
-      {
-        "name": "water or chicken stock, for steaming",
-        "unit": "ml",
-        "amount": 120
-      },
-      {
-        "name": "chilli oil, to serve",
-        "unit": "tbsp",
-        "amount": 2
-      },
-      {
-        "name": "sesame seeds, to serve",
-        "unit": "tsp",
-        "amount": 1
-      }
-    ],
-    "steps": [
-      "Put the pork, soy sauce, sesame oil, ginger, garlic, spring onions, cabbage and black pepper in a big bowl. Mix well with your hands or a spoon until it is sticky and mixed all over.",
-      "Take 4 small heat-proof bowls or 1 medium oven dish. Put a spoon of water in the bottom of each bowl so the first wrapper does not stick.",
-      "Start the layers: lay 1 wonton wrapper in the bowl, spread a thin layer of pork mix on top (about 1 tbsp), then add another wrapper. Keep going — wrapper, pork, wrapper, pork — until the bowl is almost full. Finish with a wrapper on top.",
-      "Pour about 2 tbsp water or stock over the top of each bowl. This makes the juicy soup inside.",
-      "Put the bowls in a steamer over boiling water. Cover and steam 15–18 minutes, until the wrappers are soft and see-through and the centre of the thickest bowl reaches 71°C/160°F for pork, or 74°C/165°F if using ground chicken (US USDA guidance). Bowl depth changes the timing — deeper bowls need longer. No steamer? Put the bowls in a deep pan with 2 cm of boiling water and a lid on top.",
-      "Rest 2 minutes. Spoon chilli oil on top, add sesame seeds and extra spring onions, and eat hot with a spoon — the juicy layers are the best part.",
-      "Food-safety note (US USDA guidance): refrigerate leftovers within 2 hours (1 hour if above 32°C/90°F), eat within 3–4 days, and reheat to 74°C/165°F."
-    ],
-    "image_path": "dumpling-lasagna.jpeg",
-    "featured_order": 1,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "f300ee52-03a1-407c-b37d-1f7890934502",
-    "slug": "sushi-tacos",
-    "name": "Sushi Tacos",
-    "categories": [
-      "Mains",
-      "Healthy"
-    ],
-    "time_minutes": 25,
-    "servings": 4,
-    "level": "Medium",
-    "kcal": 340,
-    "alt_text": "Crispy nori sushi tacos filled with rice, salmon, avocado and spicy mayo, with sesame seeds on top",
-    "description": "Crispy nori taco shells with sushi rice, fresh salmon, avocado and cream cheese. A fun sushi night twist.",
-    "intro": "A taco you eat with sushi inside it: a crispy seaweed shell, warm sushi rice, soft salmon, creamy avocado and cream cheese. It looks special, but it is ready in 25 minutes and there is no rolling at all. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "Fill the tacos at the last minute — the nori stays crispy for eating, but goes soft if it sits filled for a long time. Raw-fish safety (US FDA guidance): keep raw salmon at or below 4°C/40°F until serving, eat at once, and do not save raw-fish leftovers. Freezing controls parasites, not all bacteria. Pregnant people, young children, older adults and immunocompromised readers should choose cooked salmon cooked to 63°C/145°F.",
-    "ingredients": [
-      {
-        "name": "nori (seaweed sheets)",
-        "unit": "sheets",
-        "amount": 8
-      },
-      {
-        "name": "cooked sushi rice (short-grain rice), warm",
-        "unit": "g",
-        "amount": 300
-      },
-      {
-        "name": "salmon, skin off, cut in small cubes — use cooked salmon, or fish sold for raw consumption by a supplier that confirms parasite-destruction freezing; 'sushi-grade' alone is not a safety guarantee",
-        "unit": "g",
-        "amount": 300
-      },
-      {
-        "name": "ripe avocado, sliced",
-        "unit": "",
-        "amount": 1
-      },
-      {
-        "name": "cream cheese, cut in small cubes",
-        "unit": "g",
-        "amount": 100
-      },
-      {
-        "name": "mayonnaise",
-        "unit": "tbsp",
-        "amount": 3
-      },
-      {
-        "name": "sriracha or hot sauce (optional)",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "soy sauce",
-        "unit": "tbsp",
-        "amount": 1
-      },
-      {
-        "name": "sesame oil",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "sesame seeds",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "spring onions, finely sliced",
-        "unit": "",
-        "amount": 2
-      },
-      {
-        "name": "oil, for frying the shells",
-        "unit": "tbsp",
-        "amount": 2
-      }
-    ],
-    "steps": [
-      "Cut each nori sheet in half, so you have 16 small pieces. Spread a thin layer of warm rice on one side of each piece — the rice is the glue that helps it crisp.",
-      "Heat the oil in a pan on medium heat. Lay a rice-nori piece in the pan, rice-side down. Cook 1–2 minutes until crisp. Fold it gently in half like a taco shell while it is still warm, then let it cool and stay crispy. Do the same with the rest.",
-      "Mix the salmon cubes with the soy sauce and sesame oil in a small bowl.",
-      "Mix the mayonnaise with the sriracha to make a quick spicy mayo.",
-      "Fill each crispy shell: a little extra rice if you like, then salmon, avocado slices and cream cheese cubes.",
-      "Put spicy mayo on top. Finish with sesame seeds and spring onions. Eat at once, while the shell is still crispy."
-    ],
-    "image_path": "sushi-tacos.jpeg",
-    "featured_order": 2,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "b756e1bc-cbbe-4451-b749-95aab41eae28",
-    "slug": "garlic-pasta",
-    "name": "Creamy Garlic Pasta",
-    "categories": [
-      "Mains",
-      "Quick"
-    ],
-    "time_minutes": 25,
-    "servings": 4,
-    "level": "Easy",
-    "kcal": 620,
-    "alt_text": "A plate of creamy pasta with herbs and grated cheese",
-    "description": "Soft pasta in a rich garlic cream sauce. Ready fast, tastes like a restaurant dish.",
-    "intro": "This is the pasta to make when you want something warm, creamy and full of garlic flavour — with only a few simple ingredients. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "Add cooked chicken or mushrooms on top to make it a full meal.",
-    "ingredients": [
-      {
-        "name": "pasta (penne or spaghetti)",
-        "unit": "g",
-        "amount": 400
-      },
-      {
-        "name": "butter",
-        "unit": "tbsp",
-        "amount": 4
-      },
-      {
-        "name": "garlic, finely chopped",
-        "unit": "cloves",
-        "amount": 6
-      },
-      {
-        "name": "cooking cream",
-        "unit": "ml",
-        "amount": 300
-      },
-      {
-        "name": "Parmesan cheese, grated",
-        "unit": "g",
-        "amount": 60
-      },
-      {
-        "name": "salt",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "black pepper",
-        "unit": "tsp",
-        "amount": 0.5
-      },
-      {
-        "name": "fresh parsley, chopped",
-        "unit": "tbsp",
-        "amount": 2
-      }
-    ],
-    "steps": [
-      "Boil the pasta in salty water until soft but still a little firm. Save 1 cup of the pasta water, then drain the pasta.",
-      "Melt the butter in a big pan on medium heat. Add the garlic and cook 1 minute until it smells good. Do not let it turn brown.",
-      "Pour in the cream. Cook 3–4 minutes, stirring, until the sauce gets a little thick.",
-      "Add the Parmesan, salt and pepper. Stir until the cheese melts.",
-      "Add the pasta to the pan. Mix well. If the sauce is too thick, add a little saved pasta water.",
-      "Put parsley on top and serve hot."
-    ],
-    "image_path": "garlic-pasta.png",
-    "featured_order": 3,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "5ff04bbe-8f3f-4808-9f82-65f674b2e694",
-    "slug": "beef-burger",
-    "name": "Classic Beef Burger",
-    "categories": [
-      "Mains"
-    ],
-    "time_minutes": 30,
-    "servings": 4,
-    "level": "Easy",
-    "kcal": 720,
-    "alt_text": "A cheeseburger with lettuce, tomato, onion and pickles",
-    "description": "Juicy beef patty, melted cheese and fresh salad in a soft bun. Better than takeaway.",
-    "intro": "A real homemade burger: juicy in the middle, crispy at the edges, with cheese that melts over the hot patty. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "Press the middle of each patty down a little with your thumb — the burger stays flat when it cooks.",
-    "ingredients": [
-      {
-        "name": "ground beef (minced beef)",
-        "unit": "g",
-        "amount": 500
-      },
-      {
-        "name": "salt",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "black pepper",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "garlic powder",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "cheddar cheese",
-        "unit": "slices",
-        "amount": 4
-      },
-      {
-        "name": "burger buns",
-        "unit": "",
-        "amount": 4
-      },
-      {
-        "name": "lettuce",
-        "unit": "leaves",
-        "amount": 4
-      },
-      {
-        "name": "tomato, sliced",
-        "unit": "",
-        "amount": 1
-      },
-      {
-        "name": "red onion, sliced",
-        "unit": "",
-        "amount": 0.5
-      },
-      {
-        "name": "mayonnaise or burger sauce",
-        "unit": "tbsp",
-        "amount": 4
-      }
-    ],
-    "steps": [
-      "Mix the beef with salt, pepper and garlic powder. Make 4 round patties, a little wider than the buns.",
-      "Heat a pan or grill on high heat. Cook the patties 3–4 minutes on each side, until the centre reaches 71°C/160°F (US USDA guidance for ground beef — burgers are not steak, so the lower steak temperature does not apply). Patty thickness changes the timing, so the temperature check decides. Burgers below this temperature are undercooked ground beef; pregnant people, young children, older adults and immunocompromised readers should avoid them.",
-      "Put a cheese slice on each patty for the last minute, so it melts.",
-      "Toast the buns in the same pan for 1 minute until golden.",
-      "Spread sauce on the buns. Add lettuce, the patty, tomato and onion.",
-      "Close the burger and serve at once, with fries if you like.",
-      "Food-safety note (US USDA guidance): refrigerate leftovers within 2 hours (1 hour if above 32°C/90°F), eat within 3–4 days, and reheat to 74°C/165°F."
-    ],
-    "image_path": "beef-burger.jpeg",
-    "featured_order": 4,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "08180672-0f64-471b-8e19-88e217c5086b",
-    "slug": "pancakes",
-    "name": "Fluffy Pancakes with Honey",
-    "categories": [
-      "Breakfast"
-    ],
-    "time_minutes": 20,
-    "servings": 4,
-    "level": "Easy",
-    "kcal": 480,
-    "alt_text": "A stack of golden pancakes with honey being poured on top",
-    "description": "Tall, soft pancakes with honey and berries. The perfect slow morning breakfast.",
-    "intro": "These pancakes rise tall and stay soft inside. The secret is simple: do not mix the batter too much. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "Keep cooked pancakes warm in a low oven (100°C) while you cook the rest.",
-    "ingredients": [
-      {
-        "name": "plain flour",
-        "unit": "g",
-        "amount": 250
-      },
-      {
-        "name": "sugar",
-        "unit": "tbsp",
-        "amount": 2
-      },
-      {
-        "name": "baking powder",
-        "unit": "tsp",
-        "amount": 2
-      },
-      {
-        "name": "salt",
-        "unit": "tsp",
-        "amount": 0.5
-      },
-      {
-        "name": "milk",
-        "unit": "ml",
-        "amount": 300
-      },
-      {
-        "name": "eggs",
-        "unit": "",
-        "amount": 2
-      },
-      {
-        "name": "melted butter, plus more for the pan",
-        "unit": "tbsp",
-        "amount": 3
-      },
-      {
-        "name": "honey, to serve",
-        "unit": "tbsp",
-        "amount": 4
-      },
-      {
-        "name": "fresh berries, to serve",
-        "unit": "g",
-        "amount": 100
-      }
-    ],
-    "steps": [
-      "Mix the flour, sugar, baking powder and salt in a big bowl.",
-      "In another bowl, mix the milk, eggs and melted butter.",
-      "Pour the wet mix into the flour mix. Stir only until it comes together — small lumps are fine.",
-      "Heat a pan on medium heat with a little butter. Pour in a small ladle of batter for each pancake.",
-      "Cook until you see bubbles on top, about 2 minutes. Turn and cook 1 more minute.",
-      "Stack the pancakes, pour honey over them and add berries."
-    ],
-    "image_path": "pancakes.jpeg",
-    "featured_order": 5,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "2a332408-6042-4477-b760-3ac63ead8bd6",
-    "slug": "chicken-alfredo",
-    "name": "Chicken Alfredo Pasta",
-    "categories": [
-      "Mains"
-    ],
-    "time_minutes": 35,
-    "servings": 4,
-    "level": "Medium",
-    "kcal": 780,
-    "alt_text": "Creamy pasta topped with sliced seasoned chicken and parsley",
-    "description": "Golden chicken on creamy Parmesan pasta. A family favourite that never fails.",
-    "intro": "Alfredo sauce is just cream, butter and Parmesan — simple, rich and perfect with golden chicken slices on top. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "Use a thermometer: the thickest part of the chicken must reach 74°C/165°F. Colour alone is not a reliable safety test.",
-    "ingredients": [
-      {
-        "name": "fettuccine or penne pasta",
-        "unit": "g",
-        "amount": 400
-      },
-      {
-        "name": "chicken breasts (about 500 g)",
-        "unit": "",
-        "amount": 2
-      },
-      {
-        "name": "salt",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "black pepper",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "paprika",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "olive oil",
-        "unit": "tbsp",
-        "amount": 2
-      },
-      {
-        "name": "butter",
-        "unit": "tbsp",
-        "amount": 3
-      },
-      {
-        "name": "garlic, chopped",
-        "unit": "cloves",
-        "amount": 3
-      },
-      {
-        "name": "cooking cream",
-        "unit": "ml",
-        "amount": 300
-      },
-      {
-        "name": "Parmesan cheese, grated",
-        "unit": "g",
-        "amount": 80
-      },
-      {
-        "name": "parsley, chopped",
-        "unit": "tbsp",
-        "amount": 2
-      }
-    ],
-    "steps": [
-      "Boil the pasta in salty water. Save 1 cup of pasta water, then drain.",
-      "Rub the chicken with salt, pepper and paprika. Cook in olive oil 6–7 minutes each side until golden and the thickest part reaches 74°C/165°F (US USDA guidance for poultry). Thick breasts take longer — butterfly or pound them even, and let the temperature check decide. Rest 5 minutes, then slice.",
-      "In the same pan, melt the butter and cook the garlic for 1 minute.",
-      "Add the cream and cook 3 minutes. Stir in the Parmesan until it melts into a smooth sauce.",
-      "Mix the pasta into the sauce. Add a little pasta water if it is too thick.",
-      "Serve the pasta with chicken slices and parsley on top.",
-      "Food-safety note (US USDA guidance): refrigerate leftovers within 2 hours (1 hour if above 32°C/90°F) and eat within 3–4 days. Reheat leftovers to 74°C/165°F throughout, and bring the sauce to a boil, stirring as it heats. The sauce may split on reheating — that is a texture issue, not a safety sign."
-    ],
-    "image_path": "chicken-alfredo.jpeg",
-    "featured_order": 6,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "397a129a-b596-4179-9332-f1b2c7ec38a9",
-    "slug": "lava-cake",
-    "name": "Chocolate Lava Cake",
-    "categories": [
-      "Desserts"
-    ],
-    "time_minutes": 25,
-    "servings": 4,
-    "level": "Medium",
-    "kcal": 450,
-    "alt_text": "A chocolate lava cake with melted chocolate and vanilla ice cream",
-    "description": "Warm chocolate cake with a soft, flowing centre. Serve with ice cream.",
-    "intro": "Crispy outside, liquid chocolate inside. The only hard part is the timing — a minute too long and the lava is gone. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "You can make the mix early and keep the filled cups in the fridge. Bake straight from the fridge, adding 1 extra minute.",
-    "ingredients": [
-      {
-        "name": "dark chocolate",
-        "unit": "g",
-        "amount": 170
-      },
-      {
-        "name": "butter, plus more for the cups",
-        "unit": "g",
-        "amount": 115
-      },
-      {
-        "name": "eggs",
-        "unit": "",
-        "amount": 2
-      },
-      {
-        "name": "egg yolks",
-        "unit": "",
-        "amount": 2
-      },
-      {
-        "name": "sugar",
-        "unit": "g",
-        "amount": 60
-      },
-      {
-        "name": "salt",
-        "unit": "pinch",
-        "amount": 1
-      },
-      {
-        "name": "plain flour",
-        "unit": "g",
-        "amount": 40
-      },
-      {
-        "name": "cocoa powder, for the cups",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "vanilla ice cream, to serve",
-        "unit": "scoops",
-        "amount": 4
-      }
-    ],
-    "steps": [
-      "Heat the oven to 220°C. Rub butter inside 4 small oven cups and dust with cocoa powder.",
-      "Melt the chocolate and butter together until smooth. Let it cool a little.",
-      "Beat the eggs, yolks, sugar and salt until pale and thick.",
-      "Mix the chocolate into the eggs, then fold in the flour gently.",
-      "Fill the cups. Bake 11–12 minutes — the edges must be firm but the centre still soft and wobbly.",
-      "Rest 1 minute, turn each cake out onto a plate, and serve at once with ice cream."
-    ],
-    "image_path": "lava-cake.webp",
-    "featured_order": 7,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "111ff32b-48d7-4075-9d63-9dcf68517b56",
-    "slug": "caesar-salad",
-    "name": "Chicken Caesar Salad",
-    "categories": [
-      "Healthy",
-      "Quick"
-    ],
-    "time_minutes": 20,
-    "servings": 2,
-    "level": "Easy",
-    "kcal": 420,
-    "alt_text": "Caesar salad with grilled chicken, croutons and Parmesan",
-    "description": "Crisp lettuce, grilled chicken, crunchy croutons and creamy Caesar dressing.",
-    "intro": "Fresh, crunchy and full of flavour. Making the dressing yourself takes 2 minutes and tastes much better. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "Dry lettuce is the secret — wet leaves make the dressing watery and it slides off.",
-    "ingredients": [
-      {
-        "name": "chicken breasts",
-        "unit": "",
-        "amount": 2
-      },
-      {
-        "name": "olive oil",
-        "unit": "tbsp",
-        "amount": 1
-      },
-      {
-        "name": "large romaine lettuce",
-        "unit": "",
-        "amount": 1
-      },
-      {
-        "name": "Parmesan cheese, shaved",
-        "unit": "g",
-        "amount": 50
-      },
-      {
-        "name": "croutons (small crispy bread cubes)",
-        "unit": "g",
-        "amount": 80
-      },
-      {
-        "name": "mayonnaise",
-        "unit": "g",
-        "amount": 120
-      },
-      {
-        "name": "lemon juice",
-        "unit": "tbsp",
-        "amount": 1
-      },
-      {
-        "name": "Dijon mustard",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "garlic, very finely chopped",
-        "unit": "clove",
-        "amount": 1
-      },
-      {
-        "name": "black pepper",
-        "unit": "tsp",
-        "amount": 0.5
-      }
-    ],
-    "steps": [
-      "Rub the chicken with oil, salt and pepper. Grill or pan-fry 6 minutes each side until cooked. Rest, then slice.",
-      "Mix the mayonnaise, lemon juice, mustard, garlic and pepper to make the dressing. Add 1–2 tbsp water to make it pourable.",
-      "Wash and dry the lettuce well. Tear it into big pieces in a large bowl.",
-      "Pour most of the dressing over the lettuce and mix with your hands or tongs.",
-      "Add the chicken, croutons and Parmesan on top. Serve with the rest of the dressing."
-    ],
-    "image_path": "caesar-salad.png",
-    "featured_order": 8,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "9ab2a30c-3c10-4e41-b672-71e436067d77",
-    "slug": "pizza",
-    "name": "Margherita Pizza",
-    "categories": [
-      "Mains"
-    ],
-    "time_minutes": 45,
-    "servings": 2,
-    "level": "Medium",
-    "kcal": 640,
-    "alt_text": "A Margherita pizza with tomato sauce, mozzarella and basil",
-    "description": "Thin crispy base, sweet tomato sauce, melted mozzarella and fresh basil.",
-    "intro": "Pizza at home is easier than you think. A very hot oven is the real secret to a crispy base. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "Put the mozzarella on kitchen paper for 10 minutes first — dry cheese means no soggy pizza.",
-    "ingredients": [
-      {
-        "name": "plain flour",
-        "unit": "g",
-        "amount": 300
-      },
-      {
-        "name": "instant yeast",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "salt",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "warm water",
-        "unit": "ml",
-        "amount": 200
-      },
-      {
-        "name": "olive oil, plus more for the tray",
-        "unit": "tbsp",
-        "amount": 1
-      },
-      {
-        "name": "tomato passata or crushed tomatoes",
-        "unit": "g",
-        "amount": 200
-      },
-      {
-        "name": "garlic, finely chopped",
-        "unit": "clove",
-        "amount": 1
-      },
-      {
-        "name": "mozzarella cheese, torn into pieces",
-        "unit": "g",
-        "amount": 200
-      },
-      {
-        "name": "fresh basil",
-        "unit": "leaves",
-        "amount": 8
-      },
-      {
-        "name": "dried oregano",
-        "unit": "tsp",
-        "amount": 0.5
-      }
-    ],
-    "steps": [
-      "Mix flour, yeast and salt. Add warm water and oil, and knead 8 minutes until smooth. Cover and rest 30 minutes.",
-      "Heat the oven as hot as it goes (250°C or more) with a tray inside.",
-      "Mix the tomatoes with garlic, oregano and a pinch of salt for the sauce.",
-      "Roll the dough thin on a floured surface. Put it on the hot tray.",
-      "Spread the sauce, add mozzarella, and bake 10–12 minutes until the base is crisp and the cheese bubbles.",
-      "Add fresh basil leaves and a little olive oil. Slice and serve."
-    ],
-    "image_path": "pizza.jpeg",
-    "featured_order": 9,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "14ff3267-af63-44e6-a96e-7bd8cd6f3839",
-    "slug": "salmon",
-    "name": "Grilled Salmon with Lemon",
-    "categories": [
-      "Healthy",
-      "Mains"
-    ],
-    "time_minutes": 25,
-    "servings": 4,
-    "level": "Easy",
-    "kcal": 380,
-    "alt_text": "A grilled salmon fillet with salad and a lemon wedge",
-    "description": "Crispy skin, flaky salmon, fresh lemon. Healthy food that tastes great.",
-    "intro": "Salmon cooks fast and needs very little — salt, pepper, lemon and a hot pan do all the work. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "Do not move the fish while the skin cooks — that is how the skin becomes crispy.",
-    "ingredients": [
-      {
-        "name": "salmon (about 150 g each)",
-        "unit": "fillets",
-        "amount": 4
-      },
-      {
-        "name": "olive oil",
-        "unit": "tbsp",
-        "amount": 1
-      },
-      {
-        "name": "salt",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "black pepper",
-        "unit": "tsp",
-        "amount": 0.5
-      },
-      {
-        "name": "garlic powder",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "lemon, half juiced, half in wedges",
-        "unit": "",
-        "amount": 1
-      },
-      {
-        "name": "fresh parsley or dill, chopped",
-        "unit": "tbsp",
-        "amount": 2
-      },
-      {
-        "name": "green salad or vegetables, to serve",
-        "unit": "g",
-        "amount": 300
-      }
-    ],
-    "steps": [
-      "Dry the salmon well with kitchen paper. Rub with oil, salt, pepper and garlic powder.",
-      "Heat a pan on medium-high heat until hot.",
-      "Put the salmon in skin-side down. Press gently for 10 seconds. Cook 5–6 minutes without moving it.",
-      "Turn once and cook 1–2 minutes more, until the thickest part reaches 63°C/145°F (US USDA guidance), or the flesh is opaque and flakes easily. Fillet thickness changes the timing, so the temperature check decides. Salmon below this temperature is undercooked fish; pregnant people, young children, older adults and immunocompromised readers should avoid it.",
-      "Squeeze lemon juice over the fish, add the herbs, and rest 2 minutes.",
-      "Serve with salad or vegetables and lemon wedges.",
-      "Food-safety note (US USDA guidance): refrigerate leftovers within 2 hours (1 hour if above 32°C/90°F), eat within 3–4 days, and reheat to 74°C/165°F."
-    ],
-    "image_path": "salmon.jpeg",
-    "featured_order": 10,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "43d24fa6-1814-4d16-9f44-c9c99561a68b",
-    "slug": "muffins",
-    "name": "Blueberry Muffins",
-    "categories": [
-      "Desserts",
-      "Breakfast"
-    ],
-    "time_minutes": 35,
-    "servings": 12,
-    "level": "Easy",
-    "kcal": 240,
-    "alt_text": "Blueberry muffins in paper cases next to fresh blueberries",
-    "description": "Soft, golden muffins full of juicy blueberries. Great for breakfast or a snack.",
-    "intro": "Big soft muffins like the ones in a coffee shop — and your kitchen will smell amazing. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "Coating the berries in flour stops them sinking to the bottom of the muffins.",
-    "ingredients": [
-      {
-        "name": "plain flour",
-        "unit": "g",
-        "amount": 280
-      },
-      {
-        "name": "sugar",
-        "unit": "g",
-        "amount": 150
-      },
-      {
-        "name": "baking powder",
-        "unit": "tsp",
-        "amount": 2
-      },
-      {
-        "name": "salt",
-        "unit": "tsp",
-        "amount": 0.5
-      },
-      {
-        "name": "milk",
-        "unit": "ml",
-        "amount": 120
-      },
-      {
-        "name": "eggs",
-        "unit": "",
-        "amount": 2
-      },
-      {
-        "name": "melted butter",
-        "unit": "g",
-        "amount": 115
-      },
-      {
-        "name": "vanilla essence",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "fresh or frozen blueberries",
-        "unit": "g",
-        "amount": 200
-      },
-      {
-        "name": "flour, to coat the berries",
-        "unit": "tbsp",
-        "amount": 1
-      }
-    ],
-    "steps": [
-      "Heat the oven to 190°C. Put paper cases in a 12-cup muffin tray.",
-      "Mix the flour, sugar, baking powder and salt in a big bowl.",
-      "In another bowl mix the milk, eggs, melted butter and vanilla. Pour into the flour bowl and stir just until mixed.",
-      "Toss the blueberries in 1 tbsp flour, then fold them gently into the batter.",
-      "Fill each case almost to the top. Bake 20–22 minutes until golden and a toothpick comes out clean.",
-      "Cool 10 minutes before eating — the berries inside are very hot."
-    ],
-    "image_path": "muffins.png",
-    "featured_order": 11,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "11c5e9c6-28a0-4950-be0c-5aed892543cd",
-    "slug": "tacos",
-    "name": "Beef Tacos",
-    "categories": [
-      "Mains",
-      "Quick"
-    ],
-    "time_minutes": 25,
-    "servings": 4,
-    "level": "Easy",
-    "kcal": 540,
-    "alt_text": "Beef tacos with cheese, lettuce and tomato in hard shells",
-    "description": "Spiced beef, crunchy shells, fresh toppings. A fun dinner everyone builds themselves.",
-    "intro": "Put everything in bowls in the middle of the table and let everyone make their own taco. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "Warm shells do not crack as easily — never skip the 3 minutes in the oven.",
-    "ingredients": [
-      {
-        "name": "ground beef",
-        "unit": "g",
-        "amount": 500
-      },
-      {
-        "name": "onion, finely chopped",
-        "unit": "",
-        "amount": 1
-      },
-      {
-        "name": "paprika",
-        "unit": "tsp",
-        "amount": 2
-      },
-      {
-        "name": "cumin",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "garlic powder",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "chilli powder (more if you like it hot)",
-        "unit": "tsp",
-        "amount": 0.5
-      },
-      {
-        "name": "taco shells or small tortillas",
-        "unit": "",
-        "amount": 8
-      },
-      {
-        "name": "cheddar cheese, grated",
-        "unit": "g",
-        "amount": 100
-      },
-      {
-        "name": "lettuce, shredded",
-        "unit": "g",
-        "amount": 100
-      },
-      {
-        "name": "tomatoes, chopped",
-        "unit": "",
-        "amount": 2
-      },
-      {
-        "name": "sour cream or yogurt",
-        "unit": "ml",
-        "amount": 100
-      }
-    ],
-    "steps": [
-      "Cook the onion in a little oil for 3 minutes. Add the beef and cook until brown and steaming throughout, breaking it into small pieces.",
-      "Add paprika, cumin, garlic powder, chilli and salt. Add 3 tbsp water and cook 3 more minutes, until the beef reaches 71°C/160°F (US USDA guidance for ground beef). Keep raw toppings away from raw meat while you prep.",
-      "Warm the taco shells in the oven for 3–4 minutes so they are crisp.",
-      "Put the beef, cheese, lettuce, tomato and sour cream in separate bowls.",
-      "Fill each shell with beef first, then the toppings you like. Eat at once.",
-      "Food-safety note (US USDA guidance): refrigerate leftover beef within 2 hours (1 hour if above 32°C/90°F), eat within 3–4 days, and reheat to 74°C/165°F. Assemble tacos fresh; do not store filled shells."
-    ],
-    "image_path": "tacos.jpeg",
-    "featured_order": 12,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "10db5011-3426-4202-94a5-6922f9daeac2",
-    "slug": "tomato-soup",
-    "name": "Creamy Tomato Soup",
-    "categories": [
-      "Healthy"
-    ],
-    "time_minutes": 40,
-    "servings": 4,
-    "level": "Easy",
-    "kcal": 290,
-    "alt_text": "A bowl of tomato soup with basil and a swirl of cream",
-    "description": "Smooth, warm tomato soup with basil and a little cream. Perfect with grilled cheese.",
-    "intro": "Sweet tomatoes, soft onion and basil, blended smooth. Simple food that feels like a hug. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "The small spoon of sugar is important — it balances the sharp taste of the tomatoes.",
-    "ingredients": [
-      {
-        "name": "olive oil",
-        "unit": "tbsp",
-        "amount": 1
-      },
-      {
-        "name": "onion, chopped",
-        "unit": "",
-        "amount": 1
-      },
-      {
-        "name": "garlic, chopped",
-        "unit": "cloves",
-        "amount": 3
-      },
-      {
-        "name": "tinned chopped tomatoes (2 tins)",
-        "unit": "g",
-        "amount": 800
-      },
-      {
-        "name": "vegetable or chicken stock",
-        "unit": "ml",
-        "amount": 250
-      },
-      {
-        "name": "sugar",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "salt",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "cooking cream",
-        "unit": "ml",
-        "amount": 100
-      },
-      {
-        "name": "fresh basil, plus more to serve",
-        "unit": "leaves",
-        "amount": 10
-      },
-      {
-        "name": "bread, for grilled cheese to serve",
-        "unit": "slices",
-        "amount": 4
-      }
-    ],
-    "steps": [
-      "Cook the onion in olive oil on medium heat for 6–7 minutes until soft.",
-      "Add the garlic and cook 1 minute. Add the tomatoes, stock, sugar and salt.",
-      "Cook gently for 20 minutes, stirring sometimes.",
-      "Add the basil and blend until completely smooth.",
-      "Stir in the cream. Taste and add more salt if needed. Heat 2 more minutes — do not boil hard.",
-      "Serve with a swirl of cream, basil leaves and grilled cheese on the side."
-    ],
-    "image_path": "tomato-soup.jpeg",
-    "featured_order": 13,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "05514454-728d-4c09-98fb-750458061ac8",
-    "slug": "banana-bread",
-    "name": "Banana Bread",
-    "categories": [
-      "Desserts"
-    ],
-    "time_minutes": 60,
-    "servings": 8,
-    "level": "Easy",
-    "kcal": 310,
-    "alt_text": "Slices of banana bread on a board with bananas behind",
-    "description": "Moist, sweet banana bread. The best way to use bananas that are too ripe to eat.",
-    "intro": "Dark, spotty bananas make the sweetest bread. One bowl, no mixer, and it keeps well for days. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "Freeze single slices and toast them later — breakfast in 3 minutes.",
-    "ingredients": [
-      {
-        "name": "very ripe bananas",
-        "unit": "",
-        "amount": 3
-      },
-      {
-        "name": "melted butter",
-        "unit": "g",
-        "amount": 115
-      },
-      {
-        "name": "sugar",
-        "unit": "g",
-        "amount": 150
-      },
-      {
-        "name": "egg",
-        "unit": "",
-        "amount": 1
-      },
-      {
-        "name": "vanilla essence",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "baking soda",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "cinnamon",
-        "unit": "tsp",
-        "amount": 0.5
-      },
-      {
-        "name": "salt",
-        "unit": "pinch",
-        "amount": 1
-      },
-      {
-        "name": "plain flour",
-        "unit": "g",
-        "amount": 190
-      }
-    ],
-    "steps": [
-      "Heat the oven to 175°C. Line a loaf tin with baking paper.",
-      "Mash the bananas with a fork in a big bowl until smooth.",
-      "Mix in the melted butter, sugar, egg and vanilla.",
-      "Add the baking soda, cinnamon, salt and flour. Stir just until mixed — do not overmix.",
-      "Pour into the tin. Bake 50–55 minutes, until a toothpick in the middle comes out clean.",
-      "Cool in the tin for 15 minutes, then slice. Warm slices are best."
-    ],
-    "image_path": "banana-bread.png",
-    "featured_order": 14,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "7deaf098-216e-461c-9a2e-50a3243e9387",
-    "slug": "avocado-toast",
-    "name": "Avocado Toast with Egg",
-    "categories": [
-      "Breakfast",
-      "Healthy",
-      "Quick"
-    ],
-    "time_minutes": 10,
-    "servings": 2,
-    "level": "Easy",
-    "kcal": 320,
-    "alt_text": "Avocado toast topped with a fried egg, with salad leaves",
-    "description": "Creamy avocado and a golden egg on crunchy toast. Fresh, fast and filling.",
-    "intro": "Five ingredients, ten minutes. Add chilli flakes if you like a little heat. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "The avocado is ready when it feels soft like butter when you press it gently.",
-    "ingredients": [
-      {
-        "name": "thick bread, sourdough if you can",
-        "unit": "slices",
-        "amount": 2
-      },
-      {
-        "name": "ripe avocado",
-        "unit": "",
-        "amount": 1
-      },
-      {
-        "name": "eggs",
-        "unit": "",
-        "amount": 2
-      },
-      {
-        "name": "lemon, juiced",
-        "unit": "",
-        "amount": 0.5
-      },
-      {
-        "name": "salt and black pepper",
-        "unit": "pinch",
-        "amount": 1
-      },
-      {
-        "name": "chilli flakes (optional)",
-        "unit": "tsp",
-        "amount": 0.5
-      },
-      {
-        "name": "olive oil or butter, for the eggs",
-        "unit": "tsp",
-        "amount": 1
-      }
-    ],
-    "steps": [
-      "Toast the bread until golden and crisp.",
-      "Mash the avocado with lemon juice, salt and pepper. Keep it a little chunky.",
-      "Fry the eggs in oil or butter until the white is set but the yolk is still soft, about 3 minutes.",
-      "Spread the avocado thick on the toast. Put an egg on each slice.",
-      "Finish with chilli flakes and a little more pepper. Eat at once."
-    ],
-    "image_path": "avocado-toast.jpeg",
-    "featured_order": 15,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "c841d58a-8442-4f89-b363-d1df4896d34d",
-    "slug": "bolognese",
-    "name": "Spaghetti Bolognese",
-    "categories": [
-      "Mains"
-    ],
-    "time_minutes": 50,
-    "servings": 4,
-    "level": "Easy",
-    "kcal": 690,
-    "alt_text": "A plate of spaghetti with rich meat sauce, cheese and basil",
-    "description": "Rich, slow meat sauce on spaghetti with Parmesan. A true family classic.",
-    "intro": "The sauce needs a little time, but the work is easy — and the taste is worth every minute. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "Make double sauce and freeze half — next time dinner takes only 12 minutes. Cool sauce quickly in shallow containers, refrigerate within 2 hours, eat within 3–4 days or freeze; reheat until boiling (US USDA guidance).",
-    "ingredients": [
-      {
-        "name": "spaghetti",
-        "unit": "g",
-        "amount": 400
-      },
-      {
-        "name": "ground beef",
-        "unit": "g",
-        "amount": 500
-      },
-      {
-        "name": "olive oil",
-        "unit": "tbsp",
-        "amount": 1
-      },
-      {
-        "name": "onion, finely chopped",
-        "unit": "",
-        "amount": 1
-      },
-      {
-        "name": "carrots, finely chopped",
-        "unit": "",
-        "amount": 2
-      },
-      {
-        "name": "garlic, chopped",
-        "unit": "cloves",
-        "amount": 3
-      },
-      {
-        "name": "tinned chopped tomatoes",
-        "unit": "g",
-        "amount": 400
-      },
-      {
-        "name": "tomato paste",
-        "unit": "tbsp",
-        "amount": 2
-      },
-      {
-        "name": "beef stock",
-        "unit": "ml",
-        "amount": 200
-      },
-      {
-        "name": "dried oregano",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "Parmesan, grated, to serve",
-        "unit": "g",
-        "amount": 40
-      }
-    ],
-    "steps": [
-      "Cook the onion and carrots in olive oil for 7 minutes until soft.",
-      "Add the garlic, then the beef. Cook until the beef is brown all over.",
-      "Add the tomato paste and cook 1 minute. Add the tomatoes, stock and oregano.",
-      "Cook on low heat for 30 minutes, stirring sometimes, until the sauce is thick, rich and steaming throughout — at least 71°C/160°F for the ground beef (US USDA guidance). Add salt and pepper.",
-      "Boil the spaghetti in salty water. Save a cup of the water.",
-      "Mix the spaghetti with the sauce and a splash of pasta water. Serve with Parmesan."
-    ],
-    "image_path": "bolognese.jpeg",
-    "featured_order": 16,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "749ed3c6-cc5f-4774-83ac-6752ace8be2c",
-    "slug": "french-toast",
-    "name": "French Toast with Berries",
-    "categories": [
-      "Breakfast"
-    ],
-    "time_minutes": 20,
-    "servings": 4,
-    "level": "Easy",
-    "kcal": 410,
-    "alt_text": "Golden French toast slices with maple syrup and fresh berries",
-    "description": "Golden, soft-centred French toast with maple syrup and fresh berries. A weekend favourite.",
-    "intro": "Thick bread soaked in a sweet egg and cinnamon mix, fried until golden. Crispy edges, soft middle — and the berries make it look like a café breakfast. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "Day-old bread works best — it soaks up the egg mix without breaking.",
-    "ingredients": [
-      {
-        "name": "thick white bread or brioche",
-        "unit": "slices",
-        "amount": 8
-      },
-      {
-        "name": "eggs",
-        "unit": "",
-        "amount": 3
-      },
-      {
-        "name": "milk",
-        "unit": "ml",
-        "amount": 150
-      },
-      {
-        "name": "sugar",
-        "unit": "tbsp",
-        "amount": 2
-      },
-      {
-        "name": "vanilla essence",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "cinnamon",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "salt",
-        "unit": "pinch",
-        "amount": 1
-      },
-      {
-        "name": "butter, for frying",
-        "unit": "tbsp",
-        "amount": 2
-      },
-      {
-        "name": "maple syrup, to serve",
-        "unit": "tbsp",
-        "amount": 4
-      },
-      {
-        "name": "mixed fresh berries, to serve",
-        "unit": "g",
-        "amount": 150
-      }
-    ],
-    "steps": [
-      "Whisk the eggs, milk, sugar, vanilla, cinnamon and salt in a wide, shallow dish.",
-      "Heat a big pan on medium heat and melt a little butter.",
-      "Dip one slice of bread in the egg mix for about 10 seconds on each side. It should be wet all over but not falling apart.",
-      "Fry the slice 2–3 minutes on each side until deep golden. Repeat with the rest, adding more butter as needed.",
-      "Serve warm in stacks, with maple syrup poured over and berries on top."
-    ],
-    "image_path": "french-toast.jpeg",
-    "featured_order": 17,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "81c17676-576b-4a21-88de-9d0844f3604b",
-    "slug": "bbq-wings",
-    "name": "BBQ Chicken Wings",
-    "categories": [
-      "Mains"
-    ],
-    "time_minutes": 50,
-    "servings": 4,
-    "level": "Easy",
-    "kcal": 560,
-    "alt_text": "A plate of chicken wings glazed with shiny barbecue sauce",
-    "description": "Sticky, shiny barbecue wings from the oven. Perfect for sharing, games night or dinner.",
-    "intro": "The oven does the hard work: the wings cook until the skin is crisp, then get brushed with sauce twice so it turns sticky and shiny. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "Drying the wings and the baking powder are the secret to crispy skin without frying.",
-    "ingredients": [
-      {
-        "name": "chicken wings",
-        "unit": "g",
-        "amount": 1000
-      },
-      {
-        "name": "baking powder",
-        "unit": "tbsp",
-        "amount": 1
-      },
-      {
-        "name": "salt",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "black pepper",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "paprika",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "garlic powder",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "barbecue sauce",
-        "unit": "ml",
-        "amount": 200
-      },
-      {
-        "name": "honey",
-        "unit": "tbsp",
-        "amount": 1
-      },
-      {
-        "name": "butter, melted",
-        "unit": "tbsp",
-        "amount": 1
-      }
-    ],
-    "steps": [
-      "Heat the oven to 200°C. Line a big tray with foil and put a rack on top if you have one.",
-      "Dry the wings very well with kitchen paper. Mix them with the baking powder, salt, pepper, paprika and garlic powder.",
-      "Spread the wings on the tray with space between them. Bake 40 minutes, turning once halfway, until crisp and golden.",
-      "Mix the barbecue sauce, honey and melted butter. Set aside a clean portion for dipping before brushing, then brush the rest all over the wings.",
-      "Bake 5 more minutes, brush with sauce again, and bake a final 5 minutes until sticky and shiny. Check the thickest wing reaches 74°C/165°F (US USDA guidance for poultry), with the thermometer not touching bone.",
-      "Rest 5 minutes and serve hot, with the reserved clean sauce for dipping. Do not serve sauce the brush returned to after touching the wings unless it has been boiled.",
-      "Food-safety note (US USDA guidance): refrigerate leftovers within 2 hours (1 hour if above 32°C/90°F), eat within 3–4 days, and reheat to 74°C/165°F."
-    ],
-    "image_path": "bbq-wings.jpeg",
-    "featured_order": 18,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "f28e8bb0-f392-46bb-8508-e9fd6956470f",
-    "slug": "tiramisu",
-    "name": "Classic Tiramisu",
-    "categories": [
-      "Desserts"
-    ],
-    "time_minutes": 30,
-    "servings": 8,
-    "level": "Medium",
-    "kcal": 430,
-    "alt_text": "A slice of tiramisu with cocoa powder on top, showing the cream layers",
-    "description": "Coffee-soaked sponge, soft mascarpone cream and cocoa on top. Egg-free, no alcohol, no baking needed.",
-    "intro": "Italy's most loved dessert. It needs a few hours in the fridge, but the work itself is simple — and there is no oven at all. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "A fast dip is the whole secret — soaked biscuits turn to mush, but a quick dip keeps the layers clean.",
-    "ingredients": [
-      {
-        "name": "mascarpone cheese",
-        "unit": "g",
-        "amount": 500
-      },
-      {
-        "name": "double cream (heavy cream)",
-        "unit": "ml",
-        "amount": 300
-      },
-      {
-        "name": "sugar",
-        "unit": "g",
-        "amount": 80
-      },
-      {
-        "name": "vanilla essence",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "strong coffee, cooled",
-        "unit": "ml",
-        "amount": 300
-      },
-      {
-        "name": "ladyfinger biscuits (savoiardi)",
-        "unit": "g",
-        "amount": 200
-      },
-      {
-        "name": "cocoa powder, for dusting",
-        "unit": "tbsp",
-        "amount": 2
-      }
-    ],
-    "steps": [
-      "Beat the cream with the sugar and vanilla until it makes soft peaks.",
-      "Add the mascarpone and fold it in gently until smooth. Do not beat hard or it can split.",
-      "Pour the cold coffee into a shallow dish. Dip each ladyfinger in for just 1–2 seconds — no longer.",
-      "Cover the bottom of a dish (about 20 × 20 cm) with a layer of dipped biscuits.",
-      "Spread half the cream over the biscuits. Add a second layer of dipped biscuits, then the rest of the cream.",
-      "Smooth the top, cover, and chill in the fridge at least 4 hours — overnight is best.",
-      "Dust a thick layer of cocoa powder over the top just before serving.",
-      "Keep refrigerated at or below 4°C/40°F, return it to the fridge within 2 hours of serving, and eat within 3–4 days (US food-storage guidance). It contains coffee/caffeine, so it may not suit children or anyone avoiding caffeine."
-    ],
-    "image_path": "tiramisu.webp",
-    "featured_order": 19,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "08fbea49-b093-4f06-92ab-e6bab024df15",
-    "slug": "greek-salad",
-    "name": "Greek Salad",
-    "categories": [
-      "Healthy",
-      "Quick"
-    ],
-    "time_minutes": 15,
-    "servings": 4,
-    "level": "Easy",
-    "kcal": 260,
-    "alt_text": "A bowl of Greek salad with tomatoes, cucumber, olives and feta cheese",
-    "description": "Tomatoes, cucumber, olives and feta with lemon and oregano. Fresh in 15 minutes.",
-    "intro": "Big chunks, good olive oil and salty feta — a real Greek salad has no lettuce and needs no cooking at all. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "Salt the tomatoes 10 minutes early — it pulls out their juice and makes a natural dressing in the bowl.",
-    "ingredients": [
-      {
-        "name": "ripe tomatoes, cut in wedges",
-        "unit": "",
-        "amount": 4
-      },
-      {
-        "name": "cucumber, cut in thick half-slices",
-        "unit": "",
-        "amount": 1
-      },
-      {
-        "name": "green pepper, sliced",
-        "unit": "",
-        "amount": 1
-      },
-      {
-        "name": "red onion, thinly sliced",
-        "unit": "",
-        "amount": 0.5
-      },
-      {
-        "name": "feta cheese, in one block or big chunks",
-        "unit": "g",
-        "amount": 150
-      },
-      {
-        "name": "Kalamata or black olives",
-        "unit": "g",
-        "amount": 100
-      },
-      {
-        "name": "extra virgin olive oil",
-        "unit": "tbsp",
-        "amount": 4
-      },
-      {
-        "name": "lemon juice or red wine vinegar",
-        "unit": "tbsp",
-        "amount": 1
-      },
-      {
-        "name": "dried oregano",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "salt",
-        "unit": "tsp",
-        "amount": 0.5
-      }
-    ],
-    "steps": [
-      "Put the tomatoes, cucumber, pepper and onion in a big bowl.",
-      "Add the olives and mix gently with your hands.",
-      "Lay the feta on top in big chunks — do not crumble it small.",
-      "Pour over the olive oil and lemon juice. Sprinkle with oregano and salt.",
-      "Rest 10 minutes so the juices mix, then serve with bread to mop them up."
-    ],
-    "image_path": "greek-salad.webp",
-    "featured_order": 20,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "530052de-f057-437e-bb47-463c905f3b6e",
-    "slug": "grilled-cheese",
-    "name": "Grilled Cheese Sandwich",
-    "categories": [
-      "Quick"
-    ],
-    "time_minutes": 15,
-    "servings": 2,
-    "level": "Easy",
-    "kcal": 520,
-    "alt_text": "A grilled cheese sandwich with melted cheese, next to a bowl of tomato soup",
-    "description": "Crispy golden bread and cheese that stretches. Best dipped in tomato soup.",
-    "intro": "Three ingredients and a pan — but the details matter: low heat, plenty of cheese, and butter right to the edges. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "Start with a cold pan and low heat: the bread turns golden slowly while the cheese melts all the way through.",
-    "ingredients": [
-      {
-        "name": "thick white bread or sourdough",
-        "unit": "slices",
-        "amount": 4
-      },
-      {
-        "name": "cheddar cheese, grated or sliced",
-        "unit": "g",
-        "amount": 150
-      },
-      {
-        "name": "mozzarella cheese, grated (for the stretch)",
-        "unit": "g",
-        "amount": 50
-      },
-      {
-        "name": "soft butter",
-        "unit": "tbsp",
-        "amount": 2
-      },
-      {
-        "name": "mayonnaise (optional, for extra crisp bread)",
-        "unit": "tsp",
-        "amount": 1
-      }
-    ],
-    "steps": [
-      "Butter one side of every slice of bread, right to the edges. If using mayonnaise, spread a thin layer on the same side.",
-      "Put two slices in a cold pan, butter-side down. Cover them thickly with both cheeses.",
-      "Put the other slices on top, butter-side up.",
-      "Turn the heat to low-medium. Cook 3–4 minutes until the bottom is deep golden.",
-      "Turn carefully and cook 3 more minutes, pressing gently, until the cheese is fully melted and stretchy.",
-      "Cut in half diagonally and serve at once — tomato soup on the side is the classic partner."
-    ],
-    "image_path": "grilled-cheese.jpeg",
-    "featured_order": 21,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "351c27d0-922a-4663-b971-8d55cdec5f7a",
-    "slug": "choc-chip-cookies",
-    "name": "Chocolate Chip Cookies",
-    "categories": [
-      "Desserts"
-    ],
-    "time_minutes": 30,
-    "servings": 12,
-    "level": "Easy",
-    "kcal": 280,
-    "alt_text": "A stack of chocolate chip cookies with a glass of milk behind",
-    "description": "Crisp edges, soft chewy middle, pools of melted chocolate. Warm from the oven is best.",
-    "intro": "The classic American cookie. Brown sugar makes them chewy, and a short rest in the fridge keeps them thick. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "Take them out when the middle still looks slightly underdone — that is how the centre stays chewy.",
-    "ingredients": [
-      {
-        "name": "butter, melted",
-        "unit": "g",
-        "amount": 115
-      },
-      {
-        "name": "brown sugar",
-        "unit": "g",
-        "amount": 100
-      },
-      {
-        "name": "white sugar",
-        "unit": "g",
-        "amount": 50
-      },
-      {
-        "name": "egg, plus 1 egg yolk",
-        "unit": "",
-        "amount": 1
-      },
-      {
-        "name": "vanilla essence",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "plain flour",
-        "unit": "g",
-        "amount": 190
-      },
-      {
-        "name": "baking soda",
-        "unit": "tsp",
-        "amount": 0.5
-      },
-      {
-        "name": "salt",
-        "unit": "tsp",
-        "amount": 0.5
-      },
-      {
-        "name": "dark chocolate chips or chunks",
-        "unit": "g",
-        "amount": 150
-      }
-    ],
-    "steps": [
-      "Mix the melted butter with both sugars until smooth. Mix in the egg, the yolk and the vanilla.",
-      "Add the flour, baking soda and salt. Stir just until no dry flour is left.",
-      "Fold in the chocolate chips. Rest the dough in the fridge for 30 minutes if you have time.",
-      "Heat the oven to 180°C. Line a tray with baking paper.",
-      "Roll the dough into 12 balls and place them on the tray with space between them.",
-      "Bake 10–12 minutes until the edges are golden but the middles still look a little soft.",
-      "Cool on the tray 10 minutes — they finish setting as they cool. Serve warm with milk."
-    ],
-    "image_path": "choc-chip-cookies.webp",
-    "featured_order": 22,
-    "created_at": "2026-12-01T22:51:04.045226+00:00",
-    "updated_at": "2026-12-01T22:51:04.045226+00:00"
-  },
-  {
-    "id": "1838e813-d190-47bb-b35f-37ab38b51fa4",
-    "slug": "hot-honey-cottage-cheese-sweet-potato-bowl",
-    "name": "Hot Honey Cottage Cheese Sweet Potato Bowl",
-    "categories": [
-      "Mains",
-      "Healthy"
-    ],
-    "time_minutes": 35,
-    "servings": 2,
-    "level": "Easy",
-    "kcal": 520,
-    "alt_text": "Roasted sweet potato bowl topped with smooth whipped cottage cheese, hot honey drizzle, chilli flakes and spring onions",
-    "description": "The viral high-protein bowl of 2026 — roasted sweet potato, smooth whipped cottage cheese and a hot honey drizzle. About 40 g protein per bowl.",
-    "intro": "Roasted sweet potato cubes, a big spoon of whipped cottage cheese and a drizzle of hot honey — sweet, spicy, creamy and full of protein. It went viral for a good reason: it takes 35 minutes, needs one tray and one bowl, and keeps you full for hours. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "Whip the cottage cheese really smooth — blitz it in a blender or with a stick blender until it looks like thick yoghurt. Chunky cottage cheese does not work here.",
-    "ingredients": [
-      {
-        "name": "large sweet potatoes, peeled and cut in cubes",
-        "unit": "",
-        "amount": 2
-      },
-      {
-        "name": "olive oil",
-        "unit": "tbsp",
-        "amount": 2
-      },
-      {
-        "name": "smoked paprika",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "garlic powder",
-        "unit": "tsp",
-        "amount": 0.5
-      },
-      {
-        "name": "salt",
-        "unit": "tsp",
-        "amount": 0.5
-      },
-      {
-        "name": "black pepper",
-        "unit": "tsp",
-        "amount": 0.5
-      },
-      {
-        "name": "cottage cheese",
-        "unit": "g",
-        "amount": 400
-      },
-      {
-        "name": "hot honey (or honey + 0.5 tsp chilli flakes)",
-        "unit": "tbsp",
-        "amount": 2
-      },
-      {
-        "name": "chilli flakes, plus more to serve",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "spring onions, finely sliced",
-        "unit": "",
-        "amount": 2
-      },
-      {
-        "name": "lemon juice",
-        "unit": "tbsp",
-        "amount": 1
-      },
-      {
-        "name": "roasted pumpkin seeds or chopped walnuts (optional)",
-        "unit": "tbsp",
-        "amount": 2
-      }
-    ],
-    "steps": [
-      "Heat the oven to 200°C. Line a big tray with baking paper.",
-      "Mix the sweet potato cubes with the olive oil, smoked paprika, garlic powder, salt and pepper. Spread them on the tray in one layer.",
-      "Roast 25–30 minutes, turning once halfway, until the edges are crisp and the middle is soft.",
-      "While they roast, whip the cottage cheese: blitz it in a blender or with a stick blender for 1–2 minutes until completely smooth and creamy, like thick yoghurt. Mix in the lemon juice and a pinch of salt.",
-      "Divide the hot sweet potatoes between 2 bowls. Spoon the whipped cottage cheese on top.",
-      "Drizzle the hot honey over everything. Finish with chilli flakes, spring onions and seeds or walnuts if you like. Eat warm."
-    ],
-    "image_path": "hot-honey-cottage-cheese-sweet-potato-bowl.jpeg",
-    "featured_order": 23,
-    "created_at": "2026-12-03T13:44:59.89199+00:00",
-    "updated_at": "2026-12-03T13:44:59.89199+00:00"
-  },
-  {
-    "id": "e08eb973-b875-4bcc-b205-ac584b41413f",
-    "slug": "marry-me-chicken-pasta",
-    "name": "Marry Me Chicken Pasta",
-    "categories": [
-      "Mains"
-    ],
-    "time_minutes": 30,
-    "servings": 4,
-    "level": "Medium",
-    "kcal": 720,
-    "alt_text": "Creamy sun-dried tomato chicken pasta in a pan, topped with sliced golden chicken, basil and Parmesan",
-    "description": "A viral-style creamy pasta — golden chicken in a creamy sun-dried tomato sauce with basil and Parmesan. Ready in 30 minutes.",
-    "intro": "Creamy, rich and full of sun-dried tomato flavour — this is the pasta everyone is making in 2026. Golden chicken slices sit on top of penne in a silky sauce with garlic, cream and Parmesan. It tastes like a restaurant dish, but it is one pan and 30 minutes. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
-    "tip": "Do not skip the pasta water — a splash at the end makes the sauce silky and helps it stick to every piece of pasta.",
-    "ingredients": [
-      {
-        "name": "penne pasta",
-        "unit": "g",
-        "amount": 400
-      },
-      {
-        "name": "chicken breasts (about 500 g)",
-        "unit": "",
-        "amount": 2
-      },
-      {
-        "name": "salt",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "black pepper",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "paprika",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "olive oil",
-        "unit": "tbsp",
-        "amount": 2
-      },
-      {
-        "name": "garlic, finely chopped",
-        "unit": "cloves",
-        "amount": 3
-      },
-      {
-        "name": "sun-dried tomatoes in oil, drained and sliced",
-        "unit": "g",
-        "amount": 100
-      },
-      {
-        "name": "dried Italian herbs or oregano",
-        "unit": "tsp",
-        "amount": 1
-      },
-      {
-        "name": "chilli flakes (optional)",
-        "unit": "tsp",
-        "amount": 0.5
-      },
-      {
-        "name": "cooking cream",
-        "unit": "ml",
-        "amount": 300
-      },
-      {
-        "name": "chicken stock",
-        "unit": "ml",
-        "amount": 150
-      },
-      {
-        "name": "Parmesan cheese, grated, plus more to serve",
-        "unit": "g",
-        "amount": 60
-      },
-      {
-        "name": "fresh basil, torn",
-        "unit": "leaves",
-        "amount": 10
-      }
-    ],
-    "steps": [
-      "Boil the penne in salty water until soft but still a little firm. Save 1 cup of the pasta water, then drain.",
-      "Rub the chicken with salt, pepper and paprika. Cook in olive oil 6–7 minutes each side until golden and the thickest part reaches 74°C/165°F (US USDA guidance for poultry). Thick breasts take longer — butterfly or pound them even, and let the temperature check decide. Rest 5 minutes, then slice.",
-      "In the same pan, cook the garlic for 1 minute. Add the sun-dried tomatoes, Italian herbs and chilli flakes and cook 1 more minute.",
-      "Pour in the cream and chicken stock. Cook 3–4 minutes, stirring, until the sauce gets a little thick.",
-      "Stir in the Parmesan until it melts. Add the pasta and mix well. Add a splash of saved pasta water if the sauce is too thick.",
-      "Serve the pasta with the sliced chicken on top, torn basil and extra Parmesan.",
-      "Food-safety note (US USDA guidance): refrigerate leftovers within 2 hours (1 hour if above 32°C/90°F) and eat within 3–4 days. Reheat leftovers to 74°C/165°F throughout, and bring the sauce to a boil, stirring as it heats. The sauce may split on reheating — that is a texture issue, not a safety sign."
-    ],
-    "image_path": "marry-me-chicken-pasta.jpeg",
-    "featured_order": 24,
-    "created_at": "2026-12-03T13:44:59.89199+00:00",
-    "updated_at": "2026-12-03T13:44:59.89199+00:00"
-  }
+ {
+  "id": "f53384b2-c506-41b1-aef1-163c354d62e7",
+  "slug": "dumpling-lasagna",
+  "name": "Dumpling Lasagna",
+  "categories": [
+   "Mains",
+   "Quick"
+  ],
+  "time_minutes": 30,
+  "servings": 4,
+  "level": "Easy",
+  "kcal": 480,
+  "alt_text": "Dumpling lasagna in a bowl, steamed wonton layers topped with chilli oil, sesame seeds and spring onions",
+  "description": "Layered wonton wrappers and seasoned ground pork, steamed in bowls — dumpling flavours without folding. 30 minutes, serves 4.",
+  "intro": "30 minutes, serves 4, easy: layer wonton wrappers with thin layers of seasoned pork in heat-proof bowls and steam — no folding. This is a research-based adaptation of a viral format, not a traditional dumpling recipe. Research-based recipe (Level 0): not physically tested by Tasty Plate. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested by Tasty Plate): ground chicken for pork (cook to 74°C/165°F); cabbage can be swapped for finely chopped mushrooms at the same weight, expect a softer filling. Troubleshooting: wrappers sticking = too little water in the bowl base; dry layers = pork spread too thick or too little steaming liquid; soupy bowl = cabbage not chopped fine enough releasing water late — spoon off excess. Storage (US USDA guidance): refrigerate leftovers within 2 hours (1 hour above 32°C/90°F), eat within 3–4 days, reheat to 74°C/165°F throughout.",
+  "ingredients": [
+   {
+    "name": "ground pork (or ground chicken)",
+    "unit": "g",
+    "amount": 500
+   },
+   {
+    "name": "wonton wrappers (dumpling wrappers)",
+    "unit": "",
+    "amount": 24
+   },
+   {
+    "name": "soy sauce, plus more to serve",
+    "unit": "tbsp",
+    "amount": 3
+   },
+   {
+    "name": "sesame oil",
+    "unit": "tbsp",
+    "amount": 1
+   },
+   {
+    "name": "fresh ginger, grated",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "garlic, finely chopped",
+    "unit": "cloves",
+    "amount": 2
+   },
+   {
+    "name": "spring onions, finely chopped",
+    "unit": "",
+    "amount": 3
+   },
+   {
+    "name": "napa cabbage or normal cabbage, very finely chopped",
+    "unit": "g",
+    "amount": 100
+   },
+   {
+    "name": "black pepper",
+    "unit": "tsp",
+    "amount": 0.5
+   },
+   {
+    "name": "water or chicken stock, for steaming",
+    "unit": "ml",
+    "amount": 120
+   },
+   {
+    "name": "chilli oil, to serve",
+    "unit": "tbsp",
+    "amount": 2
+   },
+   {
+    "name": "sesame seeds, to serve",
+    "unit": "tsp",
+    "amount": 1
+   }
+  ],
+  "steps": [
+   "Mix the ground pork, soy sauce, sesame oil, ginger, garlic, spring onions, cabbage and black pepper until sticky and evenly combined, about 2 minutes. The cabbage keeps the filling moist; the soy sauce seasons and colours it.",
+   "Lightly wet the base of 4 small heat-proof bowls or 1 medium oven dish so the first wrapper does not stick.",
+   "Layer: 1 wonton wrapper, then a thin layer of pork (about 1 tbsp), then another wrapper. Repeat, finishing with a wrapper. Thin layers cook through faster and more evenly than thick ones.",
+   "Pour about 2 tbsp of the water or stock over each bowl; this steams the wrappers and forms the juicy liquid between layers.",
+   "Steam over boiling water, covered, 15–18 minutes, until wrappers look soft and translucent and the centre of the thickest bowl reaches 71°C/160°F for pork, or 74°C/165°F for ground chicken (US USDA guidance). Deeper bowls take longer — the temperature check decides, not the clock. No steamer: set bowls in a deep lidded pan with 2 cm boiling water.",
+   "Rest 2 minutes so the layers settle, then spoon over chilli oil, sesame seeds and extra spring onions. Serve hot with a spoon."
+  ],
+  "image_path": "dumpling-lasagna.jpeg",
+  "featured_order": 1,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "f300ee52-03a1-407c-b37d-1f7890934502",
+  "slug": "sushi-tacos",
+  "name": "Sushi Tacos",
+  "categories": [
+   "Mains",
+   "Healthy"
+  ],
+  "time_minutes": 25,
+  "servings": 4,
+  "level": "Medium",
+  "kcal": 340,
+  "alt_text": "Crispy nori sushi tacos filled with rice, salmon, avocado and spicy mayo, with sesame seeds on top",
+  "description": "Crisp nori shells filled with sushi rice, salmon, avocado and spicy mayo. 25 minutes, serves 4 — fill at the last minute.",
+  "intro": "25 minutes, serves 4, medium: fry rice-coated nori into crisp shells, then fill with salmon, avocado and cream cheese. Fill just before eating or the shells soften. Research-based recipe (Level 0): not physically tested by Tasty Plate. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested): cooked salmon (63°C/145°F, US USDA guidance) is the safer default and works for everyone; cucumber can replace avocado for crunch with less richness. Troubleshooting: shell bends instead of crisping = rice layer too thick or pan not hot enough; shell cracks when folding = fold while warm, not after cooling; soggy shell = filled too early. Storage (US FDA/USDA guidance): do not save raw-fish leftovers — eat at once; keep raw salmon at or below 4°C/40°F until serving. Cooked-salmon leftovers: refrigerate within 2 hours, eat within 3–4 days, though shells will soften.",
+  "ingredients": [
+   {
+    "name": "nori (seaweed sheets)",
+    "unit": "sheets",
+    "amount": 8
+   },
+   {
+    "name": "cooked sushi rice (short-grain rice), warm",
+    "unit": "g",
+    "amount": 300
+   },
+   {
+    "name": "salmon, skin off, cut in small cubes — use cooked salmon, or fish sold for raw consumption by a supplier that confirms parasite-destruction freezing; 'sushi-grade' alone is not a safety guarantee",
+    "unit": "g",
+    "amount": 300
+   },
+   {
+    "name": "ripe avocado, sliced",
+    "unit": "",
+    "amount": 1
+   },
+   {
+    "name": "cream cheese, cut in small cubes",
+    "unit": "g",
+    "amount": 100
+   },
+   {
+    "name": "mayonnaise",
+    "unit": "tbsp",
+    "amount": 3
+   },
+   {
+    "name": "sriracha or hot sauce (optional)",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "soy sauce",
+    "unit": "tbsp",
+    "amount": 1
+   },
+   {
+    "name": "sesame oil",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "sesame seeds",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "spring onions, finely sliced",
+    "unit": "",
+    "amount": 2
+   },
+   {
+    "name": "oil, for frying the shells",
+    "unit": "tbsp",
+    "amount": 2
+   }
+  ],
+  "steps": [
+   "Cut each nori sheet in half (16 pieces). Spread a thin layer of warm sushi rice on one side of each; the rice acts as the crisping layer and helps the shell hold its shape.",
+   "Heat the oil in a pan over medium heat. Lay pieces rice-side down and cook 1–2 minutes until the rice looks dry and crisp at the edges. Fold gently in half while warm, then cool on a rack so steam escapes and the shell stays crisp.",
+   "Safety first: use cooked salmon, or fish sold for raw consumption from a supplier that confirms parasite-destruction freezing — 'sushi-grade' alone is not a safety guarantee. Freezing controls parasites, not all bacteria. Pregnant people, young children, older adults and immunocompromised readers should choose cooked salmon cooked to 63°C/145°F (US USDA guidance).",
+   "Toss the salmon cubes with soy sauce and sesame oil. Stir mayonnaise with sriracha for spicy mayo; the fat carries the heat and softens it.",
+   "Fill each shell with salmon, avocado slices and cream cheese cubes. Top with spicy mayo, sesame seeds and spring onions, and eat immediately while the shell is crisp."
+  ],
+  "image_path": "sushi-tacos.jpeg",
+  "featured_order": 2,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "b756e1bc-cbbe-4451-b749-95aab41eae28",
+  "slug": "garlic-pasta",
+  "name": "Creamy Garlic Pasta",
+  "categories": [
+   "Mains",
+   "Quick"
+  ],
+  "time_minutes": 25,
+  "servings": 4,
+  "level": "Easy",
+  "kcal": 620,
+  "alt_text": "A plate of creamy pasta with herbs and grated cheese",
+  "description": "Penne or spaghetti in a garlic cream sauce with Parmesan. 25 minutes, serves 4, one sauce pan plus pasta pot.",
+  "intro": "25 minutes, serves 4, easy: boil pasta, make a garlic cream sauce while it cooks, then finish the pasta in the sauce so it coats instead of pooling. Research-based recipe (Level 0): not physically tested by Tasty Plate. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested): half cream/half milk gives a thinner sauce — simmer 1–2 minutes longer; Pecorino can replace Parmesan, expect a saltier, sharper result, so taste before adding all the salt. Troubleshooting: sauce too thick = loosen with pasta water a splash at a time; sauce split or greasy = heat too high after cheese — take off heat and stir in pasta water; bland = pasta water was under-salted. Storage (US USDA guidance): refrigerate within 2 hours (1 hour above 32°C/90°F), eat within 3–4 days, reheat to 74°C/165°F and bring the sauce to a boil, stirring; add a splash of water or milk when reheating.",
+  "ingredients": [
+   {
+    "name": "pasta (penne or spaghetti)",
+    "unit": "g",
+    "amount": 400
+   },
+   {
+    "name": "butter",
+    "unit": "tbsp",
+    "amount": 4
+   },
+   {
+    "name": "garlic, finely chopped",
+    "unit": "cloves",
+    "amount": 6
+   },
+   {
+    "name": "cooking cream",
+    "unit": "ml",
+    "amount": 300
+   },
+   {
+    "name": "Parmesan cheese, grated",
+    "unit": "g",
+    "amount": 60
+   },
+   {
+    "name": "salt",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "black pepper",
+    "unit": "tsp",
+    "amount": 0.5
+   },
+   {
+    "name": "fresh parsley, chopped",
+    "unit": "tbsp",
+    "amount": 2
+   }
+  ],
+  "steps": [
+   "Boil the pasta in well-salted water until just firm to the bite (check 1 minute before the packet time). Reserve 1 cup of pasta water before draining — its starch helps the sauce cling.",
+   "Melt the butter over medium heat. Add garlic and cook about 1 minute until fragrant and pale; browned garlic turns bitter, so lower the heat if it colours fast.",
+   "Pour in the cream and simmer gently 3–4 minutes, stirring, until it lightly coats the back of a spoon.",
+   "Take the pan off the heat. Stir in Parmesan, salt and pepper until melted; off-heat melting keeps the cheese smooth instead of grainy.",
+   "Add drained pasta to the sauce and toss 1 minute over low heat. Add pasta water a splash at a time until the sauce looks glossy and coats each piece.",
+   "Scatter parsley and serve hot."
+  ],
+  "image_path": "garlic-pasta.png",
+  "featured_order": 3,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "5ff04bbe-8f3f-4808-9f82-65f674b2e694",
+  "slug": "beef-burger",
+  "name": "Classic Beef Burger",
+  "categories": [
+   "Mains"
+  ],
+  "time_minutes": 30,
+  "servings": 4,
+  "level": "Easy",
+  "kcal": 720,
+  "alt_text": "A cheeseburger with lettuce, tomato, onion and pickles",
+  "description": "Beef patties with melted cheddar, lettuce, tomato and onion in toasted buns. 30 minutes, serves 4.",
+  "intro": "30 minutes, serves 4, easy: season, shape, sear, melt cheese, toast buns. The centre temperature, not colour, decides doneness for ground beef. Research-based recipe (Level 0): not physically tested by Tasty Plate. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested): ground turkey or chicken patties must reach 74°C/165°F (US USDA guidance) and will be leaner/drier; any sliced melting cheese can replace cheddar. Troubleshooting: patties puff in the middle = press a shallow thumb dent before cooking; dry burger = pressed with the spatula while cooking, squeezing out juice; soggy bun = toast cut sides and put lettuce under the patty as a barrier. Storage (US USDA guidance): refrigerate cooked patties within 2 hours (1 hour above 32°C/90°F), eat within 3–4 days, reheat to 74°C/165°F; store buns and salad separately.",
+  "ingredients": [
+   {
+    "name": "ground beef (minced beef)",
+    "unit": "g",
+    "amount": 500
+   },
+   {
+    "name": "salt",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "black pepper",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "garlic powder",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "cheddar cheese",
+    "unit": "slices",
+    "amount": 4
+   },
+   {
+    "name": "burger buns",
+    "unit": "",
+    "amount": 4
+   },
+   {
+    "name": "lettuce",
+    "unit": "leaves",
+    "amount": 4
+   },
+   {
+    "name": "tomato, sliced",
+    "unit": "",
+    "amount": 1
+   },
+   {
+    "name": "red onion, sliced",
+    "unit": "",
+    "amount": 0.5
+   },
+   {
+    "name": "mayonnaise or burger sauce",
+    "unit": "tbsp",
+    "amount": 4
+   }
+  ],
+  "steps": [
+   "Mix ground beef with salt, pepper and garlic powder just until combined; over-mixing makes patties dense. Shape 4 patties slightly wider than the buns — they shrink as fat renders — with a shallow dent in the centre.",
+   "Sear in a hot pan or on a grill 3–4 minutes per side until the centre reaches 71°C/160°F (US USDA guidance for ground beef; burgers are not steak, so lower steak temperatures do not apply). Thickness changes timing, so check temperature in the centre. Pregnant people, young children, older adults and immunocompromised readers should avoid undercooked ground beef.",
+   "Lay a cheese slice on each patty for the final minute; cover the pan briefly if needed until the cheese slumps over the edges.",
+   "Toast bun cut-sides in the same pan about 1 minute until golden; toasting slows sauce soaking in.",
+   "Spread sauce on buns, layer lettuce, patty, tomato and onion. Serve at once."
+  ],
+  "image_path": "beef-burger.jpeg",
+  "featured_order": 4,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "08180672-0f64-471b-8e19-88e217c5086b",
+  "slug": "pancakes",
+  "name": "Fluffy Pancakes with Honey",
+  "categories": [
+   "Breakfast"
+  ],
+  "time_minutes": 20,
+  "servings": 4,
+  "level": "Easy",
+  "kcal": 480,
+  "alt_text": "A stack of golden pancakes with honey being poured on top",
+  "description": "Tall, soft pancakes with honey and berries. 20 minutes, serves 4 — the batter should stay lumpy.",
+  "intro": "20 minutes, serves 4, easy: mix dry and wet separately, combine briefly, cook until bubbles appear. Small lumps are correct; over-mixing makes pancakes tough. Research-based recipe (Level 0): not physically tested by Tasty Plate. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested): buttermilk for milk gives tang and extra lift but a thicker batter — add milk a spoon at a time if it will not spread; oil for melted butter works with less flavour. Do not swap baking powder for baking soda 1:1 — soda needs acid and a different amount. Troubleshooting: flat pancakes = old baking powder or batter over-mixed/rested too long; dark outside, raw middle = pan too hot, lower heat; sticking = pan not preheated or too little fat. Storage (US USDA guidance): refrigerate leftovers within 2 hours, eat within 3–4 days, reheat to 74°C/165°F; or freeze separated by baking paper and reheat from frozen in a toaster or low oven.",
+  "ingredients": [
+   {
+    "name": "plain flour",
+    "unit": "g",
+    "amount": 250
+   },
+   {
+    "name": "sugar",
+    "unit": "tbsp",
+    "amount": 2
+   },
+   {
+    "name": "baking powder",
+    "unit": "tsp",
+    "amount": 2
+   },
+   {
+    "name": "salt",
+    "unit": "tsp",
+    "amount": 0.5
+   },
+   {
+    "name": "milk",
+    "unit": "ml",
+    "amount": 300
+   },
+   {
+    "name": "eggs",
+    "unit": "",
+    "amount": 2
+   },
+   {
+    "name": "melted butter, plus more for the pan",
+    "unit": "tbsp",
+    "amount": 3
+   },
+   {
+    "name": "honey, to serve",
+    "unit": "tbsp",
+    "amount": 4
+   },
+   {
+    "name": "fresh berries, to serve",
+    "unit": "g",
+    "amount": 100
+   }
+  ],
+  "steps": [
+   "Whisk flour, sugar, baking powder and salt in a large bowl. Baking powder is the leavening — it releases gas when wet and again when heated, which is what makes the pancakes rise.",
+   "Whisk milk, eggs and melted butter in a second bowl. Eggs bind and enrich; butter adds flavour and tenderness.",
+   "Pour wet into dry and stir only until no dry flour remains, about 10–15 strokes. Lumpy batter is expected; extra stirring develops gluten and toughens the crumb.",
+   "Heat a pan over medium heat with a little butter until it foams but does not brown. Add a small ladle of batter per pancake.",
+   "Cook about 2 minutes until bubbles form on top and the edges look set and matte, then flip once and cook about 1 minute more until golden and springy in the centre.",
+   "Stack, pour over honey and add berries. Keep finished pancakes warm in a 100°C oven while cooking the rest."
+  ],
+  "image_path": "pancakes.jpeg",
+  "featured_order": 5,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "2a332408-6042-4477-b760-3ac63ead8bd6",
+  "slug": "chicken-alfredo",
+  "name": "Chicken Alfredo Pasta",
+  "categories": [
+   "Mains"
+  ],
+  "time_minutes": 35,
+  "servings": 4,
+  "level": "Medium",
+  "kcal": 780,
+  "alt_text": "Creamy pasta topped with sliced seasoned chicken and parsley",
+  "description": "Chicken Alfredo pasta for 4 in about 35 minutes: seasoned chicken over fettuccine in a cream and Parmesan sauce.",
+  "intro": "35 minutes, 4 servings, medium difficulty. The key technique is emulsion: Parmesan melts into warm cream and starchy pasta water binds it into a glossy sauce, so reserve the pasta water before draining. Research-based recipe, developed using established culinary principles; not physically tested by Tasty Plate. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested): penne for fettuccine, same 400 g; half-and-half for cream gives a thinner sauce, so simmer 1-2 minutes longer; Pecorino for Parmesan is saltier, so taste before adding salt. Troubleshooting: sauce grainy or split means heat was too high when cheese went in - take pan off heat and whisk in pasta water a spoon at a time; sauce too thick, add pasta water; too thin, simmer briefly. Storage (US USDA guidance): refrigerate within 2 hours (1 hour above 32C/90F), eat within 3-4 days, reheat to 74C/165F throughout and bring sauce to a boil, stirring; splitting on reheat is texture, not safety.",
+  "ingredients": [
+   {
+    "name": "fettuccine or penne pasta",
+    "unit": "g",
+    "amount": 400
+   },
+   {
+    "name": "chicken breasts (about 500 g)",
+    "unit": "",
+    "amount": 2
+   },
+   {
+    "name": "salt",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "black pepper",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "paprika",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "olive oil",
+    "unit": "tbsp",
+    "amount": 2
+   },
+   {
+    "name": "butter",
+    "unit": "tbsp",
+    "amount": 3
+   },
+   {
+    "name": "garlic, chopped",
+    "unit": "cloves",
+    "amount": 3
+   },
+   {
+    "name": "cooking cream",
+    "unit": "ml",
+    "amount": 300
+   },
+   {
+    "name": "Parmesan cheese, grated",
+    "unit": "g",
+    "amount": 80
+   },
+   {
+    "name": "parsley, chopped",
+    "unit": "tbsp",
+    "amount": 2
+   }
+  ],
+  "steps": [
+   "Boil 400 g pasta in well-salted water until just tender with a slight bite. Reserve 1 cup pasta water - its starch helps the sauce cling - then drain.",
+   "Rub 2 chicken breasts (about 500 g) with 1 tsp each salt, black pepper and paprika. Cook in 2 tbsp olive oil 6-7 minutes per side until golden and thickest part reaches 74C/165F (US USDA poultry guidance); colour alone is not a safety test. Butterfly thick breasts for even cooking. Rest 5 minutes so juices settle, then slice.",
+   "In same pan melt 3 tbsp butter, cook 3 chopped garlic cloves about 1 minute until fragrant, not browned - browned garlic turns bitter.",
+   "Add 300 ml cooking cream, simmer gently 3 minutes until slightly thickened and coating a spoon. Off the boil, stir in 80 g grated Parmesan until melted and smooth; boiling cheese can make sauce grainy.",
+   "Toss pasta through sauce 1 minute until glossy and coated. Loosen with pasta water a splash at a time if it looks tight or dry.",
+   "Serve topped with chicken slices and 2 tbsp chopped parsley."
+  ],
+  "image_path": "chicken-alfredo.jpeg",
+  "featured_order": 6,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "397a129a-b596-4179-9332-f1b2c7ec38a9",
+  "slug": "lava-cake",
+  "name": "Chocolate Lava Cake",
+  "categories": [
+   "Desserts"
+  ],
+  "time_minutes": 25,
+  "servings": 4,
+  "level": "Medium",
+  "kcal": 450,
+  "alt_text": "A chocolate lava cake with melted chocolate and vanilla ice cream",
+  "description": "Chocolate lava cakes for 4 in about 25 minutes: firm edges, soft flowing centre, served warm with ice cream.",
+  "intro": "25 minutes, 4 servings, medium difficulty. Timing is the whole recipe: edges set while centre stays liquid, so bake by the wobble cue, not the clock alone. Very little flour (40 g) is deliberate - structure comes mainly from eggs and chocolate. Research-based recipe, developed using established baking principles; not physically tested by Tasty Plate. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested): milk chocolate for dark gives a sweeter, softer centre and may set slower, so check wobble early; cocoa-dusted cups help release, flour dusting works but can leave pale marks. Troubleshooting: no lava means overbaked - reduce 1 minute next time; cake collapses means underbaked or turned out too soon - rest full minute; stuck cake means cups under-buttered. Make-ahead: filled cups can be refrigerated and baked from cold with about 1 extra minute. Storage (US USDA guidance): refrigerate leftovers within 2 hours, eat within 3-4 days; reheat gently until warm through, centre will be softer than fresh. Contains egg; bake until edges firm.",
+  "ingredients": [
+   {
+    "name": "dark chocolate",
+    "unit": "g",
+    "amount": 170
+   },
+   {
+    "name": "butter, plus more for the cups",
+    "unit": "g",
+    "amount": 115
+   },
+   {
+    "name": "eggs",
+    "unit": "",
+    "amount": 2
+   },
+   {
+    "name": "egg yolks",
+    "unit": "",
+    "amount": 2
+   },
+   {
+    "name": "sugar",
+    "unit": "g",
+    "amount": 60
+   },
+   {
+    "name": "salt",
+    "unit": "pinch",
+    "amount": 1
+   },
+   {
+    "name": "plain flour",
+    "unit": "g",
+    "amount": 40
+   },
+   {
+    "name": "cocoa powder, for the cups",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "vanilla ice cream, to serve",
+    "unit": "scoops",
+    "amount": 4
+   }
+  ],
+  "steps": [
+   "Heat oven to 220C. Butter 4 small oven cups (ramekins) well, including sides, and dust with 1 tsp cocoa powder; coating is what lets cakes release cleanly.",
+   "Melt 170 g dark chocolate with 115 g butter until smooth and glossy. Cool a few minutes until warm, not hot, so it does not scramble eggs.",
+   "Beat 2 eggs, 2 yolks, 60 g sugar and 1 pinch salt until pale, thick and falling in ribbons - this foam gives lift.",
+   "Fold chocolate mixture into eggs, then fold in 40 g plain flour gently just until no dry streaks; overmixing knocks out air.",
+   "Divide between cups. Bake 11-12 minutes until edges look firm and matte but centre still wobbles when cup is nudged. That wobble is the doneness cue; a firm centre means lava is gone.",
+   "Rest 1 minute, turn each cake onto a plate, serve at once with 4 scoops vanilla ice cream."
+  ],
+  "image_path": "lava-cake.webp",
+  "featured_order": 7,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "111ff32b-48d7-4075-9d63-9dcf68517b56",
+  "slug": "caesar-salad",
+  "name": "Chicken Caesar Salad",
+  "categories": [
+   "Healthy",
+   "Quick"
+  ],
+  "time_minutes": 20,
+  "servings": 2,
+  "level": "Easy",
+  "kcal": 420,
+  "alt_text": "Caesar salad with grilled chicken, croutons and Parmesan",
+  "description": "Chicken Caesar salad for 2 in about 20 minutes: grilled chicken, romaine, croutons, Parmesan and a mayonnaise-based dressing.",
+  "intro": "20 minutes, 2 servings, easy. This is a home-style adaptation: dressing uses mayonnaise instead of raw egg, so it is stable and quick, with lemon and mustard providing acid and bite. Dry lettuce matters - wet leaves dilute dressing and it slides off. Research-based recipe, developed using established culinary principles; not physically tested by Tasty Plate. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested): Greek yogurt for half the mayonnaise (60 g each) makes dressing tangier and thinner; anchovy paste 1 tsp adds classic savoury depth; kale or little gem for romaine, same volume, sturdier bite. Troubleshooting: watery dressing means wet lettuce or too much added water - dry leaves and add water slowly; bland dressing needs acid/salt - add lemon a squeeze at a time; soggy croutons means dressed too early - add at serving. Storage (US USDA guidance): refrigerate chicken and dressing separately within 2 hours, eat within 3-4 days; reheat chicken to 74C/165F or serve cold from fridge; dressed salad does not keep well.",
+  "ingredients": [
+   {
+    "name": "chicken breasts",
+    "unit": "",
+    "amount": 2
+   },
+   {
+    "name": "olive oil",
+    "unit": "tbsp",
+    "amount": 1
+   },
+   {
+    "name": "large romaine lettuce",
+    "unit": "",
+    "amount": 1
+   },
+   {
+    "name": "Parmesan cheese, shaved",
+    "unit": "g",
+    "amount": 50
+   },
+   {
+    "name": "croutons (small crispy bread cubes)",
+    "unit": "g",
+    "amount": 80
+   },
+   {
+    "name": "mayonnaise",
+    "unit": "g",
+    "amount": 120
+   },
+   {
+    "name": "lemon juice",
+    "unit": "tbsp",
+    "amount": 1
+   },
+   {
+    "name": "Dijon mustard",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "garlic, very finely chopped",
+    "unit": "clove",
+    "amount": 1
+   },
+   {
+    "name": "black pepper",
+    "unit": "tsp",
+    "amount": 0.5
+   }
+  ],
+  "steps": [
+   "Rub 2 chicken breasts with 1 tbsp olive oil, salt and pepper. Grill or pan-fry about 6 minutes per side until golden and thickest part reaches 74C/165F (US USDA poultry guidance). Rest 5 minutes, then slice so juices stay in meat.",
+   "Whisk 120 g mayonnaise, 1 tbsp lemon juice, 1 tsp Dijon mustard, 1 finely chopped garlic clove and 0.5 tsp black pepper. Mustard helps dressing stay emulsified. Add 1-2 tbsp water gradually until pourable but still coating a spoon.",
+   "Wash 1 large romaine lettuce and dry thoroughly. Tear into large pieces - large pieces hold dressing and stay crisp.",
+   "Toss lettuce with most of dressing until leaves look lightly glossy, not pooled.",
+   "Top with chicken, 80 g croutons and 50 g shaved Parmesan. Serve immediately with remaining dressing; croutons soften if they sit."
+  ],
+  "image_path": "caesar-salad.png",
+  "featured_order": 8,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "9ab2a30c-3c10-4e41-b672-71e436067d77",
+  "slug": "pizza",
+  "name": "Margherita Pizza",
+  "categories": [
+   "Mains"
+  ],
+  "time_minutes": 45,
+  "servings": 2,
+  "level": "Medium",
+  "kcal": 640,
+  "alt_text": "A Margherita pizza with tomato sauce, mozzarella and basil",
+  "description": "Margherita pizza for 2 in about 45 minutes: thin base, tomato, mozzarella and basil, baked in a very hot oven.",
+  "intro": "About 45 minutes including 30 minutes dough rest, 2 servings, medium difficulty. A very hot oven and preheated tray are the key technique: fast heat crisps base before tomato moisture soaks in. Yeast leavens dough; salt controls yeast and seasons crumb. Research-based recipe, developed using established baking principles; not physically tested by Tasty Plate. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested): bread flour for plain flour, same 300 g, gives chewier crust; low-moisture mozzarella for fresh, same 200 g, gives less pooling; canned crushed tomato for passata, drain briefly if watery. Troubleshooting: soggy centre means wet cheese/sauce or oven not hot enough - dry mozzarella on kitchen paper 10 minutes and preheat tray; dough springs back means gluten tight - rest 10 minutes; pale base means tray/oven too cool. Storage (US USDA guidance): refrigerate leftovers within 2 hours, eat within 3-4 days, reheat until cheese bubbles and base crisps, leftovers to 74C/165F.",
+  "ingredients": [
+   {
+    "name": "plain flour",
+    "unit": "g",
+    "amount": 300
+   },
+   {
+    "name": "instant yeast",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "salt",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "warm water",
+    "unit": "ml",
+    "amount": 200
+   },
+   {
+    "name": "olive oil, plus more for the tray",
+    "unit": "tbsp",
+    "amount": 1
+   },
+   {
+    "name": "tomato passata or crushed tomatoes",
+    "unit": "g",
+    "amount": 200
+   },
+   {
+    "name": "garlic, finely chopped",
+    "unit": "clove",
+    "amount": 1
+   },
+   {
+    "name": "mozzarella cheese, torn into pieces",
+    "unit": "g",
+    "amount": 200
+   },
+   {
+    "name": "fresh basil",
+    "unit": "leaves",
+    "amount": 8
+   },
+   {
+    "name": "dried oregano",
+    "unit": "tsp",
+    "amount": 0.5
+   }
+  ],
+  "steps": [
+   "Mix 300 g plain flour, 1 tsp instant yeast and 1 tsp salt. Add 200 ml warm water (warm to touch, not hot - hot water can kill yeast) and 1 tbsp olive oil. Knead about 8 minutes until smooth and elastic, springing back when poked. Cover, rest 30 minutes until puffy.",
+   "Heat oven as hot as it goes, 250C or more, with a tray inside. Hot tray starts crisping base immediately.",
+   "Mix 200 g tomato passata or crushed tomatoes with 1 finely chopped garlic clove, 0.5 tsp dried oregano and pinch salt. Sauce should be spreadable, not watery.",
+   "Roll or stretch dough thin on floured surface. If it keeps shrinking, rest 10 minutes and try again. Transfer to hot tray carefully.",
+   "Spread sauce thinly, leaving rim bare. Add 200 g torn mozzarella, dried on kitchen paper if wet. Bake 10-12 minutes until base is crisp underneath, rim golden and cheese bubbling with light brown spots.",
+   "Add 8 fresh basil leaves and a little olive oil after baking so basil stays green. Slice and serve."
+  ],
+  "image_path": "pizza.jpeg",
+  "featured_order": 9,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "14ff3267-af63-44e6-a96e-7bd8cd6f3839",
+  "slug": "salmon",
+  "name": "Grilled Salmon with Lemon",
+  "categories": [
+   "Healthy",
+   "Mains"
+  ],
+  "time_minutes": 25,
+  "servings": 4,
+  "level": "Easy",
+  "kcal": 380,
+  "alt_text": "A grilled salmon fillet with salad and a lemon wedge",
+  "description": "Pan-grilled salmon with lemon for 4 in about 25 minutes: crisp skin, flaky flesh, herbs and salad.",
+  "intro": "25 minutes, 4 servings, easy. Key technique is dry skin plus undisturbed contact with a hot pan; moving fish early tears skin and prevents crisping. Lemon added at end keeps flavour bright. Research-based recipe, developed using established culinary principles; not physically tested by Tasty Plate. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested): dill for parsley, same 2 tbsp; lime for lemon, same amount, sharper flavour; skinless fillets work but lose crisp skin and may stick more, so oil pan well. Troubleshooting: skin sticks means pan not hot enough or fish moved too soon - wait until it releases; white beads (albumin) mean heat high or fish overcooked - lower heat slightly; dry flesh means cooked past temperature cue. Storage (US USDA guidance): refrigerate leftovers within 2 hours (1 hour above 32C/90F), eat within 3-4 days, reheat to 74C/165F; texture softens on reheating.",
+  "ingredients": [
+   {
+    "name": "salmon (about 150 g each)",
+    "unit": "fillets",
+    "amount": 4
+   },
+   {
+    "name": "olive oil",
+    "unit": "tbsp",
+    "amount": 1
+   },
+   {
+    "name": "salt",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "black pepper",
+    "unit": "tsp",
+    "amount": 0.5
+   },
+   {
+    "name": "garlic powder",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "lemon, half juiced, half in wedges",
+    "unit": "",
+    "amount": 1
+   },
+   {
+    "name": "fresh parsley or dill, chopped",
+    "unit": "tbsp",
+    "amount": 2
+   },
+   {
+    "name": "green salad or vegetables, to serve",
+    "unit": "g",
+    "amount": 300
+   }
+  ],
+  "steps": [
+   "Pat 4 salmon fillets (about 150 g each) very dry with kitchen paper - surface moisture steams instead of crisping. Rub with 1 tbsp olive oil, 1 tsp salt, 0.5 tsp black pepper and 1 tsp garlic powder.",
+   "Heat pan over medium-high until hot; a drop of water should sizzle and evaporate quickly.",
+   "Place salmon skin-side down, press gently 10 seconds so skin contacts pan evenly. Cook 5-6 minutes without moving, until skin looks crisp and releases easily and flesh has turned opaque most of way up sides.",
+   "Turn once, cook 1-2 minutes more until thickest part reaches 63C/145F (US USDA guidance) or flesh is opaque and flakes easily. Thickness changes timing, temperature decides. Below this is undercooked fish; pregnant people, young children, older adults and immunocompromised readers should avoid it.",
+   "Squeeze over juice of half the lemon, scatter 2 tbsp chopped parsley or dill, rest 2 minutes.",
+   "Serve with 300 g green salad or vegetables and remaining lemon in wedges."
+  ],
+  "image_path": "salmon.jpeg",
+  "featured_order": 10,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "43d24fa6-1814-4d16-9f44-c9c99561a68b",
+  "slug": "muffins",
+  "name": "Blueberry Muffins",
+  "categories": [
+   "Desserts",
+   "Breakfast"
+  ],
+  "time_minutes": 35,
+  "servings": 12,
+  "level": "Easy",
+  "kcal": 240,
+  "alt_text": "Blueberry muffins in paper cases next to fresh blueberries",
+  "description": "12 blueberry muffins in about 35 minutes: soft crumb, juicy berries, one-bowl mixing method.",
+  "intro": "Research-based recipe, developed using established baking principles and not physically tested by Tasty Plate. Makes 12 muffins in about 35 minutes; the key technique is mixing the batter only until the flour disappears, which keeps the crumb tender. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested): frozen blueberries can replace fresh at the same 200 g, added still frozen to limit colour bleeding; milk can be swapped for the same volume of plain yogurt for a tangier, slightly denser crumb. Troubleshooting: tough muffins usually mean overmixing; sunken berries mean the batter was too thin or berries were wet — coat in the 1 tbsp flour and fold gently; pale tops suggest the oven runs cool, so check with an oven thermometer. Storage: cool completely, keep airtight at room temperature up to 2 days or refrigerate; freeze up to 2–3 months for quality (USDA FoodKeeper guidance, US), thaw at room temperature and warm briefly before serving.",
+  "ingredients": [
+   {
+    "name": "plain flour",
+    "unit": "g",
+    "amount": 280
+   },
+   {
+    "name": "sugar",
+    "unit": "g",
+    "amount": 150
+   },
+   {
+    "name": "baking powder",
+    "unit": "tsp",
+    "amount": 2
+   },
+   {
+    "name": "salt",
+    "unit": "tsp",
+    "amount": 0.5
+   },
+   {
+    "name": "milk",
+    "unit": "ml",
+    "amount": 120
+   },
+   {
+    "name": "eggs",
+    "unit": "",
+    "amount": 2
+   },
+   {
+    "name": "melted butter",
+    "unit": "g",
+    "amount": 115
+   },
+   {
+    "name": "vanilla essence",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "fresh or frozen blueberries",
+    "unit": "g",
+    "amount": 200
+   },
+   {
+    "name": "flour, to coat the berries",
+    "unit": "tbsp",
+    "amount": 1
+   }
+  ],
+  "steps": [
+   "Heat the oven to 190°C (375°F), centre rack. Line a 12-cup muffin tray with paper cases; cases prevent sticking and make removal clean.",
+   "Whisk 280 g flour, 150 g sugar, 2 tsp baking powder and 1/2 tsp salt in a large bowl. Baking powder is the leavening — it creates the rise, so check it is in date.",
+   "In a second bowl, whisk 120 ml milk, 2 eggs, 115 g melted butter and 1 tsp vanilla. Pour into the dry ingredients and stir just until no dry flour remains; a few small lumps are fine and overmixing makes muffins tough.",
+   "Toss 200 g blueberries in 1 tbsp flour to help suspend them in the batter, then fold in gently with a spatula, keeping berries whole where possible.",
+   "Divide batter evenly among cases, filling almost to the top for domed tops. Bake 20–22 minutes until golden, springy to a light touch, and a toothpick in the centre comes out clean or with moist crumbs, not wet batter.",
+   "Cool in the tray 10 minutes — the berries inside are very hot — then move to a rack so steam does not make the bases soggy."
+  ],
+  "image_path": "muffins.png",
+  "featured_order": 11,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "11c5e9c6-28a0-4950-be0c-5aed892543cd",
+  "slug": "tacos",
+  "name": "Beef Tacos",
+  "categories": [
+   "Mains",
+   "Quick"
+  ],
+  "time_minutes": 25,
+  "servings": 4,
+  "level": "Easy",
+  "kcal": 540,
+  "alt_text": "Beef tacos with cheese, lettuce and tomato in hard shells",
+  "description": "Beef tacos for 4 in about 25 minutes: spiced ground beef, crisp shells, fresh toppings to build at the table.",
+  "intro": "Research-based recipe, developed using established cooking principles and not physically tested by Tasty Plate. Serves 4 in about 25 minutes; the key points are browning the beef properly and warming the shells so they stay crisp. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested): ground turkey or chicken can replace beef at the same 500 g but must reach 74°C/165°F (USDA, US guidance); soft tortillas can replace hard shells, warmed until pliable; yogurt can replace sour cream at the same 100 ml for a tangier finish. Troubleshooting: watery beef means the pan was crowded or liquid was not cooked off — cook until the pan looks nearly dry; cracked shells usually were not warmed; bland filling often needs salt and a squeeze of acidity at serving. Storage (USDA, US): refrigerate leftover beef within 2 hours (1 hour above 32°C/90°F), eat within 3–4 days, reheat to 74°C/165°F; store toppings separately and assemble tacos fresh.",
+  "ingredients": [
+   {
+    "name": "ground beef",
+    "unit": "g",
+    "amount": 500
+   },
+   {
+    "name": "onion, finely chopped",
+    "unit": "",
+    "amount": 1
+   },
+   {
+    "name": "paprika",
+    "unit": "tsp",
+    "amount": 2
+   },
+   {
+    "name": "cumin",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "garlic powder",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "chilli powder (more if you like it hot)",
+    "unit": "tsp",
+    "amount": 0.5
+   },
+   {
+    "name": "taco shells or small tortillas",
+    "unit": "",
+    "amount": 8
+   },
+   {
+    "name": "cheddar cheese, grated",
+    "unit": "g",
+    "amount": 100
+   },
+   {
+    "name": "lettuce, shredded",
+    "unit": "g",
+    "amount": 100
+   },
+   {
+    "name": "tomatoes, chopped",
+    "unit": "",
+    "amount": 2
+   },
+   {
+    "name": "sour cream or yogurt",
+    "unit": "ml",
+    "amount": 100
+   }
+  ],
+  "steps": [
+   "Prep toppings first and keep them away from raw meat: grate 100 g cheddar, shred 100 g lettuce, chop 2 tomatoes, and set out 100 ml sour cream or yogurt.",
+   "Cook 1 finely chopped onion in a little oil over medium heat about 3 minutes until soft and translucent. Add 500 g ground beef, break into small pieces, and cook until browned and steaming throughout; browning builds flavour, so let some pieces sit undisturbed to colour.",
+   "Stir in 2 tsp paprika, 1 tsp cumin, 1 tsp garlic powder, 1/2 tsp chilli powder and salt. Add 3 tbsp water and cook about 3 more minutes until the liquid mostly evaporates and the beef reaches 71°C/160°F (USDA guidance for ground beef, US).",
+   "Warm 8 taco shells in the oven 3–4 minutes until crisp and fragrant; warm shells crack less easily. If using tortillas, warm until soft and pliable instead.",
+   "Put beef, cheese, lettuce, tomato and sour cream in separate bowls so everyone builds their own and shells stay crisp.",
+   "Fill each shell with beef first, then toppings. Eat at once while shells are crisp and beef is hot."
+  ],
+  "image_path": "tacos.jpeg",
+  "featured_order": 12,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "10db5011-3426-4202-94a5-6922f9daeac2",
+  "slug": "tomato-soup",
+  "name": "Creamy Tomato Soup",
+  "categories": [
+   "Healthy"
+  ],
+  "time_minutes": 40,
+  "servings": 4,
+  "level": "Easy",
+  "kcal": 290,
+  "alt_text": "A bowl of tomato soup with basil and a swirl of cream",
+  "description": "Creamy tomato soup for 4 in about 40 minutes: tinned tomatoes, basil and cream, blended smooth.",
+  "intro": "Research-based recipe, developed using established cooking principles and not physically tested by Tasty Plate. Serves 4 in about 40 minutes, mostly hands-off simmering; the key technique is softening the onion fully before adding tomatoes for a sweeter base. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested): milk can replace the 100 ml cream for a lighter soup with less richness; dried basil (about 1 tsp) can replace fresh leaves but tastes flatter, so add it earlier; stock choice changes saltiness, so taste before adding all the salt. Troubleshooting: sharp/acidic soup may need the full 1 tsp sugar or a little more cream; thin soup can simmer uncovered a few minutes longer; grainy texture usually means it boiled hard after adding cream — keep it below a boil. Storage (USDA, US): refrigerate within 2 hours, eat within 3–4 days, reheat to 74°C/165°F stirring; freeze without cream where possible for best texture, up to 2–3 months for quality.",
+  "ingredients": [
+   {
+    "name": "olive oil",
+    "unit": "tbsp",
+    "amount": 1
+   },
+   {
+    "name": "onion, chopped",
+    "unit": "",
+    "amount": 1
+   },
+   {
+    "name": "garlic, chopped",
+    "unit": "cloves",
+    "amount": 3
+   },
+   {
+    "name": "tinned chopped tomatoes (2 tins)",
+    "unit": "g",
+    "amount": 800
+   },
+   {
+    "name": "vegetable or chicken stock",
+    "unit": "ml",
+    "amount": 250
+   },
+   {
+    "name": "sugar",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "salt",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "cooking cream",
+    "unit": "ml",
+    "amount": 100
+   },
+   {
+    "name": "fresh basil, plus more to serve",
+    "unit": "leaves",
+    "amount": 10
+   },
+   {
+    "name": "bread, for grilled cheese to serve",
+    "unit": "slices",
+    "amount": 4
+   }
+  ],
+  "steps": [
+   "Cook 1 chopped onion in 1 tbsp olive oil over medium heat 6–7 minutes until soft, translucent and sweet-smelling, without browning; this builds the soup's base flavour.",
+   "Add 3 chopped garlic cloves and cook about 1 minute until fragrant but not browned, which would taste bitter.",
+   "Add 800 g tinned chopped tomatoes, 250 ml stock, 1 tsp sugar and 1 tsp salt. The sugar balances tomato acidity rather than making the soup sweet.",
+   "Simmer gently about 20 minutes, stirring occasionally, until the soup looks slightly thicker and the raw tomato taste has mellowed.",
+   "Add 10 basil leaves and blend until completely smooth, venting the blender lid and covering with a towel because hot liquid expands.",
+   "Stir in 100 ml cream, taste and adjust salt, then heat about 2 minutes until steaming but not boiling hard, which can split the cream. Serve with basil and grilled cheese made from the 4 bread slices."
+  ],
+  "image_path": "tomato-soup.jpeg",
+  "featured_order": 13,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "05514454-728d-4c09-98fb-750458061ac8",
+  "slug": "banana-bread",
+  "name": "Banana Bread",
+  "categories": [
+   "Desserts"
+  ],
+  "time_minutes": 60,
+  "servings": 8,
+  "level": "Easy",
+  "kcal": 310,
+  "alt_text": "Slices of banana bread on a board with bananas behind",
+  "description": "One banana loaf, 8 slices, about 60 minutes: very ripe bananas, one bowl, no mixer.",
+  "intro": "Research-based recipe, developed using established baking principles and not physically tested by Tasty Plate. Makes 1 loaf (8 slices as portioned here) in about 60 minutes; very ripe, dark-spotted bananas give the strongest banana flavour and sweetness. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Pan guidance (recommendation, not a tested claim): a standard loaf pan around 23×13 cm (9×5 in) is the usual choice for this batter volume; a smaller pan gives a taller loaf and may need longer baking, a larger pan a flatter loaf and less time — judge by the toothpick cue, not the clock alone. Substitutions (research-based, not tested): melted coconut oil or neutral oil can replace the 115 g butter for a moister, less buttery crumb; brown sugar can replace white sugar at the same 150 g for deeper flavour. Troubleshooting: a wet centre means underbaking or very large bananas — bake in 5-minute additions until the toothpick is clean; a dense loaf often comes from overmixing after adding flour; a dark top with raw centre suggests the oven runs hot, so tent loosely with foil. Storage: cool fully, wrap airtight; room temperature about 3–4 days or freeze slices up to 2–3 months for quality (USDA FoodKeeper-style guidance, US); refrigerate if your kitchen is warm.",
+  "ingredients": [
+   {
+    "name": "very ripe bananas",
+    "unit": "",
+    "amount": 3
+   },
+   {
+    "name": "melted butter",
+    "unit": "g",
+    "amount": 115
+   },
+   {
+    "name": "sugar",
+    "unit": "g",
+    "amount": 150
+   },
+   {
+    "name": "egg",
+    "unit": "",
+    "amount": 1
+   },
+   {
+    "name": "vanilla essence",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "baking soda",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "cinnamon",
+    "unit": "tsp",
+    "amount": 0.5
+   },
+   {
+    "name": "salt",
+    "unit": "pinch",
+    "amount": 1
+   },
+   {
+    "name": "plain flour",
+    "unit": "g",
+    "amount": 190
+   }
+  ],
+  "steps": [
+   "Heat the oven to 175°C (350°F), centre rack. Line a loaf pan (about 23×13 cm / 9×5 in recommended) with baking paper, leaving overhang to lift the loaf out.",
+   "Mash 3 very ripe bananas with a fork in a large bowl until mostly smooth with small lumps; ripe bananas mash easily and sweeten the batter.",
+   "Mix in 115 g melted butter, 150 g sugar, 1 egg and 1 tsp vanilla until combined. Melted butter keeps the crumb moist without creaming.",
+   "Add 1 tsp baking soda, 1/2 tsp cinnamon, 1 pinch salt and 190 g plain flour. Baking soda is the leavening and reacts with the banana's acidity. Stir just until no dry flour remains — overmixing makes the loaf dense.",
+   "Pour batter into the pan and level the top. Bake 50–55 minutes until deep golden, risen with a centre crack, and a toothpick in the middle comes out clean or with moist crumbs, not wet batter; start checking at 50 minutes.",
+   "Cool in the pan 15 minutes, then lift out and cool further before slicing so the crumb sets and slices cleanly. Cut into 8 slices."
+  ],
+  "image_path": "banana-bread.png",
+  "featured_order": 14,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "7deaf098-216e-461c-9a2e-50a3243e9387",
+  "slug": "avocado-toast",
+  "name": "Avocado Toast with Egg",
+  "categories": [
+   "Breakfast",
+   "Healthy",
+   "Quick"
+  ],
+  "time_minutes": 10,
+  "servings": 2,
+  "level": "Easy",
+  "kcal": 320,
+  "alt_text": "Avocado toast topped with a fried egg, with salad leaves",
+  "description": "Avocado toast with egg for 2 in about 10 minutes: crisp toast, lemony avocado, soft-yolk egg.",
+  "intro": "Research-based recipe, developed using established cooking principles and not physically tested by Tasty Plate. Serves 2 in about 10 minutes; the key points are properly ripe avocado and toast crisp enough to hold the topping. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested): a poached or scrambled egg can replace fried; lime can replace lemon at the same half-fruit amount; any sturdy bread works, but soft sandwich bread goes soggy faster. Troubleshooting: brown avocado means it was cut too early or lacked acid — mash just before serving with the lemon juice; watery avocado usually is overripe; a broken yolk often comes from flipping — cook covered on low heat instead of flipping. Storage: avocado toast does not store well assembled; keep leftover avocado with lemon juice, covered tightly against the surface, refrigerated and use within a day for quality; cooked eggs should be refrigerated within 2 hours and eaten within 3–4 days (USDA, US).",
+  "ingredients": [
+   {
+    "name": "thick bread, sourdough if you can",
+    "unit": "slices",
+    "amount": 2
+   },
+   {
+    "name": "ripe avocado",
+    "unit": "",
+    "amount": 1
+   },
+   {
+    "name": "eggs",
+    "unit": "",
+    "amount": 2
+   },
+   {
+    "name": "lemon, juiced",
+    "unit": "",
+    "amount": 0.5
+   },
+   {
+    "name": "salt and black pepper",
+    "unit": "pinch",
+    "amount": 1
+   },
+   {
+    "name": "chilli flakes (optional)",
+    "unit": "tsp",
+    "amount": 0.5
+   },
+   {
+    "name": "olive oil or butter, for the eggs",
+    "unit": "tsp",
+    "amount": 1
+   }
+  ],
+  "steps": [
+   "Toast 2 thick bread slices until golden and crisp at the edges; crisp toast supports the topping without going soggy.",
+   "Mash 1 ripe avocado with the juice of 1/2 lemon, salt and pepper, keeping it a little chunky. Lemon adds brightness and slows browning; ripe avocado yields to gentle pressure like soft butter.",
+   "Fry 2 eggs in 1 tsp olive oil or butter over medium-low heat about 3 minutes until whites are fully set and opaque but yolks still look soft and glossy; cover the pan briefly if the tops are slow to set. For fully set yolks, cook longer until firm.",
+   "Spread avocado thickly over the toast right to the edges.",
+   "Top each slice with an egg, finish with 1/2 tsp chilli flakes if using and more black pepper. Eat at once while toast is crisp and egg is warm."
+  ],
+  "image_path": "avocado-toast.jpeg",
+  "featured_order": 15,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "c841d58a-8442-4f89-b363-d1df4896d34d",
+  "slug": "bolognese",
+  "name": "Spaghetti Bolognese",
+  "categories": [
+   "Mains"
+  ],
+  "time_minutes": 50,
+  "servings": 4,
+  "level": "Easy",
+  "kcal": 690,
+  "alt_text": "A plate of spaghetti with rich meat sauce, cheese and basil",
+  "description": "Spaghetti with a slow-simmered beef, tomato and carrot sauce, finished with Parmesan. About 50 minutes, mostly hands-off, serves 4.",
+  "intro": "Research-based recipe, developed using established cooking principles and not physically tested by Tasty Plate. The hands-on work is short — chop, brown, then let the sauce simmer for 30 minutes until it thickens and the flavours merge. Carrot and onion give the sauce its base sweetness, tomato paste adds depth, and a splash of pasta water helps the sauce cling to the spaghetti. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested by us): swap the 500 g ground beef for ground pork, or half beef and half pork, keeping the same weight; use chicken or vegetable stock in place of the 200 ml beef stock for a lighter sauce. Troubleshooting: if the sauce tastes sharp or acidic, simmer it longer rather than adding sugar straight away — reduction softens acidity; if it is thin and watery, simmer uncovered until a spoon dragged across the pan leaves a brief trail; if the beef steams grey instead of browning, the pan was crowded or not hot enough — brown it in two batches next time. Storage (US USDA guidance): cool the sauce quickly in shallow containers, refrigerate within 2 hours, eat within 3–4 days or freeze; reheat until boiling throughout. Freezing half the sauce means a future dinner only needs fresh spaghetti.",
+  "ingredients": [
+   {
+    "name": "spaghetti",
+    "unit": "g",
+    "amount": 400
+   },
+   {
+    "name": "ground beef",
+    "unit": "g",
+    "amount": 500
+   },
+   {
+    "name": "olive oil",
+    "unit": "tbsp",
+    "amount": 1
+   },
+   {
+    "name": "onion, finely chopped",
+    "unit": "",
+    "amount": 1
+   },
+   {
+    "name": "carrots, finely chopped",
+    "unit": "",
+    "amount": 2
+   },
+   {
+    "name": "garlic, chopped",
+    "unit": "cloves",
+    "amount": 3
+   },
+   {
+    "name": "tinned chopped tomatoes",
+    "unit": "g",
+    "amount": 400
+   },
+   {
+    "name": "tomato paste",
+    "unit": "tbsp",
+    "amount": 2
+   },
+   {
+    "name": "beef stock",
+    "unit": "ml",
+    "amount": 200
+   },
+   {
+    "name": "dried oregano",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "Parmesan, grated, to serve",
+    "unit": "g",
+    "amount": 40
+   }
+  ],
+  "steps": [
+   "Heat 1 tbsp olive oil in a large pan over medium heat. Cook 1 finely chopped onion and 2 finely chopped carrots for about 7 minutes, stirring now and then, until soft and sweet-smelling but not browned. This soft base is what gives the sauce its rounded flavour.",
+   "Add 3 chopped garlic cloves and cook for 30 seconds until fragrant, then add 500 g ground beef. Break it up with a spoon and cook until no pink remains and some pieces are properly browned at the edges — browning, not just cooking through, is where the savoury depth comes from. If liquid pools in the pan, keep cooking until it evaporates.",
+   "Stir in 2 tbsp tomato paste and cook for 1 minute until it darkens slightly; frying the paste removes its raw, tinny taste. Add 400 g tinned chopped tomatoes, 200 ml beef stock and 1 tsp dried oregano.",
+   "Lower the heat and simmer gently for 30 minutes, stirring occasionally, until the sauce is thick, rich and steaming throughout, reaching at least 71°C/160°F for the ground beef (US USDA guidance). It should coat the back of a spoon rather than run off like soup. Season with salt and pepper, tasting as you go — the Parmesan at the end is salty too.",
+   "Meanwhile, boil 400 g spaghetti in well-salted water until just tender with a slight bite. Before draining, save a cup of the starchy cooking water.",
+   "Toss the drained spaghetti through the sauce with a splash of pasta water over low heat for about 1 minute, until every strand looks glossy and coated. Serve with 40 g grated Parmesan."
+  ],
+  "image_path": "bolognese.jpeg",
+  "featured_order": 16,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "749ed3c6-cc5f-4774-83ac-6752ace8be2c",
+  "slug": "french-toast",
+  "name": "French Toast with Berries",
+  "categories": [
+   "Breakfast"
+  ],
+  "time_minutes": 20,
+  "servings": 4,
+  "level": "Easy",
+  "kcal": 410,
+  "alt_text": "Golden French toast slices with maple syrup and fresh berries",
+  "description": "Thick bread soaked in cinnamon egg custard and fried until golden, served with maple syrup and berries. 20 minutes, serves 4.",
+  "intro": "Research-based recipe, developed using established cooking principles and not physically tested by Tasty Plate. Two slices per person, about 20 minutes total. The key decisions are bread and soak time: thick, slightly dry bread absorbs the egg mixture without collapsing, and a short soak keeps the centre soft rather than soggy. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested by us): brioche gives a richer, softer result than white bread at the same 8 slices; swap the 150 ml milk for a plant milk if needed, expecting slightly less browning; honey can replace the 4 tbsp maple syrup. Troubleshooting: soggy centres usually mean the bread soaked too long or the pan was too cool — soak about 10 seconds per side and fry over steady medium heat; pale, greasy toast means the butter was not hot enough before the bread went in; burnt edges with a raw middle mean the heat is too high — lower it and give each side its full 2–3 minutes. Storage: French toast is best fresh; leftovers can be refrigerated within 2 hours and eaten within 3–4 days (US USDA guidance for cooked egg dishes), reheated in a toaster or dry pan until hot throughout and crisp again — the microwave makes it rubbery.",
+  "ingredients": [
+   {
+    "name": "thick white bread or brioche",
+    "unit": "slices",
+    "amount": 8
+   },
+   {
+    "name": "eggs",
+    "unit": "",
+    "amount": 3
+   },
+   {
+    "name": "milk",
+    "unit": "ml",
+    "amount": 150
+   },
+   {
+    "name": "sugar",
+    "unit": "tbsp",
+    "amount": 2
+   },
+   {
+    "name": "vanilla essence",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "cinnamon",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "salt",
+    "unit": "pinch",
+    "amount": 1
+   },
+   {
+    "name": "butter, for frying",
+    "unit": "tbsp",
+    "amount": 2
+   },
+   {
+    "name": "maple syrup, to serve",
+    "unit": "tbsp",
+    "amount": 4
+   },
+   {
+    "name": "mixed fresh berries, to serve",
+    "unit": "g",
+    "amount": 150
+   }
+  ],
+  "steps": [
+   "Whisk 3 eggs, 150 ml milk, 2 tbsp sugar, 1 tsp vanilla essence, 1 tsp cinnamon and a pinch of salt in a wide, shallow dish until no streaks of egg white remain. A wide dish matters: the bread should lie flat, not fold.",
+   "Heat a large pan over medium heat and melt some of the 2 tbsp butter until it foams gently but does not brown. If the butter browns instantly, the pan is too hot.",
+   "Dip one of the 8 thick slices of bread or brioche in the egg mixture for about 10 seconds on each side. It should feel heavy and wet all over but still hold its shape when lifted — if it starts to tear, it soaked too long. Let the excess drip back into the dish.",
+   "Fry for 2–3 minutes on each side until deep golden with crisp edges and a centre that feels set, not liquid, when pressed lightly. Repeat with the remaining slices, adding more butter as needed and letting the pan come back to temperature between batches.",
+   "Serve warm in stacks of two, with 4 tbsp maple syrup poured over and 150 g mixed fresh berries on top."
+  ],
+  "image_path": "french-toast.jpeg",
+  "featured_order": 17,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "81c17676-576b-4a21-88de-9d0844f3604b",
+  "slug": "bbq-wings",
+  "name": "BBQ Chicken Wings",
+  "categories": [
+   "Mains"
+  ],
+  "time_minutes": 50,
+  "servings": 4,
+  "level": "Easy",
+  "kcal": 560,
+  "alt_text": "A plate of chicken wings glazed with shiny barbecue sauce",
+  "description": "Oven-baked chicken wings with crisp skin, brushed twice with barbecue sauce for a sticky glaze. About 50 minutes, serves 4.",
+  "intro": "Research-based recipe, developed using established cooking principles and not physically tested by Tasty Plate. The method has two stages: bake the wings plain first so the skin crisps, then brush on sauce in two thin layers so it sets sticky instead of sliding off. Drying the wings well and coating them with baking powder are the two details that make oven crispness possible without frying. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested by us): smoked paprika can replace the 1 tsp paprika for a deeper flavour; swap the 1 tbsp honey for brown sugar dissolved into the sauce. Do not swap the baking powder for baking soda — soda leaves a metallic taste at this quantity. Troubleshooting: soft, pale skin usually means the wings went in wet or crowded — dry them thoroughly and leave space between pieces; sauce that burns means it went on too early or too thick — keep it to the final 10 minutes in two thin coats; wings that look done but are pink at the bone need more time — trust the thermometer, not the colour. Storage (US USDA guidance): refrigerate leftovers within 2 hours (1 hour if above 32°C/90°F), eat within 3–4 days, and reheat to 74°C/165°F; a hot oven restores crispness better than a microwave.",
+  "ingredients": [
+   {
+    "name": "chicken wings",
+    "unit": "g",
+    "amount": 1000
+   },
+   {
+    "name": "baking powder",
+    "unit": "tbsp",
+    "amount": 1
+   },
+   {
+    "name": "salt",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "black pepper",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "paprika",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "garlic powder",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "barbecue sauce",
+    "unit": "ml",
+    "amount": 200
+   },
+   {
+    "name": "honey",
+    "unit": "tbsp",
+    "amount": 1
+   },
+   {
+    "name": "butter, melted",
+    "unit": "tbsp",
+    "amount": 1
+   }
+  ],
+  "steps": [
+   "Heat the oven to 200°C. Line a large tray with foil and set a rack on top if you have one — the rack lets hot air reach the underside so the skin crisps all over instead of steaming in its own juices.",
+   "Pat 1 kg chicken wings very dry with kitchen paper; surface moisture is the enemy of crisp skin. Toss them with 1 tbsp baking powder, 1 tsp salt, 1 tsp black pepper, 1 tsp paprika and 1 tsp garlic powder until evenly coated. The baking powder raises the skin's pH, which helps it brown and crisp.",
+   "Spread the wings on the tray with space between each piece — crowding traps steam. Bake for 40 minutes, turning once halfway, until the skin is crisp, golden and rendered of most of its fat.",
+   "Stir 200 ml barbecue sauce with 1 tbsp honey and 1 tbsp melted butter. Before brushing, set aside a clean portion in a small bowl for dipping, so the serving sauce never touches the brush that touched the wings.",
+   "Brush the remaining sauce over the wings in a thin layer and bake 5 minutes, then brush again and bake a final 5 minutes until the glaze looks sticky and shiny, not wet. Check the thickest wing reaches 74°C/165°F on a thermometer not touching bone (US USDA guidance for poultry).",
+   "Rest 5 minutes and serve hot with the reserved clean sauce for dipping. Do not serve sauce the brush returned to after touching the wings unless it has been boiled."
+  ],
+  "image_path": "bbq-wings.jpeg",
+  "featured_order": 18,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "f28e8bb0-f392-46bb-8508-e9fd6956470f",
+  "slug": "tiramisu",
+  "name": "Classic Tiramisu",
+  "categories": [
+   "Desserts"
+  ],
+  "time_minutes": 30,
+  "servings": 8,
+  "level": "Medium",
+  "kcal": 430,
+  "alt_text": "A slice of tiramisu with cocoa powder on top, showing the cream layers",
+  "description": "Egg-free, no-bake tiramisu: coffee-dipped ladyfingers layered with mascarpone cream and cocoa. 30 minutes of work plus at least 4 hours chilling, serves 8.",
+  "intro": "Research-based recipe, developed using established cooking principles and not physically tested by Tasty Plate. This version is egg-free and alcohol-free, and the structure comes from whipped cream folded through mascarpone rather than a cooked custard. Almost all the time is passive chilling, which is when the layers set and the coffee flavour settles into the biscuits. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested by us): decaffeinated coffee at the same 300 ml keeps the flavour for anyone avoiding caffeine; cream cheese can replace the 500 g mascarpone in an emergency, but expect a tangier, firmer result — it is not the same dessert. Troubleshooting: runny cream usually means the double cream was under-whipped or the mascarpone was beaten hard and split — whip to soft peaks first, then fold gently; soggy, collapsing layers mean the biscuits soaked too long — 1–2 seconds per side is enough because they keep absorbing moisture in the fridge; a bitter top means the cocoa went on too early and got damp — dust just before serving. Storage (US food-storage guidance): keep refrigerated at or below 4°C/40°F, return it to the fridge within 2 hours of serving, and eat within 3–4 days. It contains coffee/caffeine, so it may not suit children or anyone avoiding caffeine.",
+  "ingredients": [
+   {
+    "name": "mascarpone cheese",
+    "unit": "g",
+    "amount": 500
+   },
+   {
+    "name": "double cream (heavy cream)",
+    "unit": "ml",
+    "amount": 300
+   },
+   {
+    "name": "sugar",
+    "unit": "g",
+    "amount": 80
+   },
+   {
+    "name": "vanilla essence",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "strong coffee, cooled",
+    "unit": "ml",
+    "amount": 300
+   },
+   {
+    "name": "ladyfinger biscuits (savoiardi)",
+    "unit": "g",
+    "amount": 200
+   },
+   {
+    "name": "cocoa powder, for dusting",
+    "unit": "tbsp",
+    "amount": 2
+   }
+  ],
+  "steps": [
+   "Beat 300 ml double cream with 80 g sugar and 1 tsp vanilla essence until it holds soft peaks — the cream should mound and the peak should flop over at the tip. Stiff, grainy cream has gone too far and will make the filling heavy.",
+   "Add 500 g mascarpone and fold it in gently with a spatula until smooth and unified. Fold, do not beat hard: mascarpone splits easily when overworked, and a split filling will not set cleanly.",
+   "Pour 300 ml cooled strong coffee into a shallow dish. Dip each of the 200 g ladyfinger biscuits for just 1–2 seconds per side. The outside should be darkened and damp while the centre still feels firm — the biscuits continue to soften as the tiramisu chills.",
+   "Arrange a layer of dipped biscuits over the bottom of a dish about 20 × 20 cm, breaking biscuits to fill gaps so the cream does not pool in holes.",
+   "Spread half the mascarpone cream over the biscuits, add a second layer of dipped biscuits, then the remaining cream. Smooth the top so the cocoa will sit evenly later.",
+   "Cover and chill in the fridge for at least 4 hours, overnight if possible. The tiramisu is ready when a knife cuts a clean slice that holds its layers instead of slumping.",
+   "Dust 2 tbsp cocoa powder over the top just before serving, using a small sieve for an even layer."
+  ],
+  "image_path": "tiramisu.webp",
+  "featured_order": 19,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "08fbea49-b093-4f06-92ab-e6bab024df15",
+  "slug": "greek-salad",
+  "name": "Greek Salad",
+  "categories": [
+   "Healthy",
+   "Quick"
+  ],
+  "time_minutes": 15,
+  "servings": 4,
+  "level": "Easy",
+  "kcal": 260,
+  "alt_text": "A bowl of Greek salad with tomatoes, cucumber, olives and feta cheese",
+  "description": "A lettuce-free Greek salad of tomato wedges, cucumber, olives and feta with olive oil and oregano. 15 minutes, no cooking, serves 4.",
+  "intro": "Research-based recipe, developed using established cooking principles and not physically tested by Tasty Plate. This follows the traditional Greek pattern — big chunks, no lettuce, feta in large pieces rather than crumbled — so it is best described as a traditional-style home version. There is no cooking; the only technique is salting and resting, which draws out tomato juice that becomes part of the dressing. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested by us): red wine vinegar can replace the 1 tbsp lemon juice for a sharper dressing; black olives work if Kalamata are unavailable, at the same 100 g, with a milder flavour. Lettuce is not a traditional addition — adding it makes a different salad. Troubleshooting: a watery bowl usually means the cucumber released its juice after salting — serve soon after the 10-minute rest rather than hours ahead; harsh raw onion can be softened by soaking the slices in cold water for 10 minutes and draining well; bland salad usually needs salt and acid in balance, so taste a tomato piece before adding more oil. Storage: this salad is best eaten the day it is made; leftovers should be refrigerated within 2 hours and eaten within 1–2 days for quality, knowing the vegetables will soften and release more liquid — keep the feta separate if you plan ahead.",
+  "ingredients": [
+   {
+    "name": "ripe tomatoes, cut in wedges",
+    "unit": "",
+    "amount": 4
+   },
+   {
+    "name": "cucumber, cut in thick half-slices",
+    "unit": "",
+    "amount": 1
+   },
+   {
+    "name": "green pepper, sliced",
+    "unit": "",
+    "amount": 1
+   },
+   {
+    "name": "red onion, thinly sliced",
+    "unit": "",
+    "amount": 0.5
+   },
+   {
+    "name": "feta cheese, in one block or big chunks",
+    "unit": "g",
+    "amount": 150
+   },
+   {
+    "name": "Kalamata or black olives",
+    "unit": "g",
+    "amount": 100
+   },
+   {
+    "name": "extra virgin olive oil",
+    "unit": "tbsp",
+    "amount": 4
+   },
+   {
+    "name": "lemon juice or red wine vinegar",
+    "unit": "tbsp",
+    "amount": 1
+   },
+   {
+    "name": "dried oregano",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "salt",
+    "unit": "tsp",
+    "amount": 0.5
+   }
+  ],
+  "steps": [
+   "Cut 4 ripe tomatoes into wedges, 1 cucumber into thick half-slices, 1 green pepper into slices and half a red onion thinly. Big pieces are deliberate: they stay firm, hold their juice until the rest, and give the salad its chunky texture.",
+   "Put the vegetables in a large bowl, add 100 g Kalamata or black olives, and toss gently with your hands so the tomato wedges do not break apart.",
+   "Lay 150 g feta on top in one block or big chunks rather than crumbling it small. Large pieces let each serving break off salty, creamy bites instead of the cheese disappearing into the dressing.",
+   "Pour over 4 tbsp extra virgin olive oil and 1 tbsp lemon juice or red wine vinegar, then sprinkle with 1 tsp dried oregano and 0.5 tsp salt. The oil is a main flavour here, not just a coating, so use the best you have.",
+   "Rest for 10 minutes so the salt draws out tomato juice and it mixes with the oil into a natural dressing in the bottom of the bowl. Serve with bread to mop up the juices."
+  ],
+  "image_path": "greek-salad.webp",
+  "featured_order": 20,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "530052de-f057-437e-bb47-463c905f3b6e",
+  "slug": "grilled-cheese",
+  "name": "Grilled Cheese Sandwich",
+  "categories": [
+   "Quick"
+  ],
+  "time_minutes": 15,
+  "servings": 2,
+  "level": "Easy",
+  "kcal": 520,
+  "alt_text": "A grilled cheese sandwich with melted cheese, next to a bowl of tomato soup",
+  "description": "Golden, crisp bread with a melted cheddar and mozzarella centre. Two sandwiches, ready in about 15 minutes.",
+  "intro": "Research-based recipe, developed using established cooking principles and not physically tested by Tasty Plate. The method is simple: butter to the edges for even browning, cheddar for flavour, mozzarella for stretch, and low heat so the cheese melts before the bread over-browns. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested by Tasty Plate): swap mozzarella for another melting cheese at the same 50 g, or use all cheddar (200 g total) for a sharper, less stretchy result; sourdough gives a firmer crust than white bread. Troubleshooting: bread browning before cheese melts means the heat is too high — lower it and cover the pan briefly; soggy bread usually means butter was too thick or the pan was crowded. Storage: best eaten at once; if needed, refrigerate leftovers within 2 hours and eat within 3–4 days (US USDA guidance), then reheat in a dry pan over low heat until crisp and the centre is hot throughout.",
+  "ingredients": [
+   {
+    "name": "thick white bread or sourdough",
+    "unit": "slices",
+    "amount": 4
+   },
+   {
+    "name": "cheddar cheese, grated or sliced",
+    "unit": "g",
+    "amount": 150
+   },
+   {
+    "name": "mozzarella cheese, grated (for the stretch)",
+    "unit": "g",
+    "amount": 50
+   },
+   {
+    "name": "soft butter",
+    "unit": "tbsp",
+    "amount": 2
+   },
+   {
+    "name": "mayonnaise (optional, for extra crisp bread)",
+    "unit": "tsp",
+    "amount": 1
+   }
+  ],
+  "steps": [
+   "Butter one side of all 4 slices of bread right to the edges with the 2 tbsp soft butter; a thin, even layer browns better than a thick one. If using the optional 1 tsp mayonnaise, spread it thinly on the same side for extra crispness.",
+   "Place 2 slices butter-side down in a cold pan. Cover thickly with the 150 g cheddar and 50 g mozzarella, spreading the cheese close to the edges so every bite has cheese.",
+   "Top with the remaining slices, butter-side up. Starting in a cold pan lets the cheese begin melting as the bread slowly turns golden.",
+   "Cook over low-medium heat for 3–4 minutes, until the underside is deep golden and crisp when tapped and the cheese at the edges starts to soften and slump.",
+   "Turn carefully and cook about 3 more minutes, pressing very gently, until the second side is deep golden and the cheese is fully melted and stretches when the sandwich is lifted slightly.",
+   "Rest 1 minute so the cheese settles, cut diagonally, and serve at once while the centre is still molten."
+  ],
+  "image_path": "grilled-cheese.jpeg",
+  "featured_order": 21,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "351c27d0-922a-4663-b971-8d55cdec5f7a",
+  "slug": "choc-chip-cookies",
+  "name": "Chocolate Chip Cookies",
+  "categories": [
+   "Desserts"
+  ],
+  "time_minutes": 30,
+  "servings": 12,
+  "level": "Easy",
+  "kcal": 280,
+  "alt_text": "A stack of chocolate chip cookies with a glass of milk behind",
+  "description": "Crisp-edged chocolate chip cookies with soft centres and melted chocolate throughout. Makes 12 cookies.",
+  "intro": "Research-based recipe, developed using established baking principles and not physically tested by Tasty Plate. Brown sugar supports chewiness and moisture, the extra yolk adds richness, and a 30-minute fridge rest helps the dough hold its shape. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested by Tasty Plate): use milk or white chocolate chips at the same 150 g for a sweeter cookie; do not swap baking soda for baking powder at the same amount, because they leaven differently. Troubleshooting: cookies spreading flat usually means warm dough or a hot tray — chill the shaped balls and use a cool tray; dry, cakey cookies usually mean too much flour or overbaking, so weigh the 190 g flour and remove the tray while centres still look soft. Storage: keep cooled cookies in an airtight container at room temperature and eat within about 4 days for best texture, or freeze baked cookies in a sealed container and thaw at room temperature; refrigerate raw dough promptly and bake within 3–4 days (US USDA guidance for perishable dough with egg).",
+  "ingredients": [
+   {
+    "name": "butter, melted",
+    "unit": "g",
+    "amount": 115
+   },
+   {
+    "name": "brown sugar",
+    "unit": "g",
+    "amount": 100
+   },
+   {
+    "name": "white sugar",
+    "unit": "g",
+    "amount": 50
+   },
+   {
+    "name": "egg, plus 1 egg yolk",
+    "unit": "",
+    "amount": 1
+   },
+   {
+    "name": "vanilla essence",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "plain flour",
+    "unit": "g",
+    "amount": 190
+   },
+   {
+    "name": "baking soda",
+    "unit": "tsp",
+    "amount": 0.5
+   },
+   {
+    "name": "salt",
+    "unit": "tsp",
+    "amount": 0.5
+   },
+   {
+    "name": "dark chocolate chips or chunks",
+    "unit": "g",
+    "amount": 150
+   }
+  ],
+  "steps": [
+   "Mix the 115 g melted butter with 100 g brown sugar and 50 g white sugar until smooth and glossy. Mix in 1 egg plus 1 egg yolk and 1 tsp vanilla until fully combined.",
+   "Add 190 g plain flour, 1/2 tsp baking soda and 1/2 tsp salt. Stir just until no dry flour remains; overmixing develops gluten and can make the cookies tougher.",
+   "Fold in 150 g dark chocolate chips or chunks. Rest the dough in the fridge for 30 minutes; it should feel firmer and scoopable, which helps the cookies stay thicker.",
+   "Heat the oven to 180°C and line a tray with baking paper. A cool, lined tray gives more even browning.",
+   "Roll the dough into 12 balls and place them on the tray with clear space between them, because they spread as the butter melts.",
+   "Bake 10–12 minutes, until the edges are golden and set but the middles still look a little soft and slightly underdone; the centres finish setting as they cool.",
+   "Cool on the tray for 10 minutes, until firm enough to lift without breaking, then move to a rack or serve warm."
+  ],
+  "image_path": "choc-chip-cookies.webp",
+  "featured_order": 22,
+  "created_at": "2026-12-01T22:51:04.045226+00:00",
+  "updated_at": "2026-12-01T22:51:04.045226+00:00"
+ },
+ {
+  "id": "1838e813-d190-47bb-b35f-37ab38b51fa4",
+  "slug": "hot-honey-cottage-cheese-sweet-potato-bowl",
+  "name": "Hot Honey Cottage Cheese Sweet Potato Bowl",
+  "categories": [
+   "Mains",
+   "Healthy"
+  ],
+  "time_minutes": 35,
+  "servings": 2,
+  "level": "Easy",
+  "kcal": 520,
+  "alt_text": "Roasted sweet potato bowl topped with smooth whipped cottage cheese, hot honey drizzle, chilli flakes and spring onions",
+  "description": "Roasted sweet potato with whipped cottage cheese, hot honey, chilli and spring onions. Two bowls in about 35 minutes.",
+  "intro": "Research-based recipe, developed using established cooking principles and not physically tested by Tasty Plate. This is an adaptation of a viral-style bowl: sweet roasted potato, smooth whipped cottage cheese for a creamy, protein-rich topping, lemon for brightness, and hot honey for sweet heat. The earlier protein figure is not repeated here because its calculation basis was not documented. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested by Tasty Plate): use thick Greek yoghurt instead of the 400 g cottage cheese for a tangier, less rich topping; replace hot honey with 2 tbsp honey plus 1/2 tsp chilli flakes, as listed; walnuts and pumpkin seeds are interchangeable at the same 2 tbsp. Troubleshooting: pale, soft potato usually means the cubes were crowded — spread them in one layer with space; grainy cottage cheese needs longer blending and the lemon juice added before the final blitz. Storage: refrigerate leftovers within 2 hours and eat within 3–4 days (US USDA guidance); store potato and whipped cottage cheese separately if possible, reheat the potato until hot throughout (74°C/165°F, US USDA guidance for leftovers), and add the cold topping and honey after reheating.",
+  "ingredients": [
+   {
+    "name": "large sweet potatoes, peeled and cut in cubes",
+    "unit": "",
+    "amount": 2
+   },
+   {
+    "name": "olive oil",
+    "unit": "tbsp",
+    "amount": 2
+   },
+   {
+    "name": "smoked paprika",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "garlic powder",
+    "unit": "tsp",
+    "amount": 0.5
+   },
+   {
+    "name": "salt",
+    "unit": "tsp",
+    "amount": 0.5
+   },
+   {
+    "name": "black pepper",
+    "unit": "tsp",
+    "amount": 0.5
+   },
+   {
+    "name": "cottage cheese",
+    "unit": "g",
+    "amount": 400
+   },
+   {
+    "name": "hot honey (or honey + 0.5 tsp chilli flakes)",
+    "unit": "tbsp",
+    "amount": 2
+   },
+   {
+    "name": "chilli flakes, plus more to serve",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "spring onions, finely sliced",
+    "unit": "",
+    "amount": 2
+   },
+   {
+    "name": "lemon juice",
+    "unit": "tbsp",
+    "amount": 1
+   },
+   {
+    "name": "roasted pumpkin seeds or chopped walnuts (optional)",
+    "unit": "tbsp",
+    "amount": 2
+   }
+  ],
+  "steps": [
+   "Heat the oven to 200°C and line a large tray with baking paper so the sweet potato can roast in one uncrowded layer.",
+   "Mix 2 large sweet potatoes, peeled and cubed, with 2 tbsp olive oil, 1 tsp smoked paprika, 1/2 tsp garlic powder, 1/2 tsp salt and 1/2 tsp black pepper until every cube is lightly coated. Spread in one layer with space between pieces.",
+   "Roast 25–30 minutes, turning once halfway, until the edges are browned and crisp-looking and a knife slides easily into the soft centre.",
+   "While the potato roasts, blend 400 g cottage cheese for 1–2 minutes until completely smooth and thick like yoghurt, with no visible curds. Mix in 1 tbsp lemon juice and a pinch of salt; the lemon lifts the richness.",
+   "Divide the hot sweet potato between 2 bowls and spoon the whipped cottage cheese over the top so it softens slightly from the heat but stays creamy.",
+   "Drizzle over 2 tbsp hot honey, then finish with 1 tsp chilli flakes, 2 finely sliced spring onions and the optional 2 tbsp pumpkin seeds or walnuts. Serve warm, while the potato is hot and the topping is cool and smooth."
+  ],
+  "image_path": "hot-honey-cottage-cheese-sweet-potato-bowl.jpeg",
+  "featured_order": 23,
+  "created_at": "2026-12-03T13:44:59.89199+00:00",
+  "updated_at": "2026-12-03T13:44:59.89199+00:00"
+ },
+ {
+  "id": "e08eb973-b875-4bcc-b205-ac584b41413f",
+  "slug": "marry-me-chicken-pasta",
+  "name": "Marry Me Chicken Pasta",
+  "categories": [
+   "Mains"
+  ],
+  "time_minutes": 30,
+  "servings": 4,
+  "level": "Medium",
+  "kcal": 720,
+  "alt_text": "Creamy sun-dried tomato chicken pasta in a pan, topped with sliced golden chicken, basil and Parmesan",
+  "description": "Penne in a creamy sun-dried tomato sauce with golden sliced chicken, basil and Parmesan. Four servings in about 30 minutes.",
+  "intro": "Research-based recipe, developed using established cooking principles and not physically tested by Tasty Plate. This viral-style pasta builds flavour in one pan: seasoned chicken first, then garlic and sun-dried tomatoes in the same pan, then cream, stock and Parmesan loosened with starchy pasta water so the sauce coats the penne. Estimated calorie figure; serving basis and calculation method have not yet been documented.",
+  "tip": "Substitutions (research-based, not tested by Tasty Plate): use another short pasta at the same 400 g; chicken thighs can replace breasts at about the same 500 g total weight but may need longer to reach temperature; do not swap cooking cream for milk at the same 300 ml without expecting a thinner sauce that is more likely to split. Troubleshooting: a split or greasy sauce usually means it boiled hard after the Parmesan went in — keep it at a gentle simmer and stir; sauce too thick needs pasta water a splash at a time, sauce too thin needs a few more minutes of simmering before the pasta is added. Storage: refrigerate leftovers within 2 hours (1 hour if above 32°C/90°F) and eat within 3–4 days (US USDA guidance); reheat to 74°C/165°F throughout and bring the sauce to a boil, stirring as it heats.",
+  "ingredients": [
+   {
+    "name": "penne pasta",
+    "unit": "g",
+    "amount": 400
+   },
+   {
+    "name": "chicken breasts (about 500 g)",
+    "unit": "",
+    "amount": 2
+   },
+   {
+    "name": "salt",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "black pepper",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "paprika",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "olive oil",
+    "unit": "tbsp",
+    "amount": 2
+   },
+   {
+    "name": "garlic, finely chopped",
+    "unit": "cloves",
+    "amount": 3
+   },
+   {
+    "name": "sun-dried tomatoes in oil, drained and sliced",
+    "unit": "g",
+    "amount": 100
+   },
+   {
+    "name": "dried Italian herbs or oregano",
+    "unit": "tsp",
+    "amount": 1
+   },
+   {
+    "name": "chilli flakes (optional)",
+    "unit": "tsp",
+    "amount": 0.5
+   },
+   {
+    "name": "cooking cream",
+    "unit": "ml",
+    "amount": 300
+   },
+   {
+    "name": "chicken stock",
+    "unit": "ml",
+    "amount": 150
+   },
+   {
+    "name": "Parmesan cheese, grated, plus more to serve",
+    "unit": "g",
+    "amount": 60
+   },
+   {
+    "name": "fresh basil, torn",
+    "unit": "leaves",
+    "amount": 10
+   }
+  ],
+  "steps": [
+   "Boil 400 g penne in well-salted water until soft but still a little firm in the centre. Save 1 cup of the starchy pasta water, then drain; the pasta finishes softening in the sauce.",
+   "Rub 2 chicken breasts (about 500 g) with 1 tsp salt, 1 tsp black pepper and 1 tsp paprika. Cook in 2 tbsp olive oil for 6–7 minutes per side, until deeply golden and the thickest part reaches 74°C/165°F (US USDA guidance for poultry); thick breasts take longer, so butterfly or pound them even and let the temperature check decide. Rest 5 minutes, then slice so the juices stay in the meat.",
+   "In the same pan, cook 3 finely chopped garlic cloves for about 1 minute, until fragrant but not browned. Add 100 g drained, sliced sun-dried tomatoes, 1 tsp dried Italian herbs or oregano and the optional 1/2 tsp chilli flakes; cook 1 more minute to release their flavour into the oil.",
+   "Pour in 300 ml cooking cream and 150 ml chicken stock. Simmer gently for 3–4 minutes, stirring, until the sauce thickens slightly and coats the back of a spoon; avoid a hard boil, which can split a cream sauce.",
+   "Stir in 60 g grated Parmesan until melted and smooth. Add the pasta and toss until every piece is coated, adding saved pasta water a splash at a time until the sauce looks silky and clings rather than pools.",
+   "Serve the pasta topped with the sliced chicken, 10 torn basil leaves and extra Parmesan. Add basil at the end so it stays green and fragrant."
+  ],
+  "image_path": "marry-me-chicken-pasta.jpeg",
+  "featured_order": 24,
+  "created_at": "2026-12-03T13:44:59.89199+00:00",
+  "updated_at": "2026-12-03T13:44:59.89199+00:00"
+ }
 ]
