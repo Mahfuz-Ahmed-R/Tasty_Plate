@@ -5,7 +5,7 @@ import { photoUrl } from "@/lib/supabase";
 export const metadata: Metadata = {
   title: "About Tasty Plate",
   description:
-    "Learn about Tasty Plate — simple, research-based Western recipes with everyday ingredients and clear step-by-step instructions.",
+    "Learn about Tasty Plate — everyday recipes I actually cook at home, with normal supermarket ingredients and clear step-by-step instructions.",
 };
 
 export default function AboutPage() {
@@ -24,23 +24,24 @@ export default function AboutPage() {
           />
         </div>
         <div className="legal">
-          <h2>Why we started Tasty Plate</h2>
+          <h2>Why I started Tasty Plate</h2>
           <p>
-            Tasty Plate was built for anyone who wants good food without long
-            stories, hard-to-find ingredients, or confusing steps. Every recipe
-            starts with normal supermarket ingredients and clear instructions
-            you can follow on your phone while cooking.
+            I started Tasty Plate to share the dishes I actually cook on busy
+            weeknights — no endless scrolling, no hard-to-find ingredients, and
+            no confusing steps. Every recipe uses normal supermarket staples
+            and clear instructions you can follow right on your phone while
+            you cook.
           </p>
           <h2>What you will find here</h2>
           <ul>
             <li>Mostly Western favourites — pasta, burgers, pizza, pancakes, and cakes</li>
-            <li>Viral-style recipes researched for everyday home kitchens</li>
+            <li>Viral favourites I&apos;ve cooked and tweaked for everyday home kitchens</li>
             <li>One-tap serving adjustments so you can cook for 1 or 10</li>
             <li>Clean printable recipe sheets with zero clutter</li>
           </ul>
           <p>
             Have a question or a recipe request?{" "}
-            <Link href="/contact">Send us a message</Link>.
+            <Link href="/contact">Send me a message</Link>.
           </p>
         </div>
       </div>

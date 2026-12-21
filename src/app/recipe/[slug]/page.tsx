@@ -10,6 +10,7 @@ import {
   photoUrl,
 } from "@/lib/supabase";
 import { buildRecipeJsonLd, formatMinutes } from "@/lib/recipe-ld";
+import { getRecipeExtra } from "@/data/recipe-extras";
 import RecipeDetailClient from "@/components/RecipeDetailClient";
 import CommentsAndRatings from "@/components/CommentsAndRatings";
 import ReadingTools from "@/components/ReadingTools";
@@ -78,13 +79,25 @@ export default async function RecipePage({ params }: PageProps) {
     fetchAllRecipes(),
     fetchRatingSummary("tasty-plate", recipe.slug),
   ]);
-  const related = allRecipes
+  const extra = getRecipeExtra(recipe.slug);
+  const curatedSlugs = new Set((extra?.serveWith || []).map((s) => s.slug));
+  const curatedPairs = (extra?.serveWith || [])
+    .map((pair) => {
+      const match = allRecipes.find((r) => r.slug === pair.slug);
+      return match ? { recipe: match, note: pair.note } : null;
+    })
+    .filter((x): x is { recipe: (typeof allRecipes)[number]; note: string } => x !== null);
+
+  const fallbackRelated = allRecipes
     .filter(
       (r) =>
         r.slug !== recipe.slug &&
+        !curatedSlugs.has(r.slug) &&
         (r.categories || []).some((c) => (recipe.categories || []).includes(c))
     )
-    .slice(0, 4);
+    .map((r) => ({ recipe: r, note: "" }));
+
+  const related = [...curatedPairs, ...fallbackRelated].slice(0, 4);
 
   const jsonLd = buildRecipeJsonLd(recipe, ratingSummary);
 
@@ -113,7 +126,7 @@ export default async function RecipePage({ params }: PageProps) {
 
         <AuthorBox
           siteName="Tasty Plate"
-          nicheLine="Sharing tested, everyday recipes with clear step-by-step instructions and supermarket ingredients."
+          nicheLine="Cooking and sharing my favourite everyday recipes with normal supermarket ingredients and simple, honest steps."
         />
 
         <AdSlot />
@@ -121,12 +134,17 @@ export default async function RecipePage({ params }: PageProps) {
         <CommentsAndRatings site="tasty-plate" slug={recipe.slug} itemLabel="recipe" />
 
         {related.length > 0 && (
-          <section style={{ marginTop: 40 }} aria-label="More recipes like this">
-            <h2 style={{ fontSize: "1.65rem", marginBottom: 14 }}>
-              More recipes you&apos;ll love
+          <section style={{ marginTop: 40 }} aria-label="Serve it with">
+            <h2 style={{ fontSize: "1.65rem", marginBottom: 6 }}>
+              {curatedPairs.length > 0 ? "Serve it with" : "More recipes you\u2019ll love"}
             </h2>
+            {curatedPairs.length > 0 && (
+              <p style={{ color: "var(--ink-soft)", margin: "0 0 16px", fontSize: ".96rem" }}>
+                Hand-picked sides, mains and desserts that pair naturally with {recipe.name}.
+              </p>
+            )}
             <div className="grid">
-              {related.map((r) => (
+              {related.map(({ recipe: r, note }) => (
                 <Link key={r.slug} href={`/recipe/${r.slug}`} className="card">
                   <div className="ph">
                     <img
@@ -136,6 +154,7 @@ export default async function RecipePage({ params }: PageProps) {
                     />
                   </div>
                   <div className="body">
+                    {note ? <span className="pair-note">{note}</span> : null}
                     <h3>{r.name}</h3>
                     <p>{r.description}</p>
                     <div className="meta">

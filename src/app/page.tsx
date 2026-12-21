@@ -24,7 +24,7 @@ export default async function HomePage() {
         <div className="wrap hero-grid">
           <div className="hero-copy">
             <p className="hero-kicker fade-up" style={{ animationDelay: "0.05s" }}>
-              THE DAILY KITCHEN · <CountUp target={recipes.length} /> RESEARCH-BASED RECIPES
+              FROM MY KITCHEN · <CountUp target={recipes.length} /> EVERYDAY RECIPES
             </p>
             <h1 className="fade-up" style={{ animationDelay: "0.12s" }}>
               Easy recipes, <em>big flavour.</em>

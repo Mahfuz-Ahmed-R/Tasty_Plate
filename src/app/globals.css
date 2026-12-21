@@ -2535,3 +2535,132 @@ html[data-theme="dark"] {
     display: none !important;
   }
 }
+
+/* ---------- Process images, Ingredient Notes, FAQ & Serve-With ---------- */
+
+.process-figure,
+.step-figure {
+  margin: 14px 0 18px;
+  background: var(--surface2);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.step-figure {
+  margin: 12px 0 2px;
+}
+
+.process-figure img,
+.step-figure img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.process-figure figcaption,
+.step-figure figcaption {
+  padding: 9px 13px;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.ing-notes {
+  margin-top: 18px;
+  padding: 16px 18px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 12px;
+}
+
+.ing-notes h3 {
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+}
+
+.ing-notes ul {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.93rem;
+}
+
+.ing-notes .ing-swap {
+  color: var(--ink-soft);
+}
+
+.faq-section {
+  margin-top: 26px;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.faq-item {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 15px;
+}
+
+.faq-item summary {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 0.97rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-tag {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.faq-item p {
+  margin: 10px 0 2px;
+  color: var(--ink-soft);
+  font-size: 0.93rem;
+}
+
+.pair-note {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--green);
+  background: var(--green-soft);
+  padding: 3px 8px;
+  border-radius: 999px;
+  margin-bottom: 6px;
+  line-height: 1.3;
+}
+
+@media print {
+  .process-figure,
+  .step-figure,
+  .faq-section {
+    display: none !important;
+  }
+}

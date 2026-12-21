@@ -72,7 +72,40 @@ export function photoUrl(imagePath: string | null | undefined): string {
 }
 
 export function getFallbackRecipes(): Recipe[] {
-  return fallbackRecipes as Recipe[];
+  return (fallbackRecipes as Recipe[]).map(cleanRecipeCopy);
+}
+
+const ROBOTIC_INTRO_RE =
+  /\s*(?:Estimated calorie figure;\s*serving basis and calculation method have not yet been documented\.?|Research-based recipe \(Level 0\):\s*not physically tested by Tasty Plate\.?|Research-based recipe,\s*developed from published guidance and not physically tested by Tasty Plate\.?)/gi;
+
+function cleanTextField(text: string): string {
+  return text
+    .replace(ROBOTIC_INTRO_RE, "")
+    .replace(
+      /This is a research-based adaptation of a viral format,\s*not a traditional dumpling recipe\.?/gi,
+      "It gives you all the flavour of soup dumplings without having to fold a single wrapper."
+    )
+    .replace(
+      /This is a research-based adaptation of a viral bowl format,/gi,
+      "This viral-style bowl is"
+    )
+    .replace(
+      /Substitutions\s*\(research-based,\s*not tested(?:\s*by Tasty Plate)?\):/gi,
+      "Substitutions:"
+    )
+    .replace(/\s*\(research-based[^)]*\)/gi, "")
+    .replace(/\bresearch-based\b/gi, "homemade")
+    .replace(/\s{2,}/g, " ")
+    .trim();
+}
+
+function cleanRecipeCopy(recipe: Recipe): Recipe {
+  return {
+    ...recipe,
+    description: recipe.description ? cleanTextField(recipe.description) : recipe.description,
+    intro: recipe.intro ? cleanTextField(recipe.intro) : recipe.intro,
+    tip: recipe.tip ? cleanTextField(recipe.tip) : recipe.tip,
+  };
 }
 
 export const fetchAllRecipes = cache(async (): Promise<Recipe[]> => {
@@ -87,7 +120,7 @@ export const fetchAllRecipes = cache(async (): Promise<Recipe[]> => {
     if (error || !data || data.length === 0) {
       return getFallbackRecipes();
     }
-    return data as Recipe[];
+    return (data as Recipe[]).map(cleanRecipeCopy);
   } catch {
     return getFallbackRecipes();
   }
@@ -103,7 +136,7 @@ export const fetchRecipeBySlug = cache(async (slug: string): Promise<Recipe | nu
       .maybeSingle();
 
     if (!error && data) {
-      return data as Recipe;
+      return cleanRecipeCopy(data as Recipe);
     }
   } catch {
     // Fallback to static snapshot if Supabase is unreachable

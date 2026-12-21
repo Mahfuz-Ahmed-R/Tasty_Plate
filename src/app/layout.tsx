@@ -136,7 +136,7 @@ export default async function RootLayout({
         <Header recipes={quickFindRecipes} />
         {children}
         <Footer />
-        <Analytics />
+        {process.env.VERCEL === "1" ? <Analytics /> : null}
       </body>
     </html>
   );

@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Recipe, SITE_URL, photoUrl } from "@/lib/supabase";
 import { formatIngredientAmount, formatMinutes } from "@/lib/recipe-ld";
+import { getRecipeExtra } from "@/data/recipe-extras";
 import SocialShare from "@/components/SocialShare";
 
 interface RecipeDetailClientProps {
@@ -63,6 +64,7 @@ export default function RecipeDetailClient({ recipe }: RecipeDetailClientProps) 
   }
 
   const imgUrl = photoUrl(recipe.image_path);
+  const extra = getRecipeExtra(recipe.slug);
   const pageUrl = `${SITE_URL}/recipe/${recipe.slug}`;
   const pinUrl = `https://www.pinterest.com/pin/create/button/?url=${encodeURIComponent(
     pageUrl
@@ -156,6 +158,19 @@ export default function RecipeDetailClient({ recipe }: RecipeDetailClientProps) 
             </div>
           </div>
 
+          {extra?.ingredientsImage ? (
+            <figure className="process-figure">
+              <img
+                src={extra.ingredientsImage.src}
+                alt={extra.ingredientsImage.alt}
+                loading="lazy"
+              />
+              {extra.ingredientsImage.caption ? (
+                <figcaption>{extra.ingredientsImage.caption}</figcaption>
+              ) : null}
+            </figure>
+          ) : null}
+
           <ul className="ing">
             {(recipe.ingredients || []).map((ing, idx) => {
               const scaledAmt = formatIngredientAmount(
@@ -183,17 +198,52 @@ export default function RecipeDetailClient({ recipe }: RecipeDetailClientProps) 
             })}
           </ul>
 
+          {extra?.ingredientNotes && extra.ingredientNotes.length > 0 ? (
+            <div className="ing-notes" aria-label="Ingredient notes and swaps">
+              <h3>Ingredient Notes &amp; Swaps</h3>
+              <ul>
+                {extra.ingredientNotes.map((note, i) => (
+                  <li key={i}>
+                    <b>{note.ingredient}:</b> {note.why}
+                    {note.swap ? (
+                      <span className="ing-swap">
+                        {" "}
+                        <em>Swap:</em> {note.swap}
+                      </span>
+                    ) : null}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ) : null}
+
           <h2 className="sec">Instructions</h2>
           <ol className="steps">
             {(recipe.steps || []).map((step, idx) => {
               const done = !!checkedSteps[idx];
+              const stepPhoto = extra?.stepImages?.find((s) => s.stepIndex === idx);
               return (
                 <li
                   key={idx}
                   className={done ? "check-done step-clickable" : "step-clickable"}
                   onClick={() => toggleStep(idx)}
                 >
-                  {step}
+                  <div>{step}</div>
+                  {stepPhoto ? (
+                    <figure
+                      className="step-figure"
+                      onClick={(e) => e.stopPropagation()}
+                    >
+                      <img
+                        src={stepPhoto.src}
+                        alt={stepPhoto.alt}
+                        loading="lazy"
+                      />
+                      {stepPhoto.caption ? (
+                        <figcaption>{stepPhoto.caption}</figcaption>
+                      ) : null}
+                    </figure>
+                  ) : null}
                 </li>
               );
             })}
@@ -203,6 +253,22 @@ export default function RecipeDetailClient({ recipe }: RecipeDetailClientProps) 
             <div className="tipbox">
               <b>Cook&apos;s tip:</b> {recipe.tip}
             </div>
+          ) : null}
+
+          {extra?.faq && extra.faq.length > 0 ? (
+            <section className="faq-section" aria-label="Recipe FAQ">
+              <h2 className="sec">Recipe FAQ</h2>
+              <div className="faq-list">
+                {extra.faq.map((item, i) => (
+                  <details key={i} className="faq-item" open={i === 0}>
+                    <summary>
+                      <span>{item.q}</span>
+                    </summary>
+                    <p>{item.a}</p>
+                  </details>
+                ))}
+              </div>
+            </section>
           ) : null}
 
           <div className="actions">
