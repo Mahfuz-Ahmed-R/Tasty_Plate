@@ -1872,7 +1872,7 @@ kbd {
     max-width: 100%;
   }
   .sheet .heroimg {
-    aspect-ratio: auto;
+    aspect-ratio: 16/9;
   }
   .sheet .heroimg img {
     max-height: 260px;

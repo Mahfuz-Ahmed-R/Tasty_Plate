@@ -1,9 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { SITE_URL } from "@/lib/supabase";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description: "Privacy Policy for Tasty Plate.",
+  alternates: {
+    canonical: `${SITE_URL}/privacy`,
+  },
 };
 
 export default function PrivacyPage() {

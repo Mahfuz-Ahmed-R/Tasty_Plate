@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { photoUrl } from "@/lib/supabase";
+import { SITE_URL, photoUrl } from "@/lib/supabase";
 
 export const metadata: Metadata = {
   title: "About Tasty Plate",
   description:
     "Learn about Tasty Plate — everyday recipes I actually cook at home, with normal supermarket ingredients and clear step-by-step instructions.",
+  alternates: {
+    canonical: `${SITE_URL}/about`,
+  },
 };
 
 export default function AboutPage() {

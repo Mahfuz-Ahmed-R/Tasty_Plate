@@ -29,7 +29,7 @@ export default function Breadcrumbs({
         "@type": "ListItem",
         position: 2,
         name: category,
-        item: `${siteUrl}/#${encodeURIComponent(category.toLowerCase())}`,
+        item: `${siteUrl}/?category=${encodeURIComponent(category)}`,
       },
       {
         "@type": "ListItem",
@@ -49,7 +49,7 @@ export default function Breadcrumbs({
       <nav className="breadcrumbs" aria-label="Breadcrumb">
         <Link href="/">{homeLabel}</Link>
         <span aria-hidden="true">›</span>
-        <span>{category}</span>
+        <Link href={`/?category=${encodeURIComponent(category)}#recipes`}>{category}</Link>
         <span aria-hidden="true">›</span>
         <span className="crumb-current">{title}</span>
       </nav>

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Suspense } from "react";
 import { CountUp, HeroSlideshow, type SlideItem } from "@/components/MotionPrimitives";
-import { fetchAllRecipes, photoUrl } from "@/lib/supabase";
+import { SITE_URL, fetchAllRecipes, photoUrl } from "@/lib/supabase";
 import RecipeExplorer from "@/components/RecipeExplorer";
 
 export const revalidate = 60;
@@ -18,8 +18,26 @@ export default async function HomePage() {
     href: `/recipe/${r.slug}`,
   }));
 
+  const websiteJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Tasty Plate",
+    url: SITE_URL,
+    description:
+      "Easy, delicious recipes for every day. Mostly Western favourites: pasta, burgers, pizza, cakes and more, with simple step-by-step photos.",
+    publisher: {
+      "@type": "Organization",
+      name: "Tasty Plate",
+      url: SITE_URL,
+    },
+  };
+
   return (
     <main id="top">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
+      />
       <section className="hero">
         <div className="wrap hero-grid">
           <div className="hero-copy">
